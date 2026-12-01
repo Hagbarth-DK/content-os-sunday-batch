@@ -11,20 +11,43 @@ Brug:
 opslag.json: liste af opslag med felterne id, dag, titel, videoformat, soejle,
 tragt, indholdstype, skaermtekst, billedtekst, lyd, stemning og beats.
 Hvert beat: [type, trin, talt tekst, billedbeskrivelse]. Type AV, KLIP, SIT, GRAF.
-KLIP-beats skal nævne en fil i assets/broll (fx "cafe.mp4: …"); der tages et
-billede midt i klippet. AV-beats viser den AKTIVE Twin (den, produktionen
-bruger, jf. Projektstatus/Produktions-tjekliste) — ikke en Twin under udvikling.
-Lige nu Twin 1.0 (Hagbarth 21/10-2026: Twin 1.0's visuelle bruges, indtil
-Twin 2.0 er færdig og godkendt). Skift kilde med miljøvariablen AV_KILDE
-(et .mp4 eller et stillbillede), fx når Twin 2.0 aktiveres.
+KLIP-beats skal nævne en fil i assets/situationer (fx "kontor-skriver-paa-pc.mp4: …"; assets/broll er arkiveret 1/12-2026); der tages et
+billede midt i klippet. AV-beats viser stillbilledet af det HeyGen-look, der står
+i beatets billedbeskrivelse ("Look: Twin V2 - Bibliotek sort jakke"), fra
+assets/looks/ (hentet fra HeyGen 1/12-2026, de 7 aktive looks på "HeyGen-looks —
+masterdata (Twin V2)"). Mangler lookket i beatet, bruges opslagets forrige look.
+Findes intet godkendt look, stopper tegningen med en fejl. Twin 1.0 og andre gamle
+billeder må aldrig bruges (Hagbarth 1/12-2026).
 """
 import json, os, re, subprocess, sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-# Aktiv Twin: 1.0 (seneste publicerede talking head). Undertekster sidder nederst og skæres fra.
-AV_KILDE = os.environ.get("AV_KILDE", os.path.join(ROOT, "media/2026-10-07_planingsprisen.mp4"))
-AV_TIDER = [9.5, 16.0, 28.5, 22.0, 34.0]
+# Godkendte looks (HeyGen-looks — masterdata). Rækkefølgen betyder noget: "-- 2" før "twin v2 - video".
+LOOKS = [
+    (("kontor hvid væg v2",), "kontor-hvid-vaeg-v2.jpg"),
+    (("bibliotek sort jakke",), "bibliotek-sort-jakke.jpg"),
+    (("bibliotek lyseblå skjorte",), "bibliotek-lyseblaa-skjorte.jpg"),
+    (("bibliotek polo og vest",), "bibliotek-polo-og-vest.jpg"),
+    (("video -- 2", "skov og blå jakke", "skov, blå jakke"), "twin-v2-video-2-skov.jpg"),
+    (("skovsti", "grå jakke"), "skovsti-graa-jakke.jpg"),
+    (("twin v2 - video",), "twin-v2-video.jpg"),
+]
+LOOK_MAPPE = os.path.join(ROOT, "assets/looks")
+
+
+def find_look(beskrivelse):
+    """Returnerer filnavnet på det godkendte look, som beatet nævner, eller None."""
+    m = re.search(r"look:\s*([^\].]+(?:\.\s*\d)?[^\].]*)", beskrivelse, re.I)
+    if not m:
+        return None
+    navn = m.group(1).lower()
+    for noegler, fil in LOOKS:
+        if any(k in navn for k in noegler):
+            return fil
+    raise SystemExit(f"Ukendt eller ikke-godkendt look i beat: {m.group(1).strip()!r} (se HeyGen-looks — masterdata)")
+
+
 FONT = "/usr/share/fonts/opentype/inter/Inter-Bold.otf"
 FONT_SB = "/usr/share/fonts/opentype/inter/Inter-SemiBold.otf"
 FONT_R = "/usr/share/fonts/opentype/inter/Inter-Regular.otf"
@@ -42,37 +65,23 @@ def f(path, size):
     return ImageFont.truetype(path, size)
 
 
-def av_billede(variant):
-    """Udsnit uden indbrændt tekst af den aktive Twin (øverste del), varieret pr. beat."""
-    if AV_KILDE.endswith(".mp4"):
-        ud = "/tmp/_av_frame.jpg"
-        t = AV_TIDER[variant % len(AV_TIDER)]
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(t), "-i", AV_KILDE, "-frames:v", "1", ud], check=True)
-        im = Image.open(ud).convert("RGB")
-        # Hele bredden, skåret over underteksterne; bunden fyldes med en sløret forlængelse.
-        top = im.crop((0, 0, im.width, int(im.height * 0.70)))
-        top = top.resize((W, int(top.height * W / top.width)), Image.LANCZOS)
-        ud_im = top.crop((0, 0, W, H)).resize((W, H)) if top.height >= H else None
-        if ud_im is None:
-            bund = top.crop((0, top.height - 60, W, top.height)).resize((W, H - top.height)).filter(ImageFilter.GaussianBlur(18))
-            ud_im = Image.new("RGB", (W, H))
-            ud_im.paste(top, (0, 0)); ud_im.paste(bund, (0, top.height))
-        return ud_im
-    else:
-        im = Image.open(AV_KILDE).convert("RGB")
-        top = int(im.height * 0.66)
-    ch = top - 40 * (variant % 3)
+def av_billede(look_fil, beskrivelse, variant):
+    """Udsnit af det godkendte looks stillbillede. [TÆT] = tæt beskæring, ellers halvtotal."""
+    im = Image.open(os.path.join(LOOK_MAPPE, look_fil)).convert("RGB")
+    taet = "[TÆT]" in beskrivelse.upper() or "NÆRBILLEDE" in beskrivelse.upper()
+    ch = int(im.height * (0.62 if taet else 0.92))
     cw = int(ch * 9 / 16)
-    x0 = (im.width - cw) // 2 + (variant % 2) * 20 - 10
-    crop = im.crop((x0, 0, x0 + cw, ch))
-    return crop.resize((W, H), Image.LANCZOS)
+    if cw > im.width:
+        cw = im.width; ch = int(cw * 16 / 9)
+    x0 = max(0, min(im.width - cw, (im.width - cw) // 2 + (variant % 2) * 12 - 6))
+    return im.crop((x0, 0, x0 + cw, ch)).resize((W, H), Image.LANCZOS)
 
 
 def klip_billede(beskrivelse):
     m = re.search(r"([\w\-]+\.mp4)", beskrivelse)
     if not m:
         return None
-    fil = next((os.path.join(ROOT, d, m.group(1)) for d in ("assets/broll", "assets/situationer")
+    fil = next((os.path.join(ROOT, d, m.group(1)) for d in ("assets/situationer",)
                 if os.path.exists(os.path.join(ROOT, d, m.group(1)))), None)
     if not fil:
         return None
@@ -140,10 +149,14 @@ def undertekst(talt):
     return " ".join(ord_)
 
 
-def tegn_beat(p, i, beat):
+def tegn_beat(p, i, beat, forrige_look=None):
     typ, trin, talt, beskr = beat
     if typ == "AV":
-        im = av_billede(i)
+        look = find_look(beskr) or forrige_look
+        if not look:
+            raise SystemExit(f"{p['id']} beat {i + 1}: intet godkendt look angivet (skriv 'Look: …' fra masterdata)")
+        p["_look"] = look
+        im = av_billede(look, beskr, i)
     elif typ == "KLIP":
         im = klip_billede(beskr) or skitse(beskr)
     else:
@@ -209,7 +222,7 @@ def main(json_fil, mappe):
     for p in json.load(open(json_fil, encoding="utf-8")):
         billeder = []
         for i, beat in enumerate(p["beats"]):
-            im = tegn_beat(p, i, beat)
+            im = tegn_beat(p, i, beat, p.get("_look"))
             im.save(os.path.join(mappe, f"{p['id'].lower()}_beat{i + 1:02d}.jpg"), quality=88)
             billeder.append(im)
         tavle(p, billeder).save(os.path.join(mappe, f"{p['id'].lower()}_board.jpg"), quality=88)

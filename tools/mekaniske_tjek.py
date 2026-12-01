@@ -10,7 +10,7 @@ Beslutning 24/10-2026 (Hagbarth):
 
 Tilføjet 15/11-2026 (Hagbarth, rodårsag: B-roll blev ikke lavet i første omgang):
   - Klip-rytme: hvert midter-beat højst ca. 4 sek. anslået taletid.
-  - Hvert KLIP/SIT-beat skal nævne et .mp4, der findes i assets/broll eller assets/situationer.
+  - Hvert KLIP/SIT-beat skal nævne et .mp4, der findes i assets/situationer (assets/broll er arkiveret 1/12-2026).
   - Ingen pladsholdertekst (fx "Kandidat", "mangler") i billedbeskrivelser.
 
 Tilføjet 21/11-2026 (Hagbarth, dynamisk kamerastyring):
@@ -24,7 +24,10 @@ plus det, produktionen teknisk afhænger af. ❌ = stop, ⚠️ = advarsel.
 import json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-KLIP_MAPPER = ["assets/broll", "assets/situationer"]
+KLIP_MAPPER = ["assets/situationer"]
+# Hagbarth 1/12-2026: de gamle Higgsfield-billeder af Hagbarth (21/9) og Twin 1.0 må ikke bruges.
+# De ligger i assets/arkiv/ og giver stop, hvis et beat nævner dem.
+ARKIV_KLIP = ["cafe.mp4", "erp-skrivebord.mp4", "foredrag-scene.mp4", "gaatur-havnefront.mp4", "podcast-studie.mp4"]
 # Klip-rytme (Hagbarth 15/11-2026, Iman-stil): midter-beats højst ca. 4 sek.
 ORD_PR_SEK = 3.5        # målt på onsdagsvideoen 18/11 (98 ord / 27,9 sek., speed 0.98)
 MAX_BEAT_SEK = 4.5      # "ca. 4 sek." med lidt luft
@@ -103,7 +106,9 @@ def rytme(p):
                 mangler.append(f"beat {i + 1}: {fil or 'intet .mp4 angivet'}")
         if re.search(PLADSHOLDER, beskr or "", re.I):
             pladsh.append(f"beat {i + 1}")
-    res.append(("B-roll-klip findes i assets/ (broll eller situationer)", not mangler, "; ".join(mangler), "stop"))
+    res.append(("B-roll-klip findes i assets/situationer", not mangler, "; ".join(mangler), "stop"))
+    arkiv = [f"beat {i + 1}: {k}" for i, b in enumerate(beats) for k in ARKIV_KLIP if len(b) > 3 and k in (b[3] or "")]
+    res.append(("Ingen gamle billeder af Hagbarth (arkiverede Higgsfield-klip, Hagbarth 1/12-2026)", not arkiv, "; ".join(arkiv), "stop"))
     res.append(("Ingen pladsholdertekst i billedbeskrivelser", not pladsh, ", ".join(pladsh), "stop"))
     midt = beats[1:-1]
     ikke_av = sum(1 for b in midt if b[0] != "AV")

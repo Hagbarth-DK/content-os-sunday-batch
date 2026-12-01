@@ -22,7 +22,7 @@ def opslag(P, korsel):
     for p in P:
         noter = (f"{korsel}\n{p.get('noter', '')}\nEmne (det, der ligger stille): {p.get('emne', '')}\n"
                  f"Kildens søjle: {p.get('idebank_soejle', '')}\nProblem (hvorfor det ligger stille): {p.get('problem', '')}\n"
-                 f"Skribentens selvtjek: AI-markører {p.get('selvtjek', {}).get('ai_markoerer', '?')} · send til: {p.get('selvtjek', {}).get('send_til', '')}\nVideoformat: {p.get('videoformat', 'A')} · Talking head{' med KLIP fra assets/broll' if any(b[0] == 'KLIP' for b in p['beats']) else ', kun AV'}\n"
+                 f"Skribentens selvtjek: AI-markører {p.get('selvtjek', {}).get('ai_markoerer', '?')} · send til: {p.get('selvtjek', {}).get('send_til', '')}\nVideoformat: {p.get('videoformat', 'A')} · Talking head{' med KLIP fra assets/situationer' if any(b[0] == 'KLIP' for b in p['beats']) else ', kun AV'}\n"
                  f"Indholdstype: {p.get('indholdstype', '')}\nHook-vinkel: {p.get('hook_vinkel', '')}\nLyd: {p.get('lyd', '')}\nStemning: {p.get('stemning', '')}")
         out.append({"properties": {
             "Titel": p["titel"], "Status": "Draft", "Format": "Talking Head", "Søjle": p.get("soejle", ""),

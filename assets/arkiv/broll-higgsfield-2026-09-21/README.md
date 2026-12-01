@@ -12,3 +12,8 @@ Alle 9:16, 720x1280, 5 sek., genereret i Higgsfield 21/9-2026 (samme Soul-ID). K
 | foredrag-scene.mp4 | Foredrag/scene, push-in | e88aaeef-b5dc-45f3-ac6c-84e32a928907 |
 
 Nye klip: læg filen her og tilføj en linje i tabellen. Push hertil starter ikke publicering (kun trigger/run.txt gør).
+
+## ARKIVERET 1/12-2026 — må ikke bruges
+Hagbarth 1/12-2026: "gamle billeder … de skal ikke bruges". Klippene er gamle genererede billeder af Hagbarth og er flyttet hertil fra assets/broll.
+tools/mekaniske_tjek.py giver stop, hvis et beat nævner dem, og tools/tegn_tavle.py finder dem ikke længere.
+Brug i stedet assets/situationer (egne optagelser 15/11, Gemini, HeyGen-situationsklip) og AV-beats med de godkendte Twin V2-looks (assets/looks).
