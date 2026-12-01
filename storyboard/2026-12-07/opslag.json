@@ -3,34 +3,34 @@
   "id": "B1",
   "dag": "Mandag 7/12-2026 · Kroppen først, del 1 af 8",
   "dato": "2026-12-07",
-  "titel": "Kroppen først 1: Det er ikke viljen, der mangler",
+  "titel": "Kroppen først 1: Når jeg får mere overskud",
   "videoformat": "A",
   "soejle": "3. Kroppen som indgang",
   "tragt": "Attract",
   "indholdstype": "Konkret greb",
-  "hooktype": "Observation",
+  "hooktype": "Sætningen de selv siger",
   "kildeniveau": "I billedteksten",
   "vinkel": "Uge 49-vinklen: Hvorfor energien er væk, når du kommer hjem · overskuddet kommer af at gå i gang, ikke af at vente",
   "maanedsfokus": "December 2026: Kroppen først",
   "look": "Twin V2 - Kontor hvid væg v2",
-  "skaermtekst": "Det er ikke *viljen*, der mangler",
+  "skaermtekst": "Når jeg får mere *overskud*",
   "beats": [
    [
     "AV",
     "Genkendelse",
-    "Det er ikke viljen, der mangler klokken seks.",
+    "Når jeg får mere overskud, går jeg en tur.",
     "[TÆT] Look: Twin V2 - Kontor hvid væg v2."
    ],
    [
     "KLIP",
     "Genkendelse",
-    "Du kommer hjem efter en lang dag, og du er bare træt.",
+    "Det tænker du, når du kommer hjem og bare er træt.",
     "haand-doerhaandtag-regn.mp4: hånden på dørhåndtaget i entréen, regn på ruden"
    ],
    [
     "AV",
     "Genkendelse",
-    "Så venter du lige, til du har lidt mere overskud.",
+    "Og så venter du. Til i morgen og til dagen efter.",
     "[MEDIUM] Look: Twin V2 - Kontor hvid væg v2."
    ],
    [
@@ -40,10 +40,10 @@
     "bibliotek-laeser-i-loungestol.mp4: Hagbarth sidder i en orange loungestol"
    ],
    [
-    "GRAF",
+    "AV",
     "Forståelse",
     "Men overskuddet kan faktisk komme af, at du går i gang.",
-    "GRAF over avatar: Overskuddet kan komme af at gå i gang"
+    "[TÆT] Look: Twin V2 - Kontor hvid væg v2."
    ],
    [
     "GRAF",
@@ -54,14 +54,14 @@
    [
     "GRAF",
     "Forståelse",
-    "give dig mere energi efter nogle uger. Det behøver ikke være hårdt.",
-    "GRAF over avatar: Mere energi efter nogle uger · det behøver ikke være hårdt"
+    "give dig mere energi. Det behøver ikke være hårdt.",
+    "GRAF over avatar: Mere energi · det behøver ikke være hårdt"
    ],
    [
     "AV",
     "Forståelse",
-    "Det tager altså nogle uger. Du skal bare blive ved.",
-    "[TÆT] Look: Twin V2 - Kontor hvid væg v2."
+    "Det tager bare nogle uger, så du skal blive ved.",
+    "[MEDIUM] Look: Twin V2 - Kontor hvid væg v2."
    ],
    [
     "KLIP",
@@ -78,14 +78,8 @@
    [
     "GRAF",
     "Handling",
-    "Et kvarter er fint, og den første er i aften.",
-    "GRAF over avatar: Et kvarter er fint · den første er i aften"
-   ],
-   [
-    "AV",
-    "Udbytte",
-    "Det kan give dig mere energi til resten af aftenen.",
-    "[MEDIUM] Look: Twin V2 - Kontor hvid væg v2."
+    "Et kvarter er fint, og den første tur er i aften.",
+    "GRAF over avatar: Et kvarter er fint · første tur i aften"
    ],
    [
     "AV",
@@ -94,89 +88,103 @@
     "[TÆT] Nærbillede, zoom 1,25x. Look: Twin V2 - Kontor hvid væg v2. Tekst: Kommenter START"
    ]
   ],
-  "billedtekst": "Klokken seks er du træt, og så venter du lige, til du har lidt mere overskud.\nI et forsøg fik 36 unge voksne, der sad ned det meste af dagen og var trætte i forvejen, mere energi af at træne let eller moderat tre gange om ugen i seks uger. Det tog altså nogle uger. De blev bare ved. Så vælg tre aftener om ugen, hvor du går en rolig tur, før du sætter dig i sofaen. Et kvarter er fint, og den første er i aften.\nKommenter START, så viser den gratis test dig, hvor din energi forsvinder hen.\nKroppen først · del 1 af 8. Ny del i morgen.\n\n#energi #hverdag\n\n🤖 Skabt med AI (avatar, stemme og video).",
-  "uperfekt": "Pause: efter \"Det tager altså\" (kort pause, som om han tænker, før \"nogle uger\")",
+  "billedtekst": "Kroppen først · del 1 af 8. Ny del i morgen.\nNår jeg får mere overskud, går jeg en tur. Det tænker du klokken seks, når du kommer hjem og er træt.\nI et forsøg fik 36 unge voksne, der sad ned det meste af dagen og var trætte i forvejen, mere energi af at træne let eller moderat tre gange om ugen i seks uger. De blev ved, og det virkede. Så vælg tre aftener om ugen, hvor du går en rolig tur, før du sætter dig i sofaen. Et kvarter er fint, og den første tur er i aften.\nKommenter START, så viser den gratis test dig, hvor din energi forsvinder hen.\n\n#energi #hverdag\n\n🤖 Skabt med AI (avatar, stemme og video).",
+  "uperfekt": "Øhh: før \"Det tager bare nogle uger\" (som om han tænker sig om)",
   "lyd": "Rolig tale.",
   "stemning": "Kontor, hvid væg (ét miljø; [UDE] bruges ikke).",
   "kilde": "Puetz TW, Flowers SS, O'Connor PJ (2008). A randomized controlled trial of the effect of aerobic exercise training on feelings of energy and fatigue in sedentary young adults with persistent fatigue. Psychother Psychosom 77(3):167-74. https://doi.org/10.1159/000116610 — 36 raske, stillesiddende unge voksne med vedvarende træthed, let eller moderat træning 3 gange om ugen i 6 uger: mere energi (begge), trætheden faldt mest ved let træning. Ingen procenttal. Baggrund: O'Connor & Puetz 2005 (bedst dokumenteret hos trætte med sygdom, blandet hos raske). Faktatjek 1c 30/11: holder med forbehold.",
   "spaendingsfelt": "1) Konfronterende: Du venter på overskud, men overskuddet kommer sjældent af at vente. Sofaen er ikke hvile, den er en udskydelse, du kalder fornuft. 2) Empatisk: Du har leveret hele dagen, og trætheden er ægte. Sofaen kalder også på Hagbarth. Det er ikke dovenskab at ville vente, det er den mest naturlige ting i verden. 3) System-analytisk: Rækkefølgen er vendt. Du gør energien til en betingelse for at gå i gang, men for den, der er træt og sidder meget stille, kan energien netop være noget, der bygges op over nogle uger med rolig bevægelse. Det er ikke én tur, men gentagelsen. Spændingsfelt: hvile føles som det ansvarlige valg for den trætte, men det er måske netop ventetiden, der holder trætheden ved lige. Bekvemmelighedslinsen: Hvor gør bekvemmeligheden os passive? Sofaen og skærmen står klar, når du kommer ind ad døren; bevægelse kræver en beslutning, hvile gør ikke. Mindste skridt, der giver kontrollen tilbage: tre faste aftener om ugen med en rolig tur før sofaen, den første i aften, et kvarter er nok til at starte.",
   "noter": "Serie: Kroppen først, del 1 af 8 (Scripting Framework → Serier; seriemærket står i billedteksten, så hooket kan rotere og lande inden for 1,5 sek.). Videoformat: A · Talking head med KLIP og GRAF. Indholdstype: Konkret greb (tre aftener om ugen en rolig tur før sofaen, den første i aften). Hook-type: Observation (månedsplanens udgangspunkt \"Det er ikke viljen, der mangler kl. 18\", talt som \"klokken seks\"); 3/12 var Modsigelse (myte), så rotationen holder. Kildeniveau: I billedteksten — folkemyte (\"jeg venter, til jeg har mere overskud\"), så Hagbarths forklaring bærer talen, og studiet står i billedteksten; desuden var 3/12 (Myte 4) med kilden i talen. Knowledge Hub-kilder: ICP (tiltale: 'du har allerede systemet, det er bare aldrig kommet med hjem'), Messaging (kendt for: high performance uden ekstra energi, små skridt; led 3 og 4), Brand Voice/sprogreferencen, Offer, smerte-og-transformation (via ICP og Brand Compass), hook-biblioteket (content-temaer-og-hooks), Content Pillars (via Brand Compass). Looks: ét look, Twin V2 - Kontor hvid væg v2 (ingen skov/blå jakke). Faktatjek 1c: se idésiden 'Træthed er ikke en grund til at vente' (30/11-2026, separat agent); talen bruger MÅ-sætningen ('Er du træt i forvejen, kan rolig træning et par gange om ugen give mere energi efter nogle uger, også let træning') og siger, at det tager nogle uger, hvor man bliver ved. Rettet efter faktatjek 2c 30/11 (én omskrivning): 'Det er altså ikke én tur, der gør det. Det er, at du bliver ved.' (tale) og '… ikke én tur, der gør det, men at du bliver ved' (billedtekst) gik længere end kilden (studiet sammenlignede ikke én tur med flere, og en kort tur kan give et løft, jf. del 3). Nu: tale 'Det kommer altså over nogle uger, hvor du bliver ved.' (ingen påstand om én tur; talen nævner ikke forsøget, så 'I forsøget' kunne ikke afkodes her) og billedtekst 'Energien kom altså over nogle uger, hvor de blev ved.' (beskriver forsøget; 'seks uger' står allerede i sætningen før). Ingen procenttal, intet om 45+. Omskrivning efter gatekeeper (30/11-2026, SOP trin 4): rodårsag: kildens engelske forskningssprog ('sedentary', 'over weeks') var oversat ord for ord, og 'Det kommer altså over nogle uger' kunne høres som 'komme over'. Gjort anderledes: talen siger nu enkelt 'Det tager altså nogle uger. Du skal bare blive ved.' (ny løsning, ikke 2c-forslaget eller den første version), 'lidt rolig træning … give dig mere energi efter nogle uger. Det behøver ikke være hårdt.' (samme indhold som 'også let træning'), 'Kroppen er ikke målet. Det er energien …' er erstattet af 'Det kan give dig mere energi til resten af aftenen.' (én 'ikke X, men Y' mindre; rettet efter faktatjek 2c fra 'Det, du får, er energi til resten af dit liv.', som lovede et sikkert, livslangt udbytte), og billedteksten siger 'der sad ned det meste af dagen' og 'Det tog altså nogle uger. De blev bare ved.' Hooket er uændret (månedsplanens Observation og skærmteksten). Idébank: 428be9a8e3e681fa95fcd1e09a4dd4f8. B-roll: kun eksisterende klip (ingen Chrome/Gemini i denne kørsel); bibliotek-rejser-sig-og-gaar og bibliotek-gaar-mod-kameraet er ikke brugt før; haand-doerhaandtag-regn og bibliotek-laeser-i-loungestol genbruges (sidst 1/12 og 2/12), fordi der ikke findes et sofa-/hjemkomstklip, der ikke er brugt. Skøn (ubemandet kørsel): (a) Jobsammenligningen fra Myte 1 ('næste opgave på jobbet, selvom du er træt') og grebet 'gå ned til hjørnet' er bevidst ikke gentaget; grebet her er et ugentligt mønster, fordi kilden måler uger. (b) Spørgsmål til seeren er udeladt (Attract, kort billedtekst). (c) Datoen 7/12 er en mandag i december; 'klokken seks' og 'i aften' passer. Klip-rytme: lange midter-beats er delt ved et komma eller punktum (talen er ikke ændret af delingen); beats ud over 10 står samlet i 'Scene 10 – tekst' som på Myte 3.",
-  "manuskript": "Det er ikke viljen, der mangler klokken seks. Du kommer hjem efter en lang dag, og du er bare træt. Så venter du lige, til du har lidt mere overskud. Det forstår jeg godt. Sofaen kalder også på mig. Men overskuddet kan faktisk komme af, at du går i gang. Er du træt i forvejen, kan lidt rolig træning et par gange om ugen give dig mere energi efter nogle uger. Det behøver ikke være hårdt. Det tager altså nogle uger. Du skal bare blive ved. Så vælg tre aftener om ugen, hvor du går en rolig tur, før du sætter dig i sofaen. Et kvarter er fint, og den første er i aften. Det kan give dig mere energi til resten af aftenen. Kommenter START, så viser den gratis test dig, hvor din energi forsvinder hen."
+  "manuskript": "Når jeg får mere overskud, går jeg en tur. Det tænker du, når du kommer hjem og bare er træt. Og så venter du. Til i morgen og til dagen efter. Det forstår jeg godt. Sofaen kalder også på mig. Men overskuddet kan faktisk komme af, at du går i gang. Er du træt i forvejen, kan lidt rolig træning et par gange om ugen give dig mere energi. Det behøver ikke være hårdt. Det tager bare nogle uger, så du skal blive ved. Så vælg tre aftener om ugen, hvor du går en rolig tur, før du sætter dig i sofaen. Et kvarter er fint, og den første tur er i aften. Kommenter START, så viser den gratis test dig, hvor din energi forsvinder hen.",
+  "foelelse": "Genkendelse, der bliver til lettelse: trætheden er ægte, og du behøver ikke vente på overskuddet.",
+  "koebsgrund": "Noget lille nok til også at virke, når du er træt (købsgrund 3)."
  },
  {
   "id": "B2",
   "dag": "Tirsdag 8/12-2026 · Kroppen først, del 2 af 8",
   "dato": "2026-12-08",
-  "titel": "Kroppen først 2: Jeg bygger systemer til daglig",
+  "titel": "Kroppen først 2: Påmindelsen på telefonen",
   "videoformat": "A",
   "soejle": "4. Systemet og ansvaret",
   "tragt": "Activate",
   "indholdstype": "System-guide",
-  "hooktype": "Jeg-form",
+  "hooktype": "Observation",
   "kildeniveau": "I billedteksten",
   "vinkel": "Uge 49-vinklen: Hvorfor energien er væk, når du kommer hjem · ændr rammen derhjemme, ikke kun dig selv",
   "maanedsfokus": "December 2026: Kroppen først",
   "look": "Twin V2 - Bibliotek sort jakke",
-  "skaermtekst": "Jeg bygger *systemer* til daglig",
+  "skaermtekst": "Du har sat en *påmindelse*",
   "beats": [
    [
     "AV",
     "Genkendelse",
-    "Jeg bygger systemer til daglig.",
+    "Du har sat en påmindelse på telefonen: Gå en tur i aften.",
     "[TÆT] Look: Twin V2 - Bibliotek sort jakke."
    ],
    [
     "KLIP",
     "Genkendelse",
-    "Og én ting har jeg lært: Når noget går i stå,",
-    "erp-skrivebord.mp4: Hagbarths skrivebord med ERP-skærme, roligt pan"
-   ],
-   [
-    "GRAF",
-    "Genkendelse",
-    "er det sjældent, fordi folk ikke vil.",
-    "GRAF over avatar: Sjældent, fordi folk ikke vil"
-   ],
-   [
-    "AV",
-    "Genkendelse",
-    "Det er systemet. Og sådan er det også i dit eget liv.",
-    "[MEDIUM] Look: Twin V2 - Bibliotek sort jakke."
+    "Klokken syv dukker den op. Og der sidder du så i sofaen.",
+    "kalender-paa-telefon.mp4: tommelfinger opretter en aftale i telefonens kalender"
    ],
    [
     "KLIP",
     "Indsats",
-    "Derhjemme skriver du en seddel til dig selv eller sætter en påmindelse.",
+    "Så prøver du med en seddel til dig selv i stedet.",
     "haand-skriver-brev.mp4: hånd skriver med fyldepen på et ark"
    ],
    [
     "GRAF",
-    "Forståelse",
-    "Men påmindelsen skal vinde over sofaen hver eneste aften.",
-    "GRAF over avatar: Påmindelsen mod sofaen · hver aften"
+    "Indsats",
+    "Men sedlen skal vinde over sofaen hver eneste aften.",
+    "GRAF over avatar: Sedlen mod sofaen · hver aften"
    ],
    [
     "AV",
-    "Forståelse",
-    "På jobbet ville vi aldrig løse det sådan. Vi ændrer rammerne,",
-    "[UDE] Look: Twin V2 - Bibliotek sort jakke."
+    "Mekanik",
+    "Jeg bygger systemer til daglig, og én ting har jeg lært:",
+    "[MEDIUM] Look: Twin V2 - Bibliotek sort jakke."
+   ],
+   [
+    "KLIP",
+    "Mekanik",
+    "Når noget går i stå, er det sjældent, fordi folk ikke vil.",
+    "kontor-skriver-paa-pc.mp4: skriver på pc ved skrivebord, notesbog på bordet"
    ],
    [
     "GRAF",
-    "Forståelse",
+    "Mekanik",
+    "Det er systemet. Og sådan er det også derhjemme.",
+    "GRAF over avatar: Det er systemet · også derhjemme"
+   ],
+   [
+    "AV",
+    "Mekanik",
+    "På jobbet ville vi aldrig løse det med flere påmindelser. Vi ændrer rammerne,",
+    "[TÆT] Look: Twin V2 - Bibliotek sort jakke."
+   ],
+   [
+    "GRAF",
+    "Mekanik",
     "så det rigtige valg også er det letteste.",
     "GRAF over avatar: Ændr rammerne · så det rigtige valg er det letteste"
    ],
    [
     "GRAF",
     "Handling",
-    "Det kan du gøre derhjemme i tre trin. Et: vælg én ting til i aften,",
-    "GRAF over avatar: 1. Vælg én ting til i aften"
+    "Det kan du gøre derhjemme i tre trin.",
+    "GRAF over avatar: Tre trin derhjemme"
+   ],
+   [
+    "GRAF",
+    "Handling",
+    "Et: bestem dig for, hvad du vil i aften, for eksempel en gåtur.",
+    "GRAF over avatar: 1. Bestem, hvad du vil i aften · for eksempel en gåtur"
    ],
    [
     "KLIP",
     "Handling",
-    "for eksempel gåturen. To: læg tøjet og skoene frem,",
+    "To: læg tøjet og skoene frem,",
     "traeningstoej-lagt-frem-aften.mp4: hænder lægger træningstøj og løbesko frem, aftenlys"
    ],
    [
@@ -204,14 +212,16 @@
     "[TÆT] Nærbillede, zoom 1,25x. Look: Twin V2 - Bibliotek sort jakke. Tekst: Kommenter START"
    ]
   ],
-  "billedtekst": "Derhjemme skriver du en seddel til dig selv eller sætter en påmindelse på telefonen. Og så skal påmindelsen vinde over sofaen hver aften.\nJeg bygger systemer til daglig, og når noget går i stå, er det sjældent, fordi folk ikke vil. Det er systemet. På jobbet ændrer vi rammerne, så det rigtige valg er det letteste. Det kan du også gøre derhjemme: 1) Vælg én ting til i aften, for eksempel gåturen. 2) Læg tøjet og skoene frem, så du ser dem, lige når du kommer ind ad døren. 3) Gør det lidt sværere at ende i sofaen, og læg fjernbetjeningen i en skuffe.\nEn stor samlet analyse af over 200 studier fandt, at det i snit virkede bedre at ændre rammerne, for eksempel hvad der står nærmest, eller hvad man får, hvis man ikke selv vælger, end at give folk mere viden eller flere påmindelser. Andre forskere mener, at effekterne er overvurderet. Studierne handler mest om, at andre ændrer rammen for folk. At gøre det derhjemme er mit råd.\nKommenter START, så viser den gratis test dig, hvor det typisk går i stå for dig derhjemme.\nKroppen først · del 2 af 8. Ny del i morgen.\n\n#system #hverdag\n\n🤖 Skabt med AI (avatar, stemme og video).",
-  "uperfekt": "Omformulering: før \"På jobbet ville vi aldrig løse det sådan\" (fx \"øhh, jeg tror, jeg vil sige det sådan her:\")",
+  "billedtekst": "Kroppen først · del 2 af 8. Ny del i morgen.\nDu har sat en påmindelse på telefonen: Gå en tur i aften. Klokken syv dukker den op, og der sidder du så i sofaen.\nJeg bygger systemer til daglig, og når noget går i stå, er det sjældent, fordi folk ikke vil. Det er systemet. På jobbet ændrer vi rammerne, så det rigtige valg er det letteste. Det kan du også gøre derhjemme: 1) Bestem dig for, hvad du vil i aften, for eksempel en gåtur. 2) Læg tøjet og skoene frem, så du ser dem, lige når du kommer ind ad døren. 3) Gør det lidt sværere at ende i sofaen, og læg fjernbetjeningen i en skuffe.\nEn stor samlet analyse af over 200 studier fandt, at det i snit virkede bedre at ændre rammerne, for eksempel hvad der står nærmest, eller hvad man får, hvis man ikke selv vælger, end at give folk mere viden eller flere påmindelser. Andre forskere mener, at effekterne er overvurderet. Studierne handler mest om, at andre ændrer rammerne for folk. Mit råd er, at du gør det samme derhjemme.\nKommenter START, så viser den gratis test dig, hvor det typisk går i stå for dig derhjemme.\n\n#system #hverdag\n\n🤖 Skabt med AI (avatar, stemme og video).",
+  "uperfekt": "Omformulering: før \"På jobbet ville vi aldrig løse det med flere påmindelser\" (fx \"øhh, jeg tror, jeg vil sige det sådan her:\")",
   "lyd": "Rolig tale.",
   "stemning": "Bibliotek, sort jakke (ét miljø; [UDE] = let forskudt beskæring).",
   "kilde": "Mertens S, Herberz M, Hahnel UJJ, Brosch T (2022). The effectiveness of nudging: A meta-analysis of choice architecture interventions across behavioral domains. PNAS 119(1):e2107346118. https://doi.org/10.1073/pnas.2107346118 — over 200 studier, ca. 2,1 mio. deltagere; strukturændringer klarede sig i snit bedre end information og påmindelser; moderat publikationsbias. Kritik: Maier m.fl. 2022 (PNAS 119(31):e2200300119, https://doi.org/10.1073/pnas.2200300119) og Bakdash & Marusich 2022 (PNAS 119(31):e2203616119): effekterne er overvurderet. Studierne handler om, at andre ændrer rammen; overførslen til eget liv er Hagbarths råd. Faktatjek 1c 30/11: holder med forbehold (svag).",
   "spaendingsfelt": "1) Konfronterende: Du har prøvet at minde dig selv om det med sedler, apps og løfter, og det har ikke holdt. Det er ikke fordi, du er svag. Det er, fordi du kun har prøvet at ændre dig selv og aldrig rammen. 2) Empatisk: Du er vant til at tage ansvar, så når det går i stå, tror du, løsningen er at tage dig mere sammen. Det er et ærligt forsøg, det er bare det dyreste. 3) System-analytisk: På jobbet ville ingen løse en proces, der ikke bliver fulgt, med flere påmindelser. Man ændrer processen, standardvalget og rækkefølgen. Derhjemme er rammen bygget til sofaen: fjernbetjeningen ligger nærmest, skoene står i skabet. Spændingsfelt: ansvar er ikke at presse sig selv hårdere, men at bygge rammen, så det rigtige valg er det lette. Det er ikke din skyld, at rammen er bygget til sofaen, men det er dit ansvar at flytte den. Bekvemmelighedslinsen: Hvor gør bekvemmeligheden os passive? Det letteste valg står klar, når du kommer hjem, og du forhandler med det hver aften. Mindste skridt: flyt to ting i aften, skoene frem og fjernbetjeningen i en skuffe.",
   "noter": "Serie: Kroppen først, del 2 af 8 (seriemærket i billedteksten). Videoformat: A · Talking head med KLIP og GRAF. Indholdstype: System-guide (tre dele, der hænger sammen: vælg én ting → gør den let at se → gør alternativet sværere; kan bruges igen hver aften). Hook-type: Jeg-form (\"Jeg bygger systemer til daglig\", månedsplanen og Scripting Frameworks eksempel; sandt: Hagbarth arbejder med ERP-systemer). Kildeniveau: I billedteksten — studiet er svagt og omstridt, og forbeholdet ('andre forskere mener, at effekterne er overvurderet') kan ikke siges kort i talen uden at tage pusten fra jeg-formen; Hagbarths egen erfaring bærer talen, og kilden med forbehold står i billedteksten. Knowledge Hub-kilder: ICP (tiltale: 'du har allerede systemet, det er bare aldrig kommet med hjem'), Messaging (kendt for: high performance uden ekstra energi, små skridt; led 3 og 4), Brand Voice/sprogreferencen, Offer, smerte-og-transformation (via ICP og Brand Compass), hook-biblioteket (content-temaer-og-hooks), Content Pillars (via Brand Compass). Looks: ét look, Twin V2 - Bibliotek sort jakke. Faktatjek 1c: se idésiden 'Ændr rammen, ikke kun dig selv' (30/11-2026, separat agent); billedteksten bruger MÅ-sætningen med 'i snit' og kritikken, aldrig 'konsekvent' eller 'bevist', og siger, at overførslen til eget liv er Hagbarths råd. Talen nævner ingen forskning. Omskrivning efter gatekeeper (30/11-2026, SOP trin 4): rodårsag: billedtekstens første linje var skrevet som fortsættelse af talen ('det' pegede på ingenting), 'huske dig selv på' er 'remind yourself' oversat, og 'selve valgsituationen … standard' var fagsprog. Gjort anderledes: billedteksten åbner nu med situationen ('Derhjemme skriver du en seddel til dig selv eller sætter en påmindelse på telefonen. Og så skal påmindelsen vinde over sofaen hver aften.'), analysen siges i hverdagsord ('ændre rammerne, for eksempel hvad der står nærmest, eller hvad man får, hvis man ikke selv vælger … mere viden eller flere påmindelser'; indholdet og 'i snit' er uændret), og 'sjældent folkene' er blevet til 'sjældent, fordi folk ikke vil' i tale og billedtekst (nærmere Brand Compass' autoritetslinje). Idébank: 428be9a8e3e68116a8abd8effaae4f72. B-roll: haand-skriver-brev er ikke brugt før; erp-skrivebord (sidst 2/12), traeningstoej-lagt-frem-aften (30/11) og traeningstaske-i-entre (3/12) genbruges, intet klip fra dagen før. Skøn (ubemandet kørsel): (a) 'Så gør det i to trin. Et:' fra Myte 2 er ikke gentaget ('Det kan du gøre derhjemme i tre trin'). (b) 'Så skal du ikke kæmpe den samme kamp med dig selv hver aften' er valgt i stedet for noget, der lyder som 'sæt det op og glem det' (Låste regler). (c) Søjle 4 som støttesøjle jf. idébanken og månedsplanen ('Byg systemet'), kroppen er eksemplet (gåturen). Klip-rytme: lange midter-beats er delt ved et komma eller punktum (talen er ikke ændret af delingen); beats ud over 10 står samlet i 'Scene 10 – tekst' som på Myte 3.",
-  "manuskript": "Jeg bygger systemer til daglig. Og én ting har jeg lært: Når noget går i stå, er det sjældent, fordi folk ikke vil. Det er systemet. Og sådan er det også i dit eget liv. Derhjemme skriver du en seddel til dig selv eller sætter en påmindelse. Men påmindelsen skal vinde over sofaen hver eneste aften. På jobbet ville vi aldrig løse det sådan. Vi ændrer rammerne, så det rigtige valg også er det letteste. Det kan du gøre derhjemme i tre trin. Et: vælg én ting til i aften, for eksempel gåturen. To: læg tøjet og skoene frem, så du ser dem, lige når du kommer ind ad døren. Tre: gør det lidt sværere at ende i sofaen. Læg fjernbetjeningen i en skuffe. Så skal du ikke kæmpe den samme kamp med dig selv hver aften. Kommenter START, så viser den gratis test dig, hvor det typisk går i stå for dig derhjemme."
+  "manuskript": "Du har sat en påmindelse på telefonen: Gå en tur i aften. Klokken syv dukker den op. Og der sidder du så i sofaen. Så prøver du med en seddel til dig selv i stedet. Men sedlen skal vinde over sofaen hver eneste aften. Jeg bygger systemer til daglig, og én ting har jeg lært: Når noget går i stå, er det sjældent, fordi folk ikke vil. Det er systemet. Og sådan er det også derhjemme. På jobbet ville vi aldrig løse det med flere påmindelser. Vi ændrer rammerne, så det rigtige valg også er det letteste. Det kan du gøre derhjemme i tre trin. Et: bestem dig for, hvad du vil i aften, for eksempel en gåtur. To: læg tøjet og skoene frem, så du ser dem, lige når du kommer ind ad døren. Tre: gør det lidt sværere at ende i sofaen. Læg fjernbetjeningen i en skuffe. Så skal du ikke kæmpe den samme kamp med dig selv hver aften. Kommenter START, så viser den gratis test dig, hvor det typisk går i stå for dig derhjemme.",
+  "foelelse": "Frustration, der bliver til lettelse: det er ikke dig, der svigter, det er rammen.",
+  "koebsgrund": "At holde op med at bryde aftalerne med dig selv (købsgrund 1)."
  },
  {
   "id": "B3",
@@ -244,20 +254,20 @@
    [
     "KLIP",
     "Genkendelse",
-    "Mange af os venter på weekenden og den gode tur i skoven.",
-    "gaatur-foedder-vaade-blade.mp4: fødder går på fortov med våde efterårsblade"
+    "Onsdag aften tænker du, at turen må vente til skoven i weekenden.",
+    "haand-doerhaandtag-regn.mp4: hånden på dørhåndtaget i entréen, regn på ruden"
    ],
    [
     "AV",
     "Genkendelse",
-    "Og imens sker der ikke så meget i hverdagen.",
+    "Og så bliver det ikke til noget i dag.",
     "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte."
    ],
    [
     "GRAF",
     "Forståelse",
     "I et forsøg løb unge studerende roligt i 14 minutter,",
-    "GRAF over avatar: Unge studerende · 14 minutters rolig jogging"
+    "GRAF over avatar: Unge studerende · 14 minutters rolig løb"
    ],
    [
     "GRAF",
@@ -278,34 +288,22 @@
     "[UDE] Look: Twin V2 - Bibliotek lyseblå skjorte."
    ],
    [
-    "KLIP",
-    "Forståelse",
-    "Men du behøver altså ikke en skov",
-    "cykelstyr-cykelsti-morgen.mp4: POV fra cykelstyret, rolig cykelsti mod byen"
-   ],
-   [
     "GRAF",
     "Forståelse",
-    "for at få et løft af en kort tur.",
-    "GRAF over avatar: Et løft af en kort tur · også i byen"
-   ],
-   [
-    "AV",
-    "Forståelse",
-    "Skoven er dejlig. Den skal bare ikke være en betingelse.",
-    "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte."
+    "Men du behøver ikke en skov for at få et løft af en kort løbetur.",
+    "GRAF over avatar: Et løft af en kort løbetur · også i byen"
    ],
    [
     "KLIP",
     "Handling",
     "Så find en rute på et kvarter, lige fra din egen dør.",
-    "gaasko-ved-doeren-bilnoegler.mp4: gåsko ved hoveddøren"
+    "gaasko-ved-doeren-bilnoegler.mp4: sko ved hoveddøren"
    ],
    [
-    "KLIP",
+    "GRAF",
     "Handling",
-    "Ud ad døren, rundt om blokken og hjem igen. Det er hele planen.",
-    "gaatur-havnefront.mp4: Hagbarth går en rolig tur ved havnefronten i byen"
+    "Ud ad døren, rundt om blokken og hjem igen.",
+    "GRAF over avatar: Ud ad døren · rundt om blokken · hjem igen"
    ],
    [
     "AV",
@@ -314,14 +312,16 @@
     "[TÆT] Nærbillede, zoom 1,25x. Look: Twin V2 - Bibliotek lyseblå skjorte. Tekst: Kommenter START"
    ]
   ],
-  "billedtekst": "14 minutter i byen eller 14 minutter i skoven. Hvad tror du, der giver mest energi?\nI et forsøg løb unge studerende roligt i 14 minutter, nogle i et naturreservat og andre på en løbebane i byen. Bagefter havde de fået lige meget ekstra energi, uanset hvor de løb. Det var et lille forsøg om efteråret, og de målte lige efter turen. Men du behøver altså ikke en skov for at få et løft af en kort tur. Så find en rute på et kvarter, lige fra din egen dør: ud ad døren, rundt om blokken og hjem igen.\nKommenter START, så viser den gratis test dig, hvad der typisk holder dig i sofaen om aftenen.\nKroppen først · del 3 af 8. Ny del i morgen.\n\n#energi #gåtur\n\n🤖 Skabt med AI (avatar, stemme og video).",
+  "billedtekst": "Kroppen først · del 3 af 8. Ny del i morgen.\n14 minutter i byen eller 14 minutter i skoven. Hvad tror du, der giver mest energi?\nI et forsøg løb unge studerende roligt i 14 minutter, nogle i et naturreservat og andre på en løbebane i byen. Bagefter havde de fået lige meget ekstra energi, uanset hvor de løb. Det var et lille forsøg om efteråret, og de målte lige efter turen. Du behøver altså ikke en skov for at få et løft af en kort løbetur. Så find en rute på et kvarter, lige fra din egen dør: ud ad døren, rundt om blokken og hjem igen.\nKommenter START, så viser den gratis test dig, hvad der typisk holder dig i sofaen om aftenen.\n\n#energi #hverdag\n\n🤖 Skabt med AI (avatar, stemme og video).",
   "uperfekt": "",
   "lyd": "Rolig tale.",
   "stemning": "Bibliotek, lyseblå skjorte (ét miljø; [UDE] = let forskudt beskæring).",
   "kilde": "Legrand FD, Jeandet P, Polidori G, Beaumont F, Rhodes RE (2025). Benefits of a group-based running session on feelings of energy and fatigue: No augmenting effect of green exercise during the defoliation season. Psychology of Sport and Exercise 76:102760 (online 5/10-2024). https://doi.org/10.1016/j.psychsport.2024.102760 — randomiseret, 56 fysisk aktive universitetsstuderende med fulde data; 14 minutters rolig jogging i naturreservat eller på løbebane i byområde (kontrol: video); energien steg i snit lige meget (+4,17 natur, +4,18 by), målt inden for 5 min efter; okt.-nov. (løvfald). Forbehold: ét lille studie, målt lige bagefter, ikke efter en arbejdsdag, ikke om varighed. Faktatjek 1c 30/11: holder med forbehold.",
   "spaendingsfelt": "1) Konfronterende: Skoven er blevet en undskyldning. Så længe den rigtige tur kræver natur og en hel weekend, sker der ingenting tirsdag aften. 2) Empatisk: Det er helt forståeligt, at du drømmer om skovturen. Den er dejlig, og ingen siger, at du skal opgive den. 3) System-analytisk: Når stedet bliver en betingelse, bliver turen afhængig af kalenderen. En rute på et kvarter fra din egen dør fjerner betingelsen. I et forsøg gav et kvarters rolig løb lige meget mere energi i byen som i naturen. Spændingsfelt: det ideelle (naturen) bliver fjenden af det mulige (blokken). Bekvemmelighedslinsen: Hvor gør bekvemmeligheden os passive? Vi venter på de perfekte rammer og kalder det kvalitet. Mindste skridt: en fast rute på et kvarter fra hoveddøren. Hvem har bestemt reglen om, at energien kun kommer i skoven? Den ligger i billeder og drømme om weekenden, ikke i det, forsøget fandt for energien lige bagefter.",
   "noter": "Serie: Kroppen først, del 3 af 8 (seriemærket i billedteksten). Videoformat: A · Talking head med KLIP og GRAF. Indholdstype: Konkret greb (find en rute på et kvarter fra din egen dør: ud, rundt om blokken, hjem). Hook-type: Regnestykke (14 minutter mod 14 minutter, tallet fra kilden; månedsplanens '52 gåture om året' er ikke brugt, fordi idéen handler om stedet, og tallet skal stå i kilden). Kildeniveau: I talen — studiet er selve overraskelsen, og der bruges et konkret tal (Scripting Framework → Myter, kilder og liv); 8/12 var I billedteksten, så der er ikke to i træk. Formen er 'I et forsøg jog …' (ikke 'en undersøgelse viser'). Knowledge Hub-kilder: ICP (tiltale: 'du har allerede systemet, det er bare aldrig kommet med hjem'), Messaging (kendt for: high performance uden ekstra energi, små skridt; led 3 og 4), Brand Voice/sprogreferencen, Offer, smerte-og-transformation (via ICP og Brand Compass), hook-biblioteket (content-temaer-og-hooks), Content Pillars (via Brand Compass). Looks: ét look, Twin V2 - Bibliotek lyseblå skjorte. Faktatjek 1c: se idésiden 'Det er løbeturen, der virker — ikke naturen' (30/11-2026, separat agent); talen bruger 'lige meget ekstra energi, uanset hvor de løb' og 'du behøver altså ikke en skov for at få et løft af en kort tur' og siger forbeholdet højt ('et lille forsøg, og de målte lige bagefter'); aldrig 'naturen gør ingen forskel', intet om arbejdsdag, kontorfolk eller varighed. 'Unge studerende' i stedet for 'folk'. Omskrivning efter gatekeeper (30/11-2026, SOP trin 4): rodårsag: kildens verbum ('jog') var ikke bøjet på dansk. Gjort anderledes: 'I et forsøg løb unge studerende roligt i 14 minutter' i tale og billedtekst, så tallet fra hooket går igen. Resten uændret. Idébank: 428be9a8e3e68126b7b9dedaa7490738. B-roll: cykelstyr-cykelsti-morgen er ikke brugt i ugen før; gaatur-foedder-vaade-blade og gaasko-ved-doeren-bilnoegler (3/12) og gaatur-havnefront (30/11) genbruges; intet klip fra dagen før. Uperfekt: ingen i dette opslag (variation, jf. sprogreferencen). Skøn (ubemandet kørsel): (a) Grebet er en fast rute og ikke 'tre aftener om ugen' fra del 1, så de to Attract-opslag ikke giver samme greb. (b) Spørgsmålet til seeren står både i videoen (GRAF) og i billedteksten. Klip-rytme: lange midter-beats er delt ved et komma eller punktum (talen er ikke ændret af delingen); beats ud over 10 står samlet i 'Scene 10 – tekst' som på Myte 3.",
-  "manuskript": "14 minutter i byen. Eller 14 minutter i skoven. Hvad tror du, der giver mest energi? Mange af os venter på weekenden og den gode tur i skoven. Og imens sker der ikke så meget i hverdagen. I et forsøg løb unge studerende roligt i 14 minutter, nogle i et naturreservat og andre på en løbebane i byen. Bagefter havde de fået lige meget ekstra energi, uanset hvor de løb. Det var et lille forsøg, og de målte lige bagefter. Men du behøver altså ikke en skov for at få et løft af en kort tur. Skoven er dejlig. Den skal bare ikke være en betingelse. Så find en rute på et kvarter, lige fra din egen dør. Ud ad døren, rundt om blokken og hjem igen. Det er hele planen. Kommenter START, så viser den gratis test dig, hvad der typisk holder dig i sofaen om aftenen."
+  "manuskript": "14 minutter i byen. Eller 14 minutter i skoven. Hvad tror du, der giver mest energi? Onsdag aften tænker du, at turen må vente til skoven i weekenden. Og så bliver det ikke til noget i dag. I et forsøg løb unge studerende roligt i 14 minutter, nogle i et naturreservat og andre på en løbebane i byen. Bagefter havde de fået lige meget ekstra energi, uanset hvor de løb. Det var et lille forsøg, og de målte lige bagefter. Men du behøver ikke en skov for at få et løft af en kort løbetur. Så find en rute på et kvarter, lige fra din egen dør. Ud ad døren, rundt om blokken og hjem igen. Kommenter START, så viser den gratis test dig, hvad der typisk holder dig i sofaen om aftenen.",
+  "foelelse": "Nysgerrighed, der bliver til frihed: du behøver ikke vente på de rigtige rammer.",
+  "koebsgrund": "Et konkret greb om én situation i stedet for endnu en metode (købsgrund 2)."
  },
  {
   "id": "B4",
