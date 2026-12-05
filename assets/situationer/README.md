@@ -38,3 +38,10 @@ Klippet til 5 sek., 9:16, 1080x1920, uden lyd. Prompts står i B-roll-biblioteke
 - kalender-dato-cirkles.mp4 — hånd tegner en cirkel om en dato i papirvægkalender
 - moedebord-kaffe-kontor.mp4 — mødebord med kaffe, notesbog og papirer, mødelokale i baggrunden (Gemini 7/11, registreret 15/11)
 - haand-skriver-brev.mp4 — hånd skriver med fyldepen på et ark (uleselig skrift) (Gemini 7/11, registreret 15/11)
+
+## Gemini (Veo) 5/12-2026 — test af format C, "Aftenen uden en slut" (13/12) — 0 HeyGen-credits
+Original 720x1280, 10 sek., skaleret til 1080x1920, 5,2 sek., uden lyd. Prompts står i B-roll-biblioteket i Notion.
+- sofa-telefon-sent-aften.mp4 — POV i mørk stue om aftenen, hånd med telefon under gråt tæppe, tv-lys, lille ur på bordet (udsnit 1,0–6,2 sek.)
+- telefon-scroll-moerke.mp4 — tæt: tommelfinger scroller på telefonen i mørket, skærmen sløret (udsnit 1,0–6,2 sek.)
+- telefon-alarm-kvart-over-ti.mp4 — tommelfinger stiller alarm til 22:15 på telefonen, sofa i baggrunden (udsnit 2,3–7,5 sek.; efter 8 sek. kommer ulæselig pseudotekst)
+- telefon-oplader-koekken.mp4 — hånd lægger telefonen til opladning på køkkenbordet, dæmpet køkkenlys (udsnit 2,0–7,2 sek.)

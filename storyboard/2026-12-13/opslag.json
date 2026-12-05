@@ -1,0 +1,109 @@
+[
+ {
+  "id": "C1",
+  "dag": "Søndag 13/12-2026 · test af format C (uden for serien)",
+  "dato": "2026-12-13",
+  "titel": "Aftenen uden en slut",
+  "videoformat": "C",
+  "soejle": "3. Kroppen som indgang",
+  "tragt": "Attract",
+  "indholdstype": "Konkret greb",
+  "hooktype": "Observation",
+  "kildeniveau": "Kun baggrund",
+  "vinkel": "Uge 50-vinklen: De små skridt, der giver energien tilbage · aftenen har en start, men ingen slut",
+  "maanedsfokus": "December 2026: Kroppen først",
+  "look": "Twin V2 - Bibliotek sort jakke",
+  "skaermtekst": "Klokken er *halv tolv*",
+  "beats": [
+   [
+    "KLIP",
+    "Genkendelse",
+    "Klokken er halv tolv, og du skulle have været i seng for en time siden.",
+    "sofa-telefon-sent-aften.mp4: POV i mørk stue, hånd med telefon under et gråt tæppe, tv'ets lys, lille ur på bordet"
+   ],
+   [
+    "KLIP",
+    "Genkendelse",
+    "Der er ingen, der holder dig oppe.",
+    "sofa-telefon-sent-aften.mp4: samme stue, ingen andre i rummet"
+   ],
+   [
+    "KLIP",
+    "Genkendelse",
+    "Du sidder bare lidt endnu. Lige et afsnit mere.",
+    "telefon-scroll-moerke.mp4: tommelfinger scroller på telefonen i mørket"
+   ],
+   [
+    "AV",
+    "Forståelse",
+    "Det kender jeg godt. Aftenen er den eneste tid, der er din.",
+    "[TÆT] Look: Twin V2 - Bibliotek sort jakke."
+   ],
+   [
+    "KLIP",
+    "Forståelse",
+    "Så du holder fast i den, selvom du ved, du er træt i morgen.",
+    "bibliotek-laeser-i-loungestol.mp4: Hagbarth sidder i en orange loungestol og læser"
+   ],
+   [
+    "KLIP",
+    "Forståelse",
+    "På jobbet har et møde både en start og en slut.",
+    "moedebord-kaffe-kontor.mp4: mødebord med kaffe og notesbog"
+   ],
+   [
+    "AV",
+    "Forståelse",
+    "Derhjemme har aftenen kun en start.",
+    "[MEDIUM] Look: Twin V2 - Bibliotek sort jakke."
+   ],
+   [
+    "KLIP",
+    "Forståelse",
+    "Og den slutter først, når du er faldet i søvn på sofaen.",
+    "sofa-telefon-sent-aften.mp4: tilbage i den mørke stue, telefonen og tæppet"
+   ],
+   [
+    "KLIP",
+    "Handling",
+    "Så giv aftenen en slut. Sæt en alarm til kvart over ti.",
+    "telefon-alarm-kvart-over-ti.mp4: tommelfinger stiller en alarm på telefonen, 22.15"
+   ],
+   [
+    "KLIP",
+    "Handling",
+    "Når den ringer, lægger du telefonen til opladning i køkkenet.",
+    "telefon-oplader-koekken.mp4: hånd lægger telefonen til opladning på køkkenbordet, dæmpet lys"
+   ],
+   [
+    "KLIP",
+    "Udbytte",
+    "Ikke for at være streng over for dig selv.",
+    "bibliotek-rejser-sig-og-gaar.mp4: Hagbarth rejser sig og går mellem reolerne"
+   ],
+   [
+    "GRAF",
+    "Udbytte",
+    "Men fordi i morgen er mandag,",
+    "GRAF over avatar: I morgen er det mandag"
+   ],
+   [
+    "GRAF",
+    "Udbytte",
+    "og du gerne vil have energi til mere end jobbet.",
+    "GRAF over avatar: Energi til mere end jobbet"
+   ],
+   [
+    "AV",
+    "CTA",
+    "Kommenter START, så viser den gratis test dig, hvor dit eget liv falder igennem.",
+    "[TÆT] Nærbillede, zoom 1,25x. Look: Twin V2 - Bibliotek sort jakke. Tekst: Kommenter START"
+   ]
+  ],
+  "billedtekst": "Klokken er halv tolv søndag aften, og du skulle have været i seng for en time siden. Der er ingen, der holder dig oppe. Aftenen har bare ingen slut.\nPå jobbet har et møde både en start og en slut. Giv aftenen det samme: sæt en alarm til kvart over ti, og læg telefonen til opladning i køkkenet, når den ringer. Så har du energi til mere end jobbet i morgen.\nHvornår går du i seng en almindelig søndag?\nKommenter START, så viser den gratis test dig, hvor dit eget liv falder igennem.\n\n#søvn #hverdag\n\n🤖 Skabt med AI (avatar, stemme og video).",
+  "uperfekt": "Øhh: før \"Det kender jeg godt\" (som om han tænker sig om)",
+  "lyd": "Rolig tale, lidt lavere stemme i situationsdelen.",
+  "stemning": "Situation først i en mørk stue om aftenen (uden ansigter), derefter Hagbarth i biblioteket på Kulturværftet. Ét avatar-miljø; [UDE] bruges ikke.",
+  "kilde": "Kun baggrund: Kroese FM, Evers C, Adriaanse MA, de Ridder DTD (2014). Bedtime procrastination. Frontiers in Psychology 5:611. https://doi.org/10.3389/fpsyg.2014.00611. Ingen påstande fra studiet står i tale, skærmtekst, grafik eller billedtekst."
+ }
+]
