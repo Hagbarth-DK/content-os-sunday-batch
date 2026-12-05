@@ -3,14 +3,14 @@
   "id": "C1",
   "dag": "Søndag 13/12-2026 · test af format C (uden for serien)",
   "dato": "2026-12-13",
-  "titel": "Aftenen uden en slut",
+  "titel": "Når aftenen ikke slutter af sig selv",
   "videoformat": "C",
   "soejle": "3. Kroppen som indgang",
   "tragt": "Attract",
   "indholdstype": "Konkret greb",
   "hooktype": "Observation",
   "kildeniveau": "Kun baggrund",
-  "vinkel": "Uge 50-vinklen: De små skridt, der giver energien tilbage · aftenen har en start, men ingen slut",
+  "vinkel": "Uge 50-vinklen: De små skridt, der giver energien tilbage · på jobbet ved du, hvornår mødet slutter, derhjemme slutter aftenen ikke af sig selv",
   "maanedsfokus": "December 2026: Kroppen først",
   "look": "Twin V2 - Bibliotek sort jakke",
   "skaermtekst": "Klokken er *halv tolv*",
@@ -36,37 +36,37 @@
    [
     "AV",
     "Forståelse",
-    "Det kender jeg godt. Aftenen er den eneste tid, der er din.",
+    "Og det forstår jeg godt. Aftenen er den eneste tid, der er din.",
     "[TÆT] Look: Twin V2 - Bibliotek sort jakke."
    ],
    [
     "KLIP",
     "Forståelse",
     "Så du holder fast i den, selvom du ved, du er træt i morgen.",
-    "bibliotek-laeser-i-loungestol.mp4: Hagbarth sidder i en orange loungestol og læser"
+    "sofa-telefon-sent-aften.mp4: tilbage i den mørke stue, hånd med telefon under tæppet"
    ],
    [
     "KLIP",
     "Forståelse",
-    "På jobbet har et møde både en start og en slut.",
+    "Tænk på et møde på jobbet. Der ved du, hvornår det slutter.",
     "moedebord-kaffe-kontor.mp4: mødebord med kaffe og notesbog"
    ],
    [
     "AV",
     "Forståelse",
-    "Derhjemme har aftenen kun en start.",
+    "Men derhjemme er der ingen, der bestemmer, hvornår aftenen slutter.",
     "[MEDIUM] Look: Twin V2 - Bibliotek sort jakke."
    ],
    [
     "KLIP",
     "Forståelse",
-    "Og den slutter først, når du er faldet i søvn på sofaen.",
-    "sofa-telefon-sent-aften.mp4: tilbage i den mørke stue, telefonen og tæppet"
+    "Den slutter først, når du falder i søvn på sofaen.",
+    "telefon-scroll-moerke.mp4: tommelfingeren scroller videre i mørket"
    ],
    [
     "KLIP",
     "Handling",
-    "Så giv aftenen en slut. Sæt en alarm til kvart over ti.",
+    "Så bestem det selv i aften. Sæt en alarm til kvart over ti.",
     "telefon-alarm-kvart-over-ti.mp4: tommelfinger stiller en alarm på telefonen, 22.15"
    ],
    [
@@ -100,8 +100,8 @@
     "[TÆT] Nærbillede, zoom 1,25x. Look: Twin V2 - Bibliotek sort jakke. Tekst: Kommenter START"
    ]
   ],
-  "billedtekst": "Klokken er halv tolv søndag aften, og du skulle have været i seng for en time siden. Der er ingen, der holder dig oppe. Aftenen har bare ingen slut.\nPå jobbet har et møde både en start og en slut. Giv aftenen det samme: sæt en alarm til kvart over ti, og læg telefonen til opladning i køkkenet, når den ringer. Så har du energi til mere end jobbet i morgen.\nHvornår går du i seng en almindelig søndag?\nKommenter START, så viser den gratis test dig, hvor dit eget liv falder igennem.\n\n#søvn #hverdag\n\n🤖 Skabt med AI (avatar, stemme og video).",
-  "uperfekt": "Øhh: før \"Det kender jeg godt\" (som om han tænker sig om)",
+  "billedtekst": "Klokken er halv tolv søndag aften, og du skulle have været i seng for en time siden. Der er ingen, der holder dig oppe. Aftenen slutter bare ikke af sig selv.\nPå jobbet ved du, hvornår et møde slutter. Gør det samme med aftenen: sæt en alarm til kvart over ti, og læg telefonen til opladning i køkkenet, når den ringer. Så har du energi til mere end jobbet i morgen.\nHvornår går du i seng en almindelig søndag?\nKommenter START, så viser den gratis test dig, hvor dit eget liv falder igennem.\n\n#søvn #hverdag\n\n🤖 Skabt med AI (avatar, stemme og video).",
+  "uperfekt": "Øhh: før \"Og det forstår jeg godt\" (som om han tænker sig om)",
   "lyd": "Rolig tale, lidt lavere stemme i situationsdelen.",
   "stemning": "Situation først i en mørk stue om aftenen (uden ansigter), derefter Hagbarth i biblioteket på Kulturværftet. Ét avatar-miljø; [UDE] bruges ikke.",
   "kilde": "Kun baggrund: Kroese FM, Evers C, Adriaanse MA, de Ridder DTD (2014). Bedtime procrastination. Frontiers in Psychology 5:611. https://doi.org/10.3389/fpsyg.2014.00611. Ingen påstande fra studiet står i tale, skærmtekst, grafik eller billedtekst."
