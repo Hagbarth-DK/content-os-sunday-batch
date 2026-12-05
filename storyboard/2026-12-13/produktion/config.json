@@ -1,0 +1,91 @@
+{
+ "skaermtekst": "Klokken er *halv tolv*",
+ "beats": [
+  {
+   "type": "SIT",
+   "text": "Klokken er halv tolv, og du skulle have været i seng for en time siden. Der er ingen, der holder dig oppe.",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/sofa-telefon-sent-aften.mp4"
+  },
+  {
+   "type": "SIT",
+   "text": "Du sidder bare lidt endnu. Lige et afsnit mere.",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/telefon-scroll-moerke.mp4"
+  },
+  {
+   "type": "AV",
+   "text": "Øhh, og det forstår jeg godt. Aftenen er den eneste tid, der er din.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek sort jakke."
+  },
+  {
+   "type": "SIT",
+   "text": "Så du holder fast i den, selvom du ved, du er træt i morgen.",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/sofa-telefon-sent-aften.mp4"
+  },
+  {
+   "type": "SIT",
+   "text": "Tænk på et møde på jobbet. Der ved du, hvornår det slutter.",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/moedebord-kaffe-kontor.mp4"
+  },
+  {
+   "type": "AV",
+   "text": "Men derhjemme er der ingen, der bestemmer, hvornår aftenen slutter.",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek sort jakke."
+  },
+  {
+   "type": "SIT",
+   "text": "Den slutter først, når du falder i søvn på sofaen.",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/telefon-scroll-moerke.mp4"
+  },
+  {
+   "type": "SIT",
+   "text": "Så bestem det selv i aften. Sæt en alarm til kvart over ti.",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/telefon-alarm-kvart-over-ti.mp4"
+  },
+  {
+   "type": "SIT",
+   "text": "Når den ringer, lægger du telefonen til opladning i køkkenet.",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/telefon-oplader-koekken.mp4"
+  },
+  {
+   "type": "SIT",
+   "text": "Ikke for at være streng over for dig selv.",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/bibliotek-rejser-sig-og-gaar.mp4"
+  },
+  {
+   "type": "GRAF",
+   "text": "Men fordi du gerne vil have energi til mere end jobbet.",
+   "billede": "[MEDIUM] GRAF over avatar: Energi til mere end jobbet",
+   "grafik": [
+    [
+     "Energi",
+     "til mere end jobbet",
+     "energi"
+    ]
+   ]
+  },
+  {
+   "type": "AV",
+   "text": "Kommenter START, så viser den gratis test dig, hvor dit eget liv falder igennem.",
+   "billede": "[TÆT] Nærbillede, zoom 1,25x. Look: Twin V2 - Bibliotek sort jakke. Tekst: Kommenter START"
+  }
+ ],
+ "accent": [
+  "seng",
+  "ingen",
+  "endnu",
+  "afsnit",
+  "",
+  "din",
+  "træt",
+  "møde",
+  "slutter",
+  "ingen",
+  "sofaen",
+  "selv",
+  "alarm",
+  "køkkenet",
+  "streng",
+  "energi",
+  "START"
+ ]
+}
