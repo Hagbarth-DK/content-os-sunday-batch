@@ -1,8 +1,8 @@
 [
  {
   "id": "C1",
-  "dag": "Søndag 13/12-2026 · test af format C (uden for serien)",
-  "dato": "2026-12-13",
+  "dag": "Lørdag 5/12-2026 · test af format C (uden for serien)",
+  "dato": "2026-12-05",
   "titel": "Når aftenen ikke slutter af sig selv",
   "videoformat": "C",
   "soejle": "3. Kroppen som indgang",
@@ -84,13 +84,7 @@
    [
     "GRAF",
     "Udbytte",
-    "Men fordi i morgen er mandag,",
-    "GRAF over avatar: I morgen er det mandag"
-   ],
-   [
-    "GRAF",
-    "Udbytte",
-    "og du gerne vil have energi til mere end jobbet.",
+    "Men fordi du gerne vil have energi til mere end jobbet.",
     "GRAF over avatar: Energi til mere end jobbet"
    ],
    [
@@ -100,7 +94,7 @@
     "[TÆT] Nærbillede, zoom 1,25x. Look: Twin V2 - Bibliotek sort jakke. Tekst: Kommenter START"
    ]
   ],
-  "billedtekst": "Klokken er halv tolv søndag aften, og du skulle have været i seng for en time siden. Der er ingen, der holder dig oppe. Aftenen slutter bare ikke af sig selv.\nPå jobbet ved du, hvornår et møde slutter. Gør det samme med aftenen: sæt en alarm til kvart over ti, og læg telefonen til opladning i køkkenet, når den ringer. Så har du energi til mere end jobbet i morgen.\nHvornår går du i seng en almindelig søndag?\nKommenter START, så viser den gratis test dig, hvor dit eget liv falder igennem.\n\n#søvn #hverdag\n\n🤖 Skabt med AI (avatar, stemme og video).",
+  "billedtekst": "Klokken er halv tolv, og du skulle have været i seng for en time siden. Der er ingen, der holder dig oppe. Aftenen slutter bare ikke af sig selv.\nPå jobbet ved du, hvornår et møde slutter. Gør det samme med aftenen: sæt en alarm til kvart over ti, og læg telefonen til opladning i køkkenet, når den ringer. Så har du energi til mere end jobbet i morgen.\nHvornår går du i seng en almindelig hverdag?\nKommenter START, så viser den gratis test dig, hvor dit eget liv falder igennem.\n\n#søvn #hverdag\n\n🤖 Skabt med AI (avatar, stemme og video).",
   "uperfekt": "Øhh: før \"Og det forstår jeg godt\" (som om han tænker sig om)",
   "lyd": "Rolig tale, lidt lavere stemme i situationsdelen.",
   "stemning": "Situation først i en mørk stue om aftenen (uden ansigter), derefter Hagbarth i biblioteket på Kulturværftet. Ét avatar-miljø; [UDE] bruges ikke.",
