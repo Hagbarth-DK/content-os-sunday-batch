@@ -1,0 +1,101 @@
+{
+ "skaermtekst": "Når jeg får mere *overskud*",
+ "beats": [
+  {
+   "type": "AV",
+   "text": "Når jeg får mere overskud, går jeg en tur.",
+   "billede": "[TÆT] Look: Twin V2 - Kontor hvid væg v2."
+  },
+  {
+   "type": "SIT",
+   "text": "Det tænker du, når du kommer hjem og bare er træt.",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/haand-doerhaandtag-regn.mp4"
+  },
+  {
+   "type": "AV",
+   "text": "Og så venter du. Til i morgen og til dagen efter.",
+   "billede": "[MEDIUM] Look: Twin V2 - Kontor hvid væg v2."
+  },
+  {
+   "type": "SIT",
+   "text": "Det forstår jeg godt. Sofaen kalder også på mig.",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/bibliotek-laeser-i-loungestol.mp4"
+  },
+  {
+   "type": "AV",
+   "text": "Men overskuddet kan faktisk komme af, at du går i gang.",
+   "billede": "[TÆT] Look: Twin V2 - Kontor hvid væg v2."
+  },
+  {
+   "type": "GRAF",
+   "text": "Er du træt i forvejen, kan lidt rolig træning et par gange om ugen",
+   "billede": "[MEDIUM] GRAF over avatar: Lidt rolig træning · et par gange om ugen",
+   "grafik": [
+    [
+     "Lidt rolig træning",
+     "et par gange om ugen",
+     "lidt"
+    ]
+   ]
+  },
+  {
+   "type": "GRAF",
+   "text": "give dig mere energi. Det behøver ikke være hårdt.",
+   "billede": "[TÆT] GRAF over avatar: Mere energi · det behøver ikke være hårdt",
+   "grafik": [
+    [
+     "Mere energi",
+     "det behøver ikke være hårdt",
+     "mere"
+    ]
+   ]
+  },
+  {
+   "type": "AV",
+   "text": "Øhh, det tager bare nogle uger, så du skal blive ved.",
+   "billede": "[MEDIUM] Look: Twin V2 - Kontor hvid væg v2."
+  },
+  {
+   "type": "SIT",
+   "text": "Så vælg tre aftener om ugen, hvor du går en rolig tur,",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/bibliotek-rejser-sig-og-gaar.mp4"
+  },
+  {
+   "type": "SIT",
+   "text": "før du sætter dig i sofaen.",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/bibliotek-gaar-mod-kameraet.mp4"
+  },
+  {
+   "type": "GRAF",
+   "text": "Et kvarter er fint, og du kan tage den første i aften.",
+   "billede": "[MEDIUM] GRAF over avatar: Et kvarter er fint · du kan tage den første i aften",
+   "grafik": [
+    [
+     "Et kvarter er fint",
+     "du kan tage den første i aften",
+     "kvarter"
+    ]
+   ]
+  },
+  {
+   "type": "AV",
+   "text": "Kommenter START, så viser den gratis test dig, hvor din energi forsvinder hen.",
+   "billede": "[TÆT] Nærbillede, zoom 1,25x. Look: Twin V2 - Kontor hvid væg v2. Tekst: Kommenter START"
+  }
+ ],
+ "accent": [
+  "overskud",
+  "tænker",
+  "venter",
+  "morgen",
+  "forstår",
+  "sofaen",
+  "overskuddet",
+  "energi",
+  "behøver",
+  "uger",
+  "aftener",
+  "kvarter",
+  "START"
+ ]
+}

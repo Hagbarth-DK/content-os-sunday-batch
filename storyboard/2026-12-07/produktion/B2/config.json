@@ -1,0 +1,146 @@
+{
+ "skaermtekst": "Du har sat en *påmindelse*",
+ "beats": [
+  {
+   "type": "AV",
+   "text": "Du har sat en påmindelse på telefonen: Gå en tur i aften.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek sort jakke."
+  },
+  {
+   "type": "SIT",
+   "text": "Klokken syv dukker den op. Og der sidder du så i sofaen.",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/kalender-paa-telefon.mp4"
+  },
+  {
+   "type": "SIT",
+   "text": "Så prøver du med en seddel til dig selv i stedet.",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/haand-skriver-brev.mp4"
+  },
+  {
+   "type": "GRAF",
+   "text": "Men sedlen skal vinde over sofaen hver eneste aften.",
+   "billede": "[TÆT] GRAF over avatar: Sedlen mod sofaen · hver aften",
+   "grafik": [
+    [
+     "Sedlen mod sofaen",
+     "hver aften",
+     "sedlen"
+    ]
+   ]
+  },
+  {
+   "type": "AV",
+   "text": "Jeg bygger systemer til daglig, og én ting har jeg lært:",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek sort jakke."
+  },
+  {
+   "type": "SIT",
+   "text": "Når noget går i stå, er det sjældent, fordi folk ikke vil.",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/kontor-skriver-paa-pc.mp4"
+  },
+  {
+   "type": "GRAF",
+   "text": "Det er systemet. Og sådan er det også derhjemme.",
+   "billede": "[MEDIUM] GRAF over avatar: Det er systemet · også derhjemme",
+   "grafik": [
+    [
+     "Det er systemet",
+     "også derhjemme",
+     "det"
+    ]
+   ]
+  },
+  {
+   "type": "AV",
+   "text": "Øhh, jeg vil sige det sådan her: På jobbet ville vi aldrig løse det med flere påmindelser. Vi ændrer rammerne,",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek sort jakke."
+  },
+  {
+   "type": "GRAF",
+   "text": "så det rigtige valg også er det letteste.",
+   "billede": "[TÆT] GRAF over avatar: Ændr rammerne · så det rigtige valg er det letteste",
+   "grafik": [
+    [
+     "Ændr rammerne",
+     "så det rigtige valg er det letteste",
+     "så"
+    ]
+   ]
+  },
+  {
+   "type": "GRAF",
+   "text": "Det kan du gøre derhjemme i tre trin.",
+   "billede": "[MEDIUM] GRAF over avatar: Tre trin derhjemme",
+   "grafik": [
+    [
+     "Tre trin derhjemme",
+     "",
+     "tre"
+    ]
+   ]
+  },
+  {
+   "type": "GRAF",
+   "text": "Et: bestem dig for, hvad du vil i aften, for eksempel en gåtur.",
+   "billede": "[TÆT] GRAF over avatar: 1. Bestem, hvad du vil i aften · for eksempel en gåtur",
+   "grafik": [
+    [
+     "1. Bestem, hvad du vil i aften",
+     "for eksempel en gåtur",
+     "bestem"
+    ]
+   ]
+  },
+  {
+   "type": "SIT",
+   "text": "To: læg tøjet og skoene frem,",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/traeningstoej-lagt-frem-aften.mp4"
+  },
+  {
+   "type": "SIT",
+   "text": "så du ser dem, lige når du kommer ind ad døren.",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/traeningstaske-i-entre.mp4"
+  },
+  {
+   "type": "AV",
+   "text": "Tre: gør det lidt sværere at ende i sofaen. Læg fjernbetjeningen i en skuffe.",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek sort jakke."
+  },
+  {
+   "type": "GRAF",
+   "text": "Så skal du ikke kæmpe den samme kamp med dig selv hver aften.",
+   "billede": "[MEDIUM] GRAF over avatar: Ikke den samme kamp hver aften",
+   "grafik": [
+    [
+     "Ikke den samme kamp hver aften",
+     "",
+     "ikke"
+    ]
+   ]
+  },
+  {
+   "type": "AV",
+   "text": "Kommenter START, så viser den gratis test dig, hvor det typisk går i stå for dig derhjemme.",
+   "billede": "[TÆT] Nærbillede, zoom 1,25x. Look: Twin V2 - Bibliotek sort jakke. Tekst: Kommenter START"
+  }
+ ],
+ "accent": [
+  "påmindelse",
+  "klokken",
+  "sidder",
+  "prøver",
+  "sedlen",
+  "systemer",
+  "systemet",
+  "derhjemme",
+  "påmindelser",
+  "rammerne",
+  "derhjemme",
+  "gåtur",
+  "skoene",
+  "sværere",
+  "fjernbetjeningen",
+  "kæmpe",
+  "START"
+ ]
+}
