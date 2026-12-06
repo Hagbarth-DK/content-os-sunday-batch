@@ -1,0 +1,133 @@
+{
+ "skaermtekst": "\"På *jobbet* får jeg alt gjort\"",
+ "beats": [
+  {
+   "type": "AV",
+   "text": "På jobbet får jeg alt gjort.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek polo og vest."
+  },
+  {
+   "type": "SIT",
+   "text": "Men mit eget liv kommer bagerst. Kender du det?",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/notesbog-plan-streget-over.mp4"
+  },
+  {
+   "type": "SIT",
+   "text": "Og så tænker du: På mandag. Så starter jeg for alvor.",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/kalender-dato-cirkles.mp4"
+  },
+  {
+   "type": "AV",
+   "text": "Og mandagen giver faktisk et skub, fordi den føles som en ny begyndelse.",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek polo og vest."
+  },
+  {
+   "type": "SIT",
+   "text": "Men så kommer tirsdag, og jobbet tager over igen.",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/speedbaad-taber-fart.mp4"
+  },
+  {
+   "type": "SIT",
+   "text": "Jeg har brugt mere end 25 år",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/kontor-skriver-paa-pc.mp4"
+  },
+  {
+   "type": "GRAF",
+   "text": "på at få systemer til at holde i virksomheder,",
+   "billede": "[MEDIUM] GRAF over avatar: Mere end 25 år · systemer, der skal holde",
+   "grafik": [
+    [
+     "Mere end 25 år",
+     "systemer, der skal holde",
+     "på"
+    ]
+   ]
+  },
+  {
+   "type": "AV",
+   "text": "også når konsulenten ikke er der. Og jeg kender det fra mig selv.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek polo og vest."
+  },
+  {
+   "type": "SIT",
+   "text": "Jeg har givet det meste på arbejdet... og så har jeg ikke flyttet mig privat.",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/orkanens-oje-kontor.mp4"
+  },
+  {
+   "type": "AV",
+   "text": "På jobbet venter du ikke på en mandag.",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek polo og vest."
+  },
+  {
+   "type": "GRAF",
+   "text": "Et projekt starter, når nogen siger: Nu starter vi.",
+   "billede": "[TÆT] GRAF over avatar: Et projekt starter, når nogen siger: Nu starter vi",
+   "grafik": [
+    [
+     "Et projekt starter, når nogen siger: Nu starter vi",
+     "",
+     "projekt"
+    ]
+   ]
+  },
+  {
+   "type": "GRAF",
+   "text": "Så det behøver ikke være mandag. Du kan starte i dag.",
+   "billede": "[MEDIUM] GRAF over avatar: Det behøver ikke være mandag · start i dag",
+   "grafik": [
+    [
+     "Det behøver ikke være mandag",
+     "start i dag",
+     "det"
+    ]
+   ]
+  },
+  {
+   "type": "SIT",
+   "text": "I mit forløb bygger vi det system,",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/statusmoede-med-sig-selv.mp4"
+  },
+  {
+   "type": "SIT",
+   "text": "du har på jobbet, ind i dit eget liv.",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/hullet-rettes-i-proces.mp4"
+  },
+  {
+   "type": "GRAF",
+   "text": "Vi starter med kroppen, fordi energien er det, alt andet hviler på.",
+   "billede": "[TÆT] GRAF over avatar: Foundation for High Performance™ · vi starter med kroppen",
+   "grafik": [
+    [
+     "Foundation for High Performance™",
+     "vi starter med kroppen",
+     "vi"
+    ]
+   ]
+  },
+  {
+   "type": "AV",
+   "text": "Kommenter START, så viser den gratis test dig, hvor du kan starte allerede i dag.",
+   "billede": "[TÆT] Nærbillede, zoom 1,25x. Look: Twin V2 - Bibliotek polo og vest. Tekst: Kommenter START"
+  }
+ ],
+ "accent": [
+  "jobbet",
+  "bagerst",
+  "kender",
+  "tænker",
+  "starter",
+  "begyndelse",
+  "tirsdag",
+  "virksomheder",
+  "kender",
+  "arbejdet",
+  "flyttet",
+  "jobbet",
+  "projekt",
+  "behøver",
+  "starte",
+  "forløb",
+  "energien",
+  "START"
+ ]
+}

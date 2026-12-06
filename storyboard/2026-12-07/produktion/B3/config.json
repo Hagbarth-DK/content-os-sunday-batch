@@ -1,0 +1,121 @@
+{
+ "skaermtekst": "14 *minutter* i byen",
+ "beats": [
+  {
+   "type": "AV",
+   "text": "14 minutter i byen. Eller 14 minutter i skoven.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte."
+  },
+  {
+   "type": "GRAF",
+   "text": "Hvad tror du, der giver mest energi?",
+   "billede": "[MEDIUM] GRAF over avatar: By eller skov · hvad giver mest energi?",
+   "grafik": [
+    [
+     "By eller skov",
+     "hvad giver mest energi?",
+     "hvad"
+    ]
+   ]
+  },
+  {
+   "type": "SIT",
+   "text": "Onsdag aften tænker du, at turen må vente til skoven i weekenden.",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/haand-doerhaandtag-regn.mp4"
+  },
+  {
+   "type": "AV",
+   "text": "Og så bliver det ikke til noget i dag.",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte."
+  },
+  {
+   "type": "GRAF",
+   "text": "I et forsøg løb unge studerende roligt i 14 minutter,",
+   "billede": "[TÆT] GRAF over avatar: Unge studerende · 14 minutters rolig løb",
+   "grafik": [
+    [
+     "Unge studerende",
+     "14 minutters rolig løb",
+     "unge"
+    ]
+   ]
+  },
+  {
+   "type": "GRAF",
+   "text": "nogle i et naturreservat og andre på en løbebane i byen.",
+   "billede": "[MEDIUM] GRAF over avatar: Naturreservat · løbebane i byen",
+   "grafik": [
+    [
+     "Naturreservat",
+     "løbebane i byen",
+     "naturreservat"
+    ]
+   ]
+  },
+  {
+   "type": "GRAF",
+   "text": "Bagefter havde de fået lige meget ekstra energi, uanset hvor de løb.",
+   "billede": "[TÆT] GRAF over avatar: Lige meget ekstra energi · by eller natur",
+   "grafik": [
+    [
+     "Lige meget ekstra energi",
+     "by eller natur",
+     "lige"
+    ]
+   ]
+  },
+  {
+   "type": "AV",
+   "text": "Det var et lille forsøg, og de målte lige bagefter.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte."
+  },
+  {
+   "type": "GRAF",
+   "text": "Men du behøver ikke en skov for at få et løft af en kort løbetur.",
+   "billede": "[MEDIUM] GRAF over avatar: Et løft af en kort løbetur · også i byen",
+   "grafik": [
+    [
+     "Et løft af en kort løbetur",
+     "også i byen",
+     "løft"
+    ]
+   ]
+  },
+  {
+   "type": "SIT",
+   "text": "Så find en rute på et kvarter, lige fra din egen dør.",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/gaasko-ved-doeren-bilnoegler.mp4"
+  },
+  {
+   "type": "GRAF",
+   "text": "Ud ad døren, rundt om blokken og hjem igen.",
+   "billede": "[MEDIUM] GRAF over avatar: Ud ad døren · rundt om blokken · hjem igen",
+   "grafik": [
+    [
+     "Ud ad døren",
+     "rundt om blokken · hjem igen",
+     "døren"
+    ]
+   ]
+  },
+  {
+   "type": "AV",
+   "text": "Kommenter START, så viser den gratis test dig, hvad der typisk holder dig i sofaen om aftenen.",
+   "billede": "[TÆT] Nærbillede, zoom 1,25x. Look: Twin V2 - Bibliotek lyseblå skjorte. Tekst: Kommenter START"
+  }
+ ],
+ "accent": [
+  "minutter",
+  "minutter",
+  "energi",
+  "weekenden",
+  "bliver",
+  "naturreservat",
+  "bagefter",
+  "bagefter",
+  "behøver",
+  "kvarter",
+  "blokken",
+  "START"
+ ]
+}
