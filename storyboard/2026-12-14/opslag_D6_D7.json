@@ -1,0 +1,214 @@
+[
+ {
+  "id": "D6",
+  "dag": "Tirsdag 15/12-2026 · Kroppen først, del 6 af 8",
+  "dato": "2026-12-15",
+  "titel": "Kroppen først 6: Nu er det endelig din tid",
+  "hooktype": "Modsigelse",
+  "kildeniveau": "I billedteksten",
+  "look": "Twin V2 - Kontor hvid væg v2",
+  "skaermtekst": "Halv elleve om *aftenen*",
+  "billedtekst": "Kroppen først · del 6 af 8. Ny del i morgen.\nHalv elleve om aftenen, og nu er det endelig din tid. Så bliver du lige siddende med telefonen lidt endnu. Det føles som en belønning, men det er et lån, og det er dig selv, der betaler det tilbage i morgen.\nHvad laver du typisk kl. halv elleve om aftenen?\nForskere ved Monash University fulgte næsten 20.000 voksne med et aktivitetsarmbånd i et år (PNAS 2025). Dem, der faldt i søvn omkring kl. 21, bevægede sig i snit cirka en halv time mere om dagen end dem, der faldt i søvn omkring kl. 1. Og når de samme mennesker faldt i søvn tidligere end normalt, bevægede de sig også mere dagen efter. Det gjaldt mest, når de sov lige så længe, som de plejede. Det er en sammenhæng, ikke et bevis for, at sengetiden er årsagen.\nMit greb: Sæt en alarm i aften til kvart over ti. Når den ringer, lægger du telefonen i køkkenet og går i seng.\nKommenter START, så viser den gratis test dig, hvor dine aftener forsvinder hen.\n\n#energi #søvn\n\n🤖 Skabt med AI (avatar, stemme og video).",
+  "uperfekt": "Pause: efter \"Du har fortjent tid til dig selv,\"",
+  "stemning": "Ét miljø (Twin V2 - Kontor hvid væg v2); [UDE] bruges ikke.",
+  "beats": [
+   [
+    "AV",
+    "Hook",
+    "Halv elleve om aftenen, og nu er det endelig din tid.",
+    "[TÆT] Look: Twin V2 - Kontor hvid væg v2."
+   ],
+   [
+    "KLIP",
+    "Hook",
+    "Så du bliver lige siddende med telefonen lidt endnu.",
+    "sofa-telefon-sent-aften.mp4: mørk stue sent på aftenen, hånd med telefon, lille ur på bordet"
+   ],
+   [
+    "AV",
+    "Hook",
+    "Det føles som en belønning. Men det er et lån.",
+    "[MEDIUM] Look: Twin V2 - Kontor hvid væg v2."
+   ],
+   [
+    "GRAF",
+    "Hook",
+    "Og det er dig selv, der betaler det tilbage i morgen.",
+    "GRAF over avatar: Et lån · du betaler i morgen"
+   ],
+   [
+    "KLIP",
+    "Indsats",
+    "Du har sikkert sagt til dig selv, at i aften går du tidligt i seng.",
+    "telefon-scroll-moerke.mp4: tommelfinger på telefonen i sofaen, skærmen sløret"
+   ],
+   [
+    "KLIP",
+    "Indsats",
+    "Og så blev klokken alligevel tolv.",
+    "notesbog-plan-streget-over.mp4: planen i notesbogen bliver streget over"
+   ],
+   [
+    "AV",
+    "Mekanik",
+    "Du har fortjent tid til dig selv, det er der ingen tvivl om.",
+    "[TÆT] Look: Twin V2 - Kontor hvid væg v2."
+   ],
+   [
+    "KLIP",
+    "Mekanik",
+    "Men tager du den fra søvnen, så går det ud over dig i morgen.",
+    "cykelstyr-cykelsti-morgen.mp4: cykelstyr på cykelstien en tidlig morgen"
+   ],
+   [
+    "GRAF",
+    "Mekanik",
+    "Dem, der går tidligere i seng, bevæger sig i snit mere dagen efter.",
+    "GRAF over avatar: Tidligere i seng · i snit mere bevægelse dagen efter"
+   ],
+   [
+    "AV",
+    "Mekanik",
+    "Det beviser ikke, at det er sengetiden, der gør det.",
+    "[MEDIUM] Look: Twin V2 - Kontor hvid væg v2."
+   ],
+   [
+    "GRAF",
+    "Mekanik",
+    "Men de to ting hænger sammen.",
+    "GRAF over avatar: Ikke et bevis · men en sammenhæng"
+   ],
+   [
+    "KLIP",
+    "Udbytte",
+    "Så sæt en alarm på telefonen i aften. Kvart over ti.",
+    "telefon-alarm-kvart-over-ti.mp4: alarmen på telefonen viser kvart over ti"
+   ],
+   [
+    "KLIP",
+    "Udbytte",
+    "Når den ringer, lægger du telefonen i køkkenet og går i seng.",
+    "telefon-oplader-koekken.mp4: hånd lægger telefonen fra sig på køkkenbordet"
+   ],
+   [
+    "GRAF",
+    "Udbytte",
+    "Så skal du ikke betale for aftenen i morgen.",
+    "GRAF over avatar: Alarm kl. 22.15 · telefonen i køkkenet · i seng"
+   ],
+   [
+    "AV",
+    "CTA",
+    "Kommenter START, så viser den gratis test dig, hvor dine aftener forsvinder hen.",
+    "[TÆT] Nærbillede, zoom 1,25x. Look: Twin V2 - Kontor hvid væg v2. Tekst: Kommenter START"
+   ]
+  ],
+  "videoformat": "A",
+  "soejle": "3. Kroppen som indgang",
+  "tragt": "Activate",
+  "indholdstype": "Konkret greb",
+  "maanedsfokus": "December 2026: Kroppen først",
+  "lyd": "Rolig tale.",
+  "manuskript": "Halv elleve om aftenen, og nu er det endelig din tid. Så du bliver lige siddende med telefonen lidt endnu. Det føles som en belønning. Men det er et lån. Og det er dig selv, der betaler det tilbage i morgen. Du har sikkert sagt til dig selv, at i aften går du tidligt i seng. Og så blev klokken alligevel tolv. Du har fortjent tid til dig selv, det er der ingen tvivl om. Men tager du den fra søvnen, så går det ud over dig i morgen. Dem, der går tidligere i seng, bevæger sig i snit mere dagen efter. Det beviser ikke, at det er sengetiden, der gør det. Men de to ting hænger sammen. Så sæt en alarm på telefonen i aften. Kvart over ti. Når den ringer, lægger du telefonen i køkkenet og går i seng. Så skal du ikke betale for aftenen i morgen. Kommenter START, så viser den gratis test dig, hvor dine aftener forsvinder hen."
+ },
+ {
+  "id": "D7",
+  "dag": "Onsdag 16/12-2026 · Kroppen først, del 7 af 8",
+  "dato": "2026-12-16",
+  "titel": "Kroppen først 7: Du tager lige en pause",
+  "hooktype": "Observation",
+  "kildeniveau": "I talen",
+  "look": "Twin V2 - Bibliotek polo og vest",
+  "skaermtekst": "Nu tager du lige en *pause*",
+  "billedtekst": "Kroppen først · del 7 af 8. Ny del i morgen.\nNu tager du lige en pause, så kan du mere bagefter. Det siger alle jo. Men når du kommer hjem, bliver ti minutter i sofaen nemt til hele aftenen.\nHvornår slutter din pause, når du kommer hjem?\nEn gennemgang af 22 studier om korte pauser på højst 10 minutter i arbejdet viste, at folk i snit følte sig lidt mere friske og lidt mindre trætte bagefter. Samlet set fik de ikke målbart mere fra hånden. Studierne handler om pauser i arbejdet, ikke om aftenen.\nMit greb: Læg træningstøjet frem, før du sætter dig i sofaen i dag. Når kaffen er drukket, er pausen slut.\nKommenter START, så viser den gratis test dig, hvor dit eget liv falder igennem.\n\n#energi #hverdag\n\n🤖 Skabt med AI (avatar, stemme og video).",
+  "uperfekt": "Øhh: før \"Og når du kommer hjem\"",
+  "stemning": "Ét miljø (Twin V2 - Bibliotek polo og vest); [UDE] bruges ikke.",
+  "beats": [
+   [
+    "AV",
+    "Hook",
+    "Nu tager du lige en pause, så kan du mere bagefter.",
+    "[TÆT] Look: Twin V2 - Bibliotek polo og vest."
+   ],
+   [
+    "KLIP",
+    "Hook",
+    "Det siger alle jo. Det er til dit eget bedste.",
+    "bibliotek-saetter-sig-med-kaffe.mp4: Hagbarth sætter sig med en kop kaffe i biblioteket"
+   ],
+   [
+    "AV",
+    "Hook",
+    "Og du får det så godt bagefter, bla bla bla.",
+    "[MEDIUM] Look: Twin V2 - Bibliotek polo og vest."
+   ],
+   [
+    "GRAF",
+    "Mekanik",
+    "Forskere har samlet 22 studier om korte pauser i arbejdet.",
+    "GRAF over avatar: 22 studier · korte pauser i arbejdet"
+   ],
+   [
+    "GRAF",
+    "Mekanik",
+    "I snit følte folk sig lidt mere friske og lidt mindre trætte bagefter.",
+    "GRAF over avatar: I snit · lidt mere frisk · lidt mindre træt"
+   ],
+   [
+    "GRAF",
+    "Mekanik",
+    "Men samlet set fik de ikke målbart mere fra hånden.",
+    "GRAF over avatar: Samlet set · ikke målbart mere fra hånden"
+   ],
+   [
+    "AV",
+    "Mekanik",
+    "Så pausen giver dig et pusterum. Men den får dig ikke i gang igen.",
+    "[TÆT] Look: Twin V2 - Bibliotek polo og vest."
+   ],
+   [
+    "KLIP",
+    "Indsats",
+    "Og når du kommer hjem, bliver ti minutter i sofaen nemt til hele aftenen.",
+    "traeningstaske-i-entre.mp4: jakken hænges op i entréen, lige kommet hjem"
+   ],
+   [
+    "AV",
+    "Indsats",
+    "Det er ikke dig, der fejler. Pausen har bare ingen slutning.",
+    "[MEDIUM] Look: Twin V2 - Bibliotek polo og vest."
+   ],
+   [
+    "KLIP",
+    "Udbytte",
+    "Så læg træningstøjet frem, før du sætter dig i sofaen i dag.",
+    "traeningstoej-lagt-frem-aften.mp4: hænder lægger træningstøj frem på en stol, aftenlys"
+   ],
+   [
+    "KLIP",
+    "Udbytte",
+    "Når kaffen er drukket, er pausen slut, og tøjet kommer på.",
+    "bibliotek-rejser-sig-og-gaar.mp4: Hagbarth rejser sig og går"
+   ],
+   [
+    "GRAF",
+    "Udbytte",
+    "Så ved du, hvornår pausen er slut, før du sætter dig.",
+    "GRAF over avatar: Tøjet frem · kaffen drukket · tøjet på"
+   ],
+   [
+    "AV",
+    "CTA",
+    "Kommenter START, så viser den gratis test dig, hvor dit eget liv falder igennem.",
+    "[TÆT] Nærbillede, zoom 1,25x. Look: Twin V2 - Bibliotek polo og vest. Tekst: Kommenter START"
+   ]
+  ],
+  "videoformat": "A",
+  "soejle": "3. Kroppen som indgang",
+  "tragt": "Activate",
+  "indholdstype": "Konkret greb",
+  "maanedsfokus": "December 2026: Kroppen først",
+  "lyd": "Rolig tale.",
+  "manuskript": "Nu tager du lige en pause, så kan du mere bagefter. Det siger alle jo. Det er til dit eget bedste. Og du får det så godt bagefter, bla bla bla. Forskere har samlet 22 studier om korte pauser i arbejdet. I snit følte folk sig lidt mere friske og lidt mindre trætte bagefter. Men samlet set fik de ikke målbart mere fra hånden. Så pausen giver dig et pusterum. Men den får dig ikke i gang igen. Og når du kommer hjem, bliver ti minutter i sofaen nemt til hele aftenen. Det er ikke dig, der fejler. Pausen har bare ingen slutning. Så læg træningstøjet frem, før du sætter dig i sofaen i dag. Når kaffen er drukket, er pausen slut, og tøjet kommer på. Så ved du, hvornår pausen er slut, før du sætter dig. Kommenter START, så viser den gratis test dig, hvor dit eget liv falder igennem."
+ }
+]
