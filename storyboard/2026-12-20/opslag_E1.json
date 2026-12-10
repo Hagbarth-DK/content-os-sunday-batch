@@ -1,0 +1,140 @@
+[
+ {
+  "id": "E1",
+  "dag": "Søndag 20/12-2026 · December 2026: Kroppen først (uge 51)",
+  "dato": "2026-12-20",
+  "titel": "Jeg kan ikke slappe af, før det hele er klaret",
+  "videoformat": "A",
+  "soejle": "4. Systemet og ansvaret",
+  "tragt": "Attract",
+  "indholdstype": "Konkret greb",
+  "hooktype": "Sætningen de selv siger",
+  "kildeniveau": "I talen",
+  "maanedsfokus": "December 2026: Kroppen først",
+  "vinkel": "Uge 51-vinklen: Når december æder aftenerne · det, du skal nå inden jul, kører rundt i hovedet hele aftenen; en konkret plan kan få det ud af hovedet, før det er lavet",
+  "look": "Twin V2 - Bibliotek lyseblå skjorte",
+  "skaermtekst": "Jeg kan ikke *slappe af*",
+  "faktatjek": "Mangler",
+  "beats": [
+   [
+    "AV",
+    "Hook",
+    "Jeg kan ikke slappe af, før det hele er klaret.",
+    "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "KLIP",
+    "Genkendelse",
+    "Det tænker du måske her lige før jul.",
+    "sofa-telefon-sent-aften.mp4: mørk stue om aftenen, hånd med telefon under et tæppe, lille ur på bordet"
+   ],
+   [
+    "GRAF",
+    "Genkendelse",
+    "Gaverne, julemaden og den opgave på jobbet, der skal være færdig før ferien.",
+    "GRAF over avatar: Gaverne · julemaden · opgaven på jobbet"
+   ],
+   [
+    "KLIP",
+    "Genkendelse",
+    "Og så kører det hele rundt i hovedet, også når du er gået i seng.",
+    "telefon-scroll-moerke.mp4: tommelfinger på telefonen i mørket, skærmen sløret"
+   ],
+   [
+    "AV",
+    "Genkendelse",
+    "Hvad er det, der kører rundt hos dig i aften?",
+    "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "AV",
+    "Forståelse",
+    "Det overraskende er,",
+    "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "GRAF",
+    "Forståelse",
+    "at du godt kan få en opgave ud af hovedet, før den er lavet.",
+    "GRAF over avatar: Ud af hovedet · før den er lavet"
+   ],
+   [
+    "KLIP",
+    "Forståelse",
+    "Forskere testede det i en række korte forsøg med studerende.",
+    "bibliotek-laeser-blad.mp4: Hagbarth læser i et blad i biblioteket, tæt på"
+   ],
+   [
+    "GRAF",
+    "Forståelse",
+    "Opgaver, de ikke havde gjort færdige, blev ved med at dukke op i tankerne.",
+    "GRAF over avatar: Ufærdig opgave · dukker op igen og igen"
+   ],
+   [
+    "GRAF",
+    "Forståelse",
+    "Men når de skrev en konkret plan for opgaven, så stoppede det.",
+    "GRAF over avatar: Konkret plan · så stoppede det"
+   ],
+   [
+    "AV",
+    "Forståelse",
+    "Opgaven var jo stadig ikke lavet, den havde bare fået en plan.",
+    "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "KLIP",
+    "Jobreglen",
+    "På jobbet får en opgave en dato og et næste skridt.",
+    "orkanens-oje-kontor.mp4: skrivebord i et åbent kontor, notesbog og kaffekop står stille, sløret travlhed omkring"
+   ],
+   [
+    "GRAF",
+    "Jobreglen",
+    "Derhjemme har den hverken en dato eller et næste skridt.",
+    "GRAF over avatar: Derhjemme · ingen dato · intet næste skridt"
+   ],
+   [
+    "KLIP",
+    "Handling",
+    "Så tag den opgave, der fylder mest, og skriv tre ting på en seddel:",
+    "haand-skriver-brev.mp4: en hånd skriver med fyldepen på et ark"
+   ],
+   [
+    "GRAF",
+    "Handling",
+    "Hvornår du gør den, hvor du gør den, og hvad det første skridt er.",
+    "GRAF over avatar: Hvornår · hvor · første skridt"
+   ],
+   [
+    "KLIP",
+    "Udbytte",
+    "Så har den fået sin plads,",
+    "kalender-dato-cirkles.mp4: hånd tegner en cirkel om en dato i en papirkalender"
+   ],
+   [
+    "GRAF",
+    "Udbytte",
+    "og så kan det være lettere at få den ud af hovedet i aften.",
+    "GRAF over avatar: Lettere at få den ud af hovedet"
+   ],
+   [
+    "AV",
+    "CTA",
+    "Kommenter START, så viser den gratis test dig, hvor jobbet følger med dig hjem.",
+    "[TÆT] Nærbillede, zoom 1,25x. Look: Twin V2 - Bibliotek lyseblå skjorte. Tekst: Kommenter START"
+   ]
+  ],
+  "gemini": {
+   "4": "Seeren ser et mørkt soveværelse en vinteraften: en hånd på dynen og en telefon på natbordet, der lyser kort op. Prompt: \"POV, dark bedroom on a winter evening, a hand resting on a duvet, a phone on the bedside table lights up briefly, calm, no faces, no readable text, vertical 9:16, 1080p, natural light, documentary style\". Længde 5 sek., 9:16, 1080p. Erstatter telefon-scroll-moerke.mp4 i beat 4."
+  },
+  "billedtekst": "Her lige før jul kører det hele rundt i hovedet: gaverne, julemaden og den opgave på jobbet, der skal være færdig før ferien.\nHvad er det, der kører rundt hos dig i aften?\nI en række korte forsøg med studerende blev opgaver, de ikke havde gjort færdige, ved med at dukke op i tankerne. Men når de skrev en konkret plan for opgaven, så stoppede det, selvom opgaven stadig ikke var lavet (Masicampo og Baumeister, 2011). Det var laboratorieforsøg, ikke målinger af folks aftener derhjemme.\nMit greb: Tag den opgave, der fylder mest, og skriv på en seddel, hvornår du gør den, hvor du gør den, og hvad det første skridt er.\nKommenter START, så viser den gratis test dig, hvor jobbet følger med dig hjem.\n\n#jul #hverdag\n\n🤖 Skabt med AI (avatar, stemme og video).",
+  "uperfekt": "Pause: efter \"Det overraskende er,\" (kort tænkepause, før \"at du godt kan få en opgave ud af hovedet\")",
+  "lyd": "Rolig tale.",
+  "stemning": "Ét miljø (Twin V2 - Bibliotek lyseblå skjorte); [UDE] bruges ikke.",
+  "foelelse": "Lettelse: det er ikke dig, der ikke kan slappe af; opgaven mangler bare en plads, og den kan du give den i aften.",
+  "koebsgrund": "Det system, du har på jobbet (dato og næste skridt), bygget ind i dit eget liv, så aftenen ikke går med at tænke på det, du ikke har nået.",
+  "spaendingsfelt": "Tre vinkler (trin 1b, ufiltreret): (1) Konfronterende: \"Du tror, du er ansvarlig, når du tænker på opgaven hele aftenen. Du er bare i gang med at bruge aftenen på den uden at lave den.\" Følelse: stik af genkendelse. Købsgrund: at få aftenerne tilbage. (2) Empatisk: \"Her lige før jul er der bare meget.\" Gaver, julemad og den opgave, der skal være færdig før ferien. Det er ikke dig, der er dårlig til at slappe af; der er mere end normalt, og det hele kører rundt i hovedet. Følelse: lettelse. Købsgrund: at blive mødt af en, der forstår, at der er meget. (3) System-analytisk: \"På jobbet får en opgave en dato og et næste skridt.\" Derhjemme får den ingen af delene, så den bliver ved med at dukke op. I forsøg (Masicampo og Baumeister 2011) kunne tankerne slippe en ufærdig opgave, når folk skrev en konkret plan. Følelse: kontrol. Købsgrund: systemet fra jobbet bygget ind i dit eget liv. Spændingsfelt: Man tror, at hovedet først kan slippe opgaven, når den er lavet, og at det at tænke på den er ansvar. Men det er den bekvemme udgave: at tænke på den koster aftenen og flytter intet. Ansvaret er at give den en plads. Bekvemmelighedslinsen: Hvor gør bekvemmeligheden os passive? Det er bekvemt at lade opgaven køre i hovedet, for så føles det, som om man tager den alvorligt, uden at man skal beslutte noget. Mindste skridt, der giver kontrollen tilbage: tre ting på en seddel (hvornår, hvor, første skridt). Hvem har bestemt reglen \"man kan ikke slappe af, før alt er klaret\"? Ingen; det er en tanke, der lyder ansvarlig. Valgt: (3) med varmen fra (2), tone aikido.",
+  "noter": "Omskrivning 1 10/12-2026 (efter gatekeeper 🔴): rodårsag: forskningens \"let go\" var oversat direkte til \"slippe\", så opgaven blev den, der slipper (\"en opgave kan slippe\", \"tankerne kan slippe den\"); seeren skulle tolke, hvem der slipper hvad. Linje 10 var to korte konstateringer i træk. · gjort anderledes: sagt som det, seeren selv oplever: \"du godt kan få en opgave ud af hovedet, før den er lavet\" (beat 6 og grafik), \"så stoppede det\" (beat 9, grafik og billedtekst), \"Opgaven var jo stadig ikke lavet, den havde bare fået en plan\" (én talt sætning med \"jo\"), og grebets udbytte er delt i to beats: \"Så har den fået sin plads, / og så kan det være lettere at få den ud af hovedet i aften\" (Hagbarths råd med \"kan\", ikke et fund). Ordet \"slippe\" er væk fra tale, grafik og billedtekst. Beat 6 er delt efter \"Det overraskende er,\" (klip-rytme; tænkepausen ligger samme sted). 18 beats. Faktatjek 2c køres igen, fordi påstandens ordlyd er ændret.\n\nKørsel 10/12-2026 (planlagt, ubemandet skrivekørsel, køen 20.–24/12). Videoformat: A · Talking head med KLIP og GRAF. Indholdstype: Konkret greb (én handling i aften: tre ting på en seddel for den opgave, der fylder mest). Tone: aikido.\nHook-type: Sætningen de selv siger (seerens egen tanke som første sætning, Scripting Framework → Første sætning); 17/12 var Jeg-form, så rotationen holder. Ingen serie (uge 51–53 fortsætter fokus uden nummerering).\nKildeniveau: I talen. Begrundelse: folkemyte (\"man kan ikke slappe af, før det er klaret\"), men studiet er selv overraskelsen (\"en opgave kan slippe, før den er lavet\"), og påstanden ville lyde utroværdig uden afsender. Formen er \"Det overraskende er …\" og \"Forskere testede det …\", ikke \"en undersøgelse viser\". 17/12 var Kun baggrund, så der er ikke to i træk med I talen.\nFaktatjek 1c 10/12-2026 (separat agent): holder med forbehold. Forbehold i talen: \"kan\", \"korte forsøg med studerende\", planen skal være konkret. Forbehold i billedteksten: laboratorieforsøg, ikke aftener derhjemme. Må ikke siges: at planen fjerner tankerne, giver ro eller bedre søvn, mindsker stress, \"Zeigarnik-effekten\", at det virker for alle. Talen siger \"så kan du lettere slippe den i aften\" som Hagbarths råd ved grebet, ikke som fund. 65 %/33 % bruges ikke (ikke set i artiklen).\nKnowledge Hub-kilder: Messaging (led 1–3, kendt for), hook-biblioteket (søjle 4: Sætningen de selv siger er brugt 3/11 og 11/11, Billede er åben plads; valgt Sætningen, fordi den bærer seerens tanke), Brand Voice/sprogreferencen og Rettelsesloggen (kalenderen alene får ikke tingene gjort, derfor \"dato og næste skridt\" og ikke \"sæt det i kalenderen\"), Content Pillars (søjle 4), Offer (testen, ingen pris).\nAfstand: del 5 (14/12) handlede om at lukke jobbet ved døren; her er det den ufærdige opgave, der kører i hovedet, og grebet er en plan på papir, ikke en lukning. CTA-udbyttet \"hvor jobbet følger med dig hjem\" er nyt.\nLook: ét look, Twin V2 - Bibliotek lyseblå skjorte (ikke brugt 16.–17/12), [TÆT]/[MEDIUM] som beskæring.\nB-roll: kun eksisterende klip i assets/situationer (skykørslen kan ikke nå Gemini via Chrome). Beat 4 har en Gemini-instruks (soveværelse om natten). Kun beat 2 (sofa-telefon-sent-aften.mp4) går igen fra forrige opslag (17/12); de øvrige klip er ikke brugt 16.–17/12.\nUperfekt: Pause efter \"Det overraskende er,\" (seneste 5: Omformulering 14/12, Pause 15/12, Øhh 16/12, Omformulering 17/12; Omformulering er mest brugt og var dagen før).\nIdé: Den ufærdige opgave, der fylder hele aftenen (Idébank https://app.notion.com/p/420be9a8e3e68181acffc28dd88eb68a).\nKilde: Masicampo EJ, Baumeister RF (2011). Consider it done! Plan making can eliminate the cognitive effects of unfulfilled goals. J Pers Soc Psychol 101(4):667-683. https://doi.org/10.1037/a0024192 — seks laboratorieforsøg med universitetsstuderende; ufærdige mål gav påtrængende tanker og dårligere præstation i en anden opgave; en konkret plan fjernede effekterne. Ingen kendte replikationer eller tilbagetrækning. Baggrund: Ghibellini & Meier (2025) fandt ingen bedre hukommelse for ufærdige opgaver, men en tendens til at genoptage dem."
+ }
+]
