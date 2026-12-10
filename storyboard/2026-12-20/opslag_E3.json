@@ -1,0 +1,132 @@
+[
+ {
+  "id": "E3",
+  "dag": "Tirsdag 22/12-2026 · December 2026: Kroppen først (uge 52)",
+  "dato": "2026-12-22",
+  "titel": "Jeg missede gåturen i går",
+  "videoformat": "A",
+  "soejle": "2. Speedbåden",
+  "tragt": "Attract",
+  "indholdstype": "Konkret greb",
+  "hooktype": "Billede",
+  "kildeniveau": "I talen",
+  "maanedsfokus": "December 2026: Kroppen først",
+  "vinkel": "Uge 52-vinklen: Juledage uden at starte forfra · én misset dag i julen er ikke en genstart; speedbåden taber lidt fart, når du slipper gassen, men starter kun forfra, hvis du slukker motoren",
+  "look": "Hagbarth Twin V2 - Video -- 2 (skov og blå jakke)",
+  "skaermtekst": "Jeg missede *gåturen* i går",
+  "faktatjek": "Mangler",
+  "beats": [
+   [
+    "AV",
+    "Hook",
+    "Jeg missede gåturen i går.",
+    "[TÆT] Look: Hagbarth Twin V2 - Video -- 2."
+   ],
+   [
+    "KLIP",
+    "Hook",
+    "Så kan jeg lige så godt vente til januar.",
+    "gaasko-ved-doeren-bilnoegler.mp4: gåskoene står ved døren, hånden tager bilnøglerne i stedet"
+   ],
+   [
+    "AV",
+    "Genkendelse",
+    "Det tænker du måske, når julen har taget en dag fra dig.",
+    "[UDE] Look: Hagbarth Twin V2 - Video -- 2."
+   ],
+   [
+    "GRAF",
+    "Genkendelse",
+    "Men én misset dag er ikke det samme som at starte forfra.",
+    "GRAF over avatar: Én misset dag · ikke en ny start"
+   ],
+   [
+    "AV",
+    "Billede",
+    "Jeg ser det lidt som en speedbåd.",
+    "[TÆT] Look: Hagbarth Twin V2 - Video -- 2."
+   ],
+   [
+    "KLIP",
+    "Billede",
+    "Den bruger masser af kraft på at komme op i fart.",
+    "speedbaad-i-fart.mp4: hvid speedbåd i høj fart mod kameraet, roligt blåt vand"
+   ],
+   [
+    "KLIP",
+    "Billede",
+    "Slipper du gassen et øjeblik, taber den bare lidt fart.",
+    "speedbaad-taber-fart.mp4: hvid speedbåd på vandet, set forfra, sætter farten ned"
+   ],
+   [
+    "GRAF",
+    "Billede",
+    "Slukker du motoren helt, så skal du starte forfra.",
+    "GRAF over avatar: Slukket motor · start forfra"
+   ],
+   [
+    "GRAF",
+    "Forståelse",
+    "Forskere i London fulgte en gruppe mennesker i tolv uger,",
+    "GRAF over avatar: Fulgt i 12 uger"
+   ],
+   [
+    "KLIP",
+    "Forståelse",
+    "mens de prøvede at gøre én ny ting hver dag, for eksempel lidt motion.",
+    "gaatur-foedder-vaade-blade.mp4: fødder går på fortov med våde efterårsblade"
+   ],
+   [
+    "GRAF",
+    "Forståelse",
+    "Når de sprang én dag over,",
+    "GRAF over avatar: Én dag sprunget over"
+   ],
+   [
+    "GRAF",
+    "Forståelse",
+    "betød det næsten ingenting for, om det blev noget, de gjorde helt af sig selv.",
+    "GRAF over avatar: Næsten ingen forskel"
+   ],
+   [
+    "AV",
+    "Forståelse",
+    "Men husk, at det gælder én dag. Ikke hele julen.",
+    "[MEDIUM] Look: Hagbarth Twin V2 - Video -- 2."
+   ],
+   [
+    "KLIP",
+    "Handling",
+    "Så mit greb er: Tag gåturen igen i dag, på samme tidspunkt som du plejer.",
+    "haand-doerhaandtag-regn.mp4: en hånd på dørhåndtaget i entréen, holder en pause og trykker håndtaget ned"
+   ],
+   [
+    "GRAF",
+    "Handling",
+    "Og gør den kortere, hvis der er familie på besøg.",
+    "GRAF over avatar: Samme tid · kortere tur"
+   ],
+   [
+    "AV",
+    "Udbytte",
+    "Så har du kun sluppet gassen. Motoren kører stadig.",
+    "[UDE] Look: Hagbarth Twin V2 - Video -- 2."
+   ],
+   [
+    "AV",
+    "CTA",
+    "Kommenter START, så viser den gratis test dig, hvad der typisk får dig til at stoppe helt.",
+    "[TÆT] Nærbillede, zoom 1,25x. Look: Hagbarth Twin V2 - Video -- 2. Tekst: Kommenter START"
+   ]
+  ],
+  "gemini": {},
+  "billedtekst": "Jeg missede gåturen i går, så kan jeg lige så godt vente til januar. Det tænker du måske, når julen har taget en dag fra dig.\nHvad sker der hos dig, når du har misset en dag?\nÉn misset dag er ikke det samme som at starte forfra. Jeg ser det lidt som en speedbåd: Slipper du gassen et øjeblik, taber den bare lidt fart. Den skal kun starte forfra, hvis du slukker motoren helt.\nForskere ved University College London fulgte en gruppe mennesker i tolv uger, mens de prøvede at gøre én ny ting med mad, drikke eller motion hver dag. Når de sprang én enkelt dag over, betød det næsten ingenting for, om det blev noget, de gjorde helt af sig selv (Lally m.fl., 2010). Deltagerne vurderede det selv, og studiet så kun på én dag ad gangen, ikke flere dage i træk.\nMit greb: Tag gåturen igen i dag, på samme tidspunkt som du plejer, og gør den kortere, hvis der er familie på besøg.\nKommenter START, så viser den gratis test dig, hvad der typisk får dig til at stoppe helt.\n\n#jul #hverdag\n\n🤖 Skabt med AI (avatar, stemme og video).",
+  "uperfekt": "Omformulering: før \"Jeg ser det lidt som en speedbåd.\" (fx \"Øhh, jeg vil sige det på en anden måde.\")",
+  "lyd": "Rolig tale.",
+  "stemning": "Ét miljø (Hagbarth Twin V2 - Video -- 2, skov og blå jakke); [TÆT]/[UDE] som beskæring, [MEDIUM] ved forbeholdet.",
+  "foelelse": "Lettelse: en dag, julen tog, sætter dig ikke tilbage til start.",
+  "koebsgrund": "At slippe for at starte forfra igen og igen, hver gang hverdagen bliver afbrudt.",
+  "spaendingsfelt": "Tre vinkler (trin 1b, ufiltreret): (1) Konfronterende: \"Januar er ikke en ny start. Det er bare en dyrere start.\" Den, der venter til januar efter én misset dag, slukker selv motoren. Følelse: stik af genkendelse. Købsgrund: at slippe for at betale startprisen igen. (2) Empatisk: \"Julen tager dage fra alle.\" Det er ikke dig, der svigter; der er familie, mad og besøg. Følelse: lettelse. Købsgrund: at blive mødt med forståelse og en vej videre. (3) System-analytisk: speedbåden (Brand Compass, signatur): mest kraft på at komme op i fart; slipper du speederen, taber du lidt fart; slukker du motoren, starter du forfra. Lally m.fl. (2010): én misset dag betød næsten ingenting for, hvor automatisk handlingen blev. Brand Compass, Den svære midte: \"Én misset dag er ikke en genstart\". Følelse: kontrol. Købsgrund: et system, der holder motoren i gang. Spændingsfelt: alt-eller-intet føles som høje standarder, men det er det, der slukker motoren. Bekvemmelighedslinsen: Hvor gør bekvemmeligheden os passive? Det er bekvemt at erklære julen for tabt, for så behøver man ikke gøre noget før januar. Mindste skridt: samme tidspunkt i dag, kortere tur. Hvem har bestemt, at man skal starte forfra efter en misset dag? Ingen; det er en regel, man selv har lavet. Valgt: (3) med varmen fra (2), tone aikido.",
+  "noter": "Omskrivning 1 10/12-2026 (efter gatekeeper 🟡): rodårsag: billedteksten var skrevet som en forkortelse af talen, så forberedelsen af speedbåden faldt ud (samme fejl som Rettelsesloggen 5/12); \"speederen\" hører til en bil; \"betød det næsten ingenting\" sagde ikke, hvad det betød noget for; \"Det var deres egen vurdering\" kunne ikke afkodes; fire \"Men\" i talen. · gjort anderledes: billedteksten har nu pointen og \"Jeg ser det lidt som en speedbåd:\" før billedet; \"gassen\" i stedet for \"speederen\" (beat 7, beat 16 og billedtekst); fundet er delt i to beats: \"Når de sprang én dag over, / betød det næsten ingenting for, om det blev noget, de gjorde helt af sig selv\" (kildens automatik i hverdagsord, også i billedteksten); \"Deltagerne vurderede det selv\"; beat 8 starter med \"Slukker du\" (ét \"Men\" mindre). Påstandens ordlyd er ændret, så faktatjek 2c køres igen. 17 beats.\n\nFaktatjek 2c 10/12-2026 (separat agent): Holder ikke på beat 10 (\"for eksempel en gåtur\" – gåture står ikke i studiet; deltagerne valgte mad, drikke eller motion, eksemplet i artiklen er 15 minutters løb) → rettet til \"for eksempel lidt motion\"; gå-klippet bliver stående som illustration. Ny agent dømmer igen.\n\nKørsel 10/12-2026 (planlagt, ubemandet skrivekørsel, køen 20.–24/12). Videoformat: A · Talking head med KLIP og GRAF. Indholdstype: Konkret greb (én handling i dag: tag gåturen igen på samme tidspunkt, kortere, hvis der er besøg). Tone: aikido.\nHook-type: Billede (speedbåden bærer opslaget; Låste regler, vinkel 5). Første sætning er seerens egen tanke (Scripting Framework → Første sætning). Billedet er forberedt (Rettelseslog 5/12): seerens tanke → pointen (\"én misset dag er ikke det samme som at starte forfra\") → \"Jeg ser det lidt som en speedbåd\" → billedet. 21/12 var Modsigelse, så rotationen holder.\nKildeniveau: I talen. Begrundelse: autoritetsmyte-lignende overbevisning (\"misser jeg én dag, er det ødelagt\") står svagt uden afsender, og studiet bærer pointen; formen er \"Forskere i London fulgte …\", ikke \"en undersøgelse viser\". 21/12 var I billedteksten, så der er ikke to i træk.\nFaktatjek 1c 10/12-2026 (separat agent): holder med forbehold. Overholdt: kun én dag (\"Men husk, at det gælder én dag. Ikke hele julen.\" i talen og \"kun på én dag ad gangen, ikke flere dage i træk\" i billedteksten), selvrapporteret, ingen 66 dage, ordet \"vane\" er ikke brugt. \"Tag den op igen\" står som Hagbarths greb, ikke som fund. Må ikke siges: at man godt kan misse flere dage eller hele julen, at det er ligegyldigt at misse, at intet går tabt.\nKnowledge Hub-kilder: Brand Compass (speedbåden som signatur, Den svære midte: én misset dag er ikke en genstart), Messaging (speedbåden), hook-biblioteket (søjle 2: Billede er åben plads), Brand Voice/sprogreferencen og Rettelsesloggen (billedet skal forberedes), Content Pillars (søjle 2), Offer (testen, ingen pris).\nAfstand: 17/12 (del 8) handlede om dagen efter en droppet gåtur (ét svar før sengetid, ingen skældud); her er det julen og alt-eller-intet med januar, og grebet er samme tidspunkt i dag, kortere tur. Gåsko-klippet går igen fra 17/12 (forrige gåtur-opslag) og har ingen bedre afløser i biblioteket. 24/11 (\"Nu er jeg tilbage ved start\") havde samme tema; her er det bundet til julen og bærer kilden. CTA-udbyttet \"hvad der typisk får dig til at stoppe helt\" er nyt.\nLook: ét look, Hagbarth Twin V2 - Video -- 2 (skov og blå jakke, ikke brugt siden 3/12), [TÆT]/[UDE] som beskæring og [MEDIUM] ved forbeholdet.\nB-roll: kun eksisterende klip i assets/situationer; ingen Gemini-instrukser. Intet klip er brugt 21/12.\nUperfekt: Omformulering før \"Jeg ser det lidt som en speedbåd.\" (seneste 5: Øhh 16/12, Omformulering 17/12, Pause 20/12, Øhh 21/12; Omformulering er ikke brugt de to seneste dage).\nIdé: Månedsfokus december, uge 52: \"Én misset dag er ikke en genstart (Brand Compass, Den svære midte; skal faktatjekkes)\". Ikke i idébanken som egen række.\nKilde: Lally P, van Jaarsveld CHM, Potts HWW, Wardle J (2010). How are habits formed: Modelling habit formation in the real world. European Journal of Social Psychology 40(6):998-1009. https://doi.org/10.1002/ejsp.674 — 96 frivillige (82 analyseret) gentog én spise-, drikke- eller motionshandling dagligt i 12 uger og vurderede selv automatikken; enkeltstående udeladelser (140 tilfælde hos 55 deltagere) gav i snit et fald på 0,29 point og ingen langvarig effekt: \"Missing one opportunity … did not materially affect the habit formation process.\" Flere dage i træk er ikke testet."
+ }
+]
