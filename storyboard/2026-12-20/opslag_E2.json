@@ -1,0 +1,126 @@
+[
+ {
+  "id": "E2",
+  "dag": "Mandag 21/12-2026 · December 2026: Kroppen først (uge 52)",
+  "dato": "2026-12-21",
+  "titel": "I juleferien får jeg endelig tid",
+  "videoformat": "A",
+  "soejle": "2. Speedbåden",
+  "tragt": "Activate",
+  "indholdstype": "System-guide",
+  "hooktype": "Modsigelse",
+  "kildeniveau": "I billedteksten",
+  "maanedsfokus": "December 2026: Kroppen først",
+  "vinkel": "Uge 52-vinklen: Juledage uden at starte forfra · sovepuden \"i juleferien får jeg tid\" skubber det store til januar; del det op, og tag første bid nu",
+  "look": "Twin V2 - Kontor hvid væg v2",
+  "skaermtekst": "I juleferien får jeg *tid*",
+  "faktatjek": "Mangler",
+  "beats": [
+   [
+    "AV",
+    "Hook",
+    "I juleferien får jeg tid til det.",
+    "[TÆT] Look: Twin V2 - Kontor hvid væg v2."
+   ],
+   [
+    "KLIP",
+    "Genkendelse",
+    "Det siger du om det, du har skubbet foran dig hele efteråret.",
+    "notesbog-plan-streget-over.mp4: hånd vender side i notesbogen, planen er streget over"
+   ],
+   [
+    "GRAF",
+    "Genkendelse",
+    "Kælderen, træningen eller det projekt, der venter derhjemme.",
+    "GRAF over avatar: Kælderen · træningen · projektet derhjemme"
+   ],
+   [
+    "GRAF",
+    "Genkendelse",
+    "Hvad er det, du har gemt til juleferien?",
+    "GRAF over avatar: Hvad har du gemt til juleferien?"
+   ],
+   [
+    "AV",
+    "Indsats",
+    "Men juleferien bliver hurtigt fyldt op med familie, mad og besøg.",
+    "[TÆT] Look: Twin V2 - Kontor hvid væg v2."
+   ],
+   [
+    "AV",
+    "Indsats",
+    "Og når opgaven er stor, føles det tungt bare at gå i gang med den.",
+    "[MEDIUM] Look: Twin V2 - Kontor hvid væg v2."
+   ],
+   [
+    "GRAF",
+    "Indsats",
+    "Så ender den med at ligge til januar igen.",
+    "GRAF over avatar: Ligger til januar igen"
+   ],
+   [
+    "AV",
+    "Mekanik",
+    "Men du behøver ikke en hel fridag for at komme i gang.",
+    "[TÆT] Look: Twin V2 - Kontor hvid væg v2."
+   ],
+   [
+    "KLIP",
+    "Jobreglen",
+    "På jobbet deler du jo også et stort projekt op i mindre opgaver.",
+    "kontor-skriver-paa-pc.mp4: Hagbarth skriver på pc ved skrivebordet, notesbog på bordet"
+   ],
+   [
+    "GRAF",
+    "Udbytte",
+    "Det kan du også gøre derhjemme, og jeg har to råd.",
+    "GRAF over avatar: To råd derhjemme"
+   ],
+   [
+    "KLIP",
+    "Udbytte",
+    "Et: Del opgaven op i små bidder, der hver tager et kvarters tid.",
+    "statusmoede-med-sig-selv.mp4: hånd lægger notesbog og pen på et bord, tom stol overfor, morgenlys"
+   ],
+   [
+    "GRAF",
+    "Udbytte",
+    "Og tag kun den første bid i dag.",
+    "GRAF over avatar: 1 · Små bidder · kun den første i dag"
+   ],
+   [
+    "KLIP",
+    "Udbytte",
+    "To: Sæt et flueben, hver gang en bid er gjort.",
+    "opgave-afkrydset-paa-liste.mp4: hånd sætter flueben ud for opgaver på en papirliste"
+   ],
+   [
+    "AV",
+    "Udbytte",
+    "Fluebenet er der for at give dig lyst til at tage den næste.",
+    "[MEDIUM] Look: Twin V2 - Kontor hvid væg v2."
+   ],
+   [
+    "GRAF",
+    "Udbytte",
+    "Så er du allerede i gang, når januar kommer.",
+    "GRAF over avatar: I gang, før januar kommer"
+   ],
+   [
+    "AV",
+    "CTA",
+    "Kommenter START, så viser den gratis test dig, hvor du typisk går i stå.",
+    "[TÆT] Nærbillede, zoom 1,25x. Look: Twin V2 - Kontor hvid væg v2. Tekst: Kommenter START"
+   ]
+  ],
+  "gemini": {},
+  "billedtekst": "I juleferien får jeg tid til det. Det siger du om det, du har skubbet foran dig hele efteråret. Men juleferien bliver hurtigt fyldt op med familie, mad og besøg.\nHvad er det, du har gemt til juleferien?\nJeg har to råd, du kan bruge igen og igen: 1) Del opgaven op i små bidder, der hver tager et kvarters tid, og tag kun den første i dag. 2) Sæt et flueben, hver gang en bid er gjort.\nI et forsøg arbejdede 238 voksne et kvarter med en opgave, de selv havde udskudt. Når opgaven var delt op i små dele, arbejdede de mere aktivt med den. Dem, der også fik lidt ros på skærmen efter hver del, havde mere lyst til at blive ved. Det var deres egen vurdering. Hverken opdelingen eller rosen fik flere til at gøre opgaven færdig (Garg og Schooler, 2026). Fluebenet er mit eget råd, det kommer ikke fra forsøget.\nKommenter START, så viser den gratis test dig, hvor du typisk går i stå.\n\n#jul #hverdag\n\n🤖 Skabt med AI (avatar, stemme og video).",
+  "uperfekt": "Øhh: før \"Og når opgaven er stor\"",
+  "lyd": "Rolig tale.",
+  "stemning": "Ét miljø (Twin V2 - Kontor hvid væg v2); [UDE] bruges ikke.",
+  "foelelse": "Lettelse: du behøver ikke vente på de store, frie dage; den første lille bid kan tages i dag.",
+  "koebsgrund": "At slippe for at skubbe det, der betyder noget for dig selv, fra ferie til ferie, fordi det føles for stort at gå i gang med.",
+  "spaendingsfelt": "Tre vinkler (trin 1b, ufiltreret): (1) Konfronterende: \"Juleferien er ikke en tom uge. Den er den mest fyldte uge, du har.\" Du gemmer det store til de frie dage, og hvert år ender det i januar. Følelse: stik af genkendelse. Købsgrund: at stoppe med at skubbe sig selv fra ferie til ferie. (2) Empatisk: \"Det er ikke mærkeligt, at du venter på tid.\" Når noget er stort, føles det rigtigt at vente på en hel dag til det. Følelse: lettelse. Købsgrund: at blive vist en lettere vej ind. (3) System-analytisk: \"På jobbet deler du et stort projekt op.\" Ingen starter et projekt med hele projektet; man tager første opgave og sætter flueben. Garg og Schooler (2026): opdeling gav lettere start, ros undervejs mere lyst til at blive ved. Følelse: kontrol. Købsgrund: systemet fra jobbet bygget ind i dit eget liv. Spændingsfelt: At gemme det til ferien føles som at tage det alvorligt, men det er en sovepude, der fjerner tidspresset (Brand Compass: sovepuder, der føles som optimisme). Det store bliver liggende, fordi det er stort, ikke fordi tiden mangler. Bekvemmelighedslinsen: Hvor gør bekvemmeligheden os passive? Det er bekvemt at vente på en dag, hvor det hele kan gøres på én gang, for så skal der ikke besluttes noget i dag. Mindste skridt: én bid på et kvarter i dag og et flueben. Hvem har bestemt, at store ting kræver store, frie dage? Ingen; på jobbet gør vi det modsatte. Valgt: (3) med (1)'s kant om ferien, tone aikido.",
+  "noter": "Omskrivning 1 10/12-2026 (efter gatekeeper 🔴): rodårsag: forsøgets forbehold var presset ind i én sætning i billedteksten med et \"det\", der kunne pege på både rosen og opdelingen; \"mit råd er to ting\" lød oversat; beat 5's caféklip passede ikke til \"familie, mad og besøg\"; skærmteksten stoppede midt i sætningen. · gjort anderledes: ét forbehold pr. sætning, og det er sagt, hvad det handler om (\"Det var deres egen vurdering. Hverken opdelingen eller rosen fik flere til at gøre opgaven færdig.\"); \"jeg har to råd\" i tale (beat 10) og billedtekst; \"Fluebenet er mit eget råd, det kommer ikke fra forsøget.\"; beat 5 er nu avatar ([TÆT]) i stedet for et klip, der ikke passer, og Gemini-instruksen er fjernet; første sætning er \"I juleferien får jeg tid til det.\", så skærmteksten \"I juleferien får jeg tid\" er en hel sætning på 5 ord. Ingen videnskabelig påstand er ændret (kun forbeholdets ordlyd); faktatjek 2c køres igen.\n\nKørsel 10/12-2026 (planlagt, ubemandet skrivekørsel, køen 20.–24/12). Videoformat: A · Talking head med KLIP og GRAF. Indholdstype: System-guide (to dele, der hænger sammen og kan bruges igen og igen: 1) del opgaven op i bidder på et kvarter og tag kun den første i dag, 2) sæt et flueben, hver gang en bid er gjort, så du får lyst til den næste). Tone: aikido.\nHook-type: Modsigelse (sovepuden \"i juleferien får jeg tid\" udfordres ved at vise prisen: den ender i januar igen; Låste regler, vinkel 3). Første sætning er seerens egen sætning (Scripting Framework → Første sætning), modsigelsen kommer i beat 8. 20/12 var Sætningen de selv siger, så rotationen holder.\nKildeniveau: I billedteksten. Begrundelse: folkemyte (\"store ting kræver en hel fridag\"), som Hagbarths råd og jobreglen bærer i talen; forsøgets forbehold (små opgaver på et kvarter, ros fra programmet, selvrapporteret, ingen forskel i gennemførelse) kan ikke siges kort i talen. 20/12 var I talen, så der er ikke to i træk.\nFaktatjek 1c 10/12-2026 (separat agent): holder med forbehold. Overholdt: \"belønning\" er ikke testet som noget, man giver sig selv, så fluebenet står som Hagbarths råd, ikke som fund; talen siger intet om store projekter som fund; billedteksten siger \"arbejdede mere aktivt med den\" (rettet efter faktatjek 2c: forsøget målte ikke, hvor let folk kom i gang) og \"mere lyst til at blive ved\" og at det ikke fik flere til at gøre opgaven færdig. Må ikke siges: at opdeling får dig til at gøre det færdigt, at forskning viser, at du skal belønne dig selv, at det virker på store projekter, at ros gav mere engagement.\nKnowledge Hub-kilder: Messaging (led 3: systemet fra jobbet bygget ind i dit eget liv), hook-biblioteket (søjle 2: Modsigelse er åben plads), Brand Compass (sovepuder, der føles som optimisme; speedbåden: starter forfra), Brand Voice/sprogreferencen og Rettelsesloggen, Content Pillars (søjle 2), Offer (testen, ingen pris).\nAfstand: 20/12 handlede om den ufærdige opgave, der kører i hovedet (plan på papir); her er det det store, der gemmes til ferien (del op og flueben). Ingen kernesætning går igen. 22/11 (\"Nytårsforsæt holder aldrig\") handlede om januar som startdato; her er januar kun prisen, ikke emnet. CTA-udbyttet \"hvor du typisk går i stå\" er nyt i forhold til 14.–20/12.\nLook: ét look, Twin V2 - Kontor hvid væg v2 (ikke brugt 16.–20/12), [TÆT]/[MEDIUM] som beskæring.\nB-roll: kun eksisterende klip i assets/situationer (skykørslen kan ikke nå Gemini via Chrome). Ingen Gemini-instrukser. Intet klip er brugt 20/12.\nUperfekt: Øhh før \"Og når opgaven er stor\" (seneste 5: Pause 15/12, Øhh 16/12, Omformulering 17/12, Pause 20/12; Pause var dagen før).\nIdé: Del opgaven op, så du kommer i gang (Idébank https://app.notion.com/p/42fbe9a8e3e681809691e38803e59b0a).\nKilde: Garg A, Schooler JW (2026). Breaking Procrastination Down: Differential Effects of Subtasking and Reinforcement on Engagement and Persistence. Behavioral Sciences 16(10):1832. https://doi.org/10.3390/bs16101832 — onlineforsøg, 238 voksne amerikanere analyseret (379 tilmeldt), en udskudt opgave på ca. 15 min.; opdeling i 3–5 deldele gav klart mere selvrapporteret engagement end kontrol (d=1,22 og 1,67); ros på skærmen efter hver deldel gav mere lyst til at fortsætte end opdeling alene (d=0,43), men ikke mere engagement; ingen forskel i gennemførelse (91–95 %). Ikke præregistreret."
+ }
+]
