@@ -1,0 +1,156 @@
+[
+ {
+  "id": "D8",
+  "dag": "Torsdag 17/12-2026 · Kroppen først, del 8 af 8",
+  "dato": "2026-12-17",
+  "titel": "Kroppen først 8: Hvorfor gør jeg det ikke bare?",
+  "hooktype": "Jeg-form",
+  "kildeniveau": "Kun baggrund",
+  "look": "Twin V2 - Bibliotek sort jakke",
+  "skaermtekst": "Hvorfor går jeg *ikke* bare en tur?",
+  "billedtekst": "Kroppen først · del 8 af 8. Sidste del i serien.\nHvorfor går jeg ikke bare en tur? Det spørgsmål kommer tit dagen efter, du igen har droppet den.\nJeg vidste selv en masse om kost og motion, men jeg gjorde det ikke altid. I 2011 fik jeg en blodprop i hjertet. Det var ikke viden, jeg manglede.\nHvad gør du dagen efter, du har droppet gåturen?\nNår noget glipper i et projekt på jobbet, spørger vi ikke, hvis skyld det er. Vi kigger på resultatet og spørger: Hvad gør vi nu? Det samme kan du gøre derhjemme. Skriv ét svar ned, før du går i seng i aften: Hvad er det mindste, jeg kan gøre i morgen? Og stop så der. Du skal ikke skælde dig selv ud.\nDet er sådan et system, vi bygger i Foundation for High Performance™: det, du kan på jobbet, bygget ind i dit eget liv. Vi starter med kroppen, fordi energien er det, alt andet hviler på. Forløbet er betalt, og du kommer ind via den gratis test og en optagelsessamtale til første hold.\nVil du se, hvor du typisk starter forfra? Skriv START i kommentarerne, så får du den gratis test.\n\n#ansvar #hverdag\n\n🤖 Skabt med AI (avatar, stemme og video).",
+  "uperfekt": "Omformulering: før \"Jeg har arbejdet med systemer i virksomheder i mere end 25 år.\"",
+  "stemning": "Ét miljø (Twin V2 - Bibliotek sort jakke).",
+  "beats": [
+   [
+    "AV",
+    "Hook",
+    "Hvorfor går jeg ikke bare en tur?",
+    "[TÆT] Look: Twin V2 - Bibliotek sort jakke."
+   ],
+   [
+    "AV",
+    "Genkendelse",
+    "Jeg vidste jo en masse om kost og motion.",
+    "[MEDIUM] Look: Twin V2 - Bibliotek sort jakke."
+   ],
+   [
+    "GRAF",
+    "Genkendelse",
+    "Men jeg gjorde det ikke altid selv.",
+    "GRAF over avatar: Vidste meget · gjorde det ikke altid"
+   ],
+   [
+    "GRAF",
+    "Genkendelse",
+    "I 2011 fik jeg en blodprop i hjertet.",
+    "GRAF over avatar: 2011 · blodprop i hjertet"
+   ],
+   [
+    "AV",
+    "Genkendelse",
+    "Det var ikke viden, jeg manglede.",
+    "[TÆT] Look: Twin V2 - Bibliotek sort jakke."
+   ],
+   [
+    "KLIP",
+    "Genkendelse",
+    "Måske kender du det med gåturen, der igen ikke blev til noget.",
+    "gaasko-ved-doeren-bilnoegler.mp4: gåskoene står ved døren, hånden tager bilnøglerne i stedet"
+   ],
+   [
+    "GRAF",
+    "Genkendelse",
+    "Hvad gør du dagen efter, du har droppet den?",
+    "GRAF over avatar: Hvad gør du dagen efter?"
+   ],
+   [
+    "AV",
+    "Indsats",
+    "Måske tænker du: Hvad er der galt med mig?",
+    "[MEDIUM] Look: Twin V2 - Bibliotek sort jakke."
+   ],
+   [
+    "GRAF",
+    "Indsats",
+    "Når du skælder dig selv ud, føles det som ansvar.",
+    "GRAF over avatar: Skælde sig selv ud · føles som ansvar"
+   ],
+   [
+    "KLIP",
+    "Indsats",
+    "Men næste aften sidder du samme sted.",
+    "sofa-telefon-sent-aften.mp4: mørk stue om aftenen, hånd med telefon under et tæppe, lille ur på bordet"
+   ],
+   [
+    "KLIP",
+    "Indsats",
+    "Og så starter du forfra igen.",
+    "notesbog-plan-streget-over.mp4: hånd vender side i notesbogen, planen er streget over"
+   ],
+   [
+    "AV",
+    "Autoritet",
+    "Jeg har arbejdet med systemer i virksomheder i mere end 25 år.",
+    "[TÆT] Look: Twin V2 - Bibliotek sort jakke."
+   ],
+   [
+    "KLIP",
+    "Jobreglen",
+    "Og når noget glipper i et projekt,",
+    "hullet-rettes-i-proces.mp4: hånd sætter en cirkel om ét trin i en procesoversigt og retter det"
+   ],
+   [
+    "GRAF",
+    "Jobreglen",
+    "så spørger vi ikke, hvis skyld det er.",
+    "GRAF over avatar: Ikke: Hvis skyld er det?"
+   ],
+   [
+    "KLIP",
+    "Jobreglen",
+    "Vi kigger på resultatet og spørger: Hvad gør vi nu?",
+    "moedebord-kaffe-kontor.mp4: mødebord med kaffe, notesbog og papirer i et mødelokale"
+   ],
+   [
+    "AV",
+    "Udbytte",
+    "Det samme kan du gøre derhjemme.",
+    "[MEDIUM] Look: Twin V2 - Bibliotek sort jakke."
+   ],
+   [
+    "KLIP",
+    "Udbytte",
+    "Skriv ét svar ned, før du går i seng i aften:",
+    "haand-skriver-i-notesbog.mp4: en hånd skriver i en notesbog, kaffekop ved siden af"
+   ],
+   [
+    "GRAF",
+    "Udbytte",
+    "Hvad er det mindste, jeg kan gøre i morgen?",
+    "GRAF over avatar: Hvad er det mindste, jeg kan gøre i morgen?"
+   ],
+   [
+    "GRAF",
+    "Udbytte",
+    "Og så stopper du der. Du skal ikke skælde dig selv ud.",
+    "GRAF over avatar: Ét svar · ingen skældud"
+   ],
+   [
+    "KLIP",
+    "Tilbud",
+    "Det er sådan et system, vi bygger i mit forløb,",
+    "statusmoede-med-sig-selv.mp4: hånd lægger notesbog og pen på et bord, tom stol overfor, morgenlys"
+   ],
+   [
+    "GRAF",
+    "Tilbud",
+    "så det, du kan på jobbet, også virker i dit eget liv.",
+    "GRAF over avatar: Foundation for High Performance™ · det, du kan på jobbet, i dit eget liv"
+   ],
+   [
+    "AV",
+    "CTA",
+    "Vil du se, hvor du typisk starter forfra? Så skriv START i kommentarerne.",
+    "[TÆT] Nærbillede, zoom 1,25x. Look: Twin V2 - Bibliotek sort jakke. Tekst: Skriv START"
+   ]
+  ],
+  "videoformat": "A",
+  "soejle": "2. Speedbåden",
+  "tragt": "Ascend",
+  "indholdstype": "Tilbud",
+  "maanedsfokus": "December 2026: Kroppen først",
+  "lyd": "Rolig tale.",
+  "manuskript": "Hvorfor går jeg ikke bare en tur? Jeg vidste jo en masse om kost og motion. Men jeg gjorde det ikke altid selv. I 2011 fik jeg en blodprop i hjertet. Det var ikke viden, jeg manglede. Måske kender du det med gåturen, der igen ikke blev til noget. Hvad gør du dagen efter, du har droppet den? Måske tænker du: Hvad er der galt med mig? Når du skælder dig selv ud, føles det som ansvar. Men næste aften sidder du samme sted. Og så starter du forfra igen. Jeg har arbejdet med systemer i virksomheder i mere end 25 år. Og når noget glipper i et projekt, så spørger vi ikke, hvis skyld det er. Vi kigger på resultatet og spørger: Hvad gør vi nu? Det samme kan du gøre derhjemme. Skriv ét svar ned, før du går i seng i aften: Hvad er det mindste, jeg kan gøre i morgen? Og så stopper du der. Du skal ikke skælde dig selv ud. Det er sådan et system, vi bygger i mit forløb, så det, du kan på jobbet, også virker i dit eget liv. Vil du se, hvor du typisk starter forfra? Så skriv START i kommentarerne."
+ }
+]
