@@ -1,0 +1,95 @@
+[
+ {
+  "id": "F1",
+  "dag": "Lørdag 19/12-2026 · test af format D",
+  "dato": "2026-12-19",
+  "titel": "Du vil gå en tur i aften (test af format D)",
+  "videoformat": "D",
+  "soejle": "4. Systemet og ansvaret",
+  "tragt": "Attract",
+  "indholdstype": "Konkret greb",
+  "hooktype": "Observation",
+  "kildeniveau": "I billedteksten",
+  "maanedsfokus": "December 2026: Kroppen først",
+  "look": "Twin V2 - Bibliotek polo og vest",
+  "skaermtekst": "Du vil gå en *tur*",
+  "beats": [
+   [
+    "AV",
+    "Hook",
+    "Du vil gå en tur i aften.",
+    "[TÆT] Look: Twin V2 - Bibliotek polo og vest."
+   ],
+   [
+    "GRAF",
+    "Hook",
+    "Og klokken ni sidder du stadig i sofaen.",
+    "GRAF fuld skærm (format D) · keyword: Stadig i *sofaen* · udløser: sofaen"
+   ],
+   [
+    "AV",
+    "Genkendelse",
+    "Kender du det?",
+    "[MEDIUM] Look: Twin V2 - Bibliotek polo og vest."
+   ],
+   [
+    "GRAF",
+    "Forståelse",
+    "Men du har ikke bestemt, hvornår du går.",
+    "GRAF fuld skærm (format D) · keyword: *Hvornår*? · udløser: hvornår"
+   ],
+   [
+    "GRAF",
+    "Forståelse",
+    "Så skal du beslutte det om aftenen, når du er træt.",
+    "GRAF fuld skærm (format D) · keyword: Om aftenen, *træt* · udløser: træt"
+   ],
+   [
+    "GRAF",
+    "Forståelse",
+    "Og der vinder sofaen tit.",
+    "GRAF fuld skærm (format D) · keyword: Sofaen *vinder* · udløser: vinder"
+   ],
+   [
+    "AV",
+    "Handling",
+    "Prøv i stedet at bestemme det på forhånd, med én sætning.",
+    "[UDE] Look: Twin V2 - Bibliotek polo og vest."
+   ],
+   [
+    "GRAF",
+    "Handling",
+    "Når jeg kommer hjem fra arbejde, så tager jeg skoene på.",
+    "GRAF fuld skærm (format D) · trin: Din sætning — 1 Kommer *hjem* (udløser: hjem) · 2 *Skoene* på (udløser: skoene), punkt 2 fremhævet"
+   ],
+   [
+    "GRAF",
+    "Handling",
+    "Og sig til en anden, hvornår du går.",
+    "GRAF fuld skærm (format D) · keyword: Til *en anden* · udløser: anden"
+   ],
+   [
+    "GRAF",
+    "Udbytte",
+    "Før skulle du beslutte det om aftenen. Nu er det besluttet på forhånd.",
+    "GRAF fuld skærm (format D) · før/efter: Hvornår du beslutter — Før: om aftenen (udløser: aftenen) · Nu: på *forhånd* (udløser: forhånd)"
+   ],
+   [
+    "GRAF",
+    "Udbytte",
+    "Måske er det bare en bedre plan, du mangler.",
+    "GRAF fuld skærm (format D) · keyword: En bedre *plan* · udløser: plan"
+   ],
+   [
+    "AV",
+    "CTA",
+    "Kommenter START, så viser den gratis test dig, hvor dine planer typisk går i stå.",
+    "[TÆT] Look: Twin V2 - Bibliotek polo og vest. Tekst: Kommenter START"
+   ]
+  ],
+  "billedtekst": "Du vil gå en tur i aften. Men klokken ni sidder du stadig i sofaen.\nDu har ikke bestemt, hvornår du går. Så skal du beslutte det om aftenen, når du er træt, og der vinder sofaen tit. Bestem det i stedet på forhånd med én sætning: Når jeg kommer hjem fra arbejde, så tager jeg skoene på. Og sig til en anden, hvornår du går.\nHvad plejer at vinde over gåturen hos dig?\nForskere har samlet 13 forsøg med voksne, der lavede en plan for, hvornår og hvor de ville bevæge sig. Når nogen fulgte op på planen undervejs, for eksempel med et opkald eller en sms, sagde folk, at de bevægede sig lidt mere end dem uden plan. Uden opfølgning var forskellen ikke tydelig, og effekten var lille. Deltagerne var blandt andet hjertepatienter, overvægtige og folk med et stillesiddende liv (Silva m.fl., 2018).\nKommenter START, så viser den gratis test dig, hvor dine planer typisk går i stå.\n\n#gåtur #hverdag\n\n🤖 Skabt med AI (avatar, stemme og video).",
+  "uperfekt": "",
+  "lyd": "Rolig tale. Lyd ved klip (sus og pop) fra tools/grafik_d.py.",
+  "stemning": "Ét miljø (Bibliotek polo og vest); [TÆT]/[MEDIUM]/[UDE] som beskæring. Midten er fuldskærmsgrafik på navy."
+ }
+]

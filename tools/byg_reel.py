@@ -32,6 +32,12 @@ Kamera-koder (Hagbarth 21/11-2026, Scripting Framework → Klip-rytme og B-roll)
 
 Lyden er altid det ene ubrudte talespor. Billedet skifter ovenpå.
 
+Format D (tools/grafik_d.py, 13/12-2026): et GRAF-beat med nøglen "graf" vises som fuld
+skærm på navy (keyword, stort_tal, trin, foer_efter, kurve) i stedet for tekst over avataren.
+Det kræver intet avatar-klip. "lyd_ved_klip": true i konfigurationen lægger et blødt sus på
+billedskift og et pop på grafik, dukket under talen. Uden de to nøgler er alt som før.
+Sikker zone og lydniveau måles og skrives ud til sidst.
+
 Brug:
   Metode B:  python3 tools/byg_reel.py config.json avatar.mp4 avatar.srt ud.mp4
   Metode C:  python3 tools/byg_reel.py split config.json tale.mp3 tale.srt mappe/
@@ -41,6 +47,8 @@ Brug:
   beatNN svarer til beatets nummer i konfigurationen (01 = første beat).
 """
 import json, re, subprocess, sys, os, tempfile
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import grafik_d
 
 W, H, FPS = 1080, 1920, 25
 # Alle avatar-klip bringes først til 1080x1920 (fx digital_twin-looks i 720x1280,
@@ -69,7 +77,9 @@ def kamera_kode(b):
 
 
 def er_avatar_beat(b):
-    """Beats, hvor avataren ses: AV, GRAF og SIT uden klip."""
+    """Beats, hvor avataren ses: AV, GRAF uden "graf" og SIT uden klip."""
+    if b["type"] == "GRAF" and b.get("graf"):
+        return False
     return not (b["type"] == "SIT" and b.get("klip"))
 
 
@@ -180,7 +190,7 @@ def plan(beats, total, av_mappe=None, avatar_video=True):
             segs.append((b["s"], b["e"], b["klip"], None, None))    # Metode C: klippet dækker hele beatet
             sidste_kode = None
             continue
-        if b["type"] == "SIT" and b.get("klip"):
+        if not er_avatar_beat(b):
             klen = min(dur(b["klip"]) - 0.1, MAX_MID)
             sit_end = min(b["e"], b["s"] + klen)
             if 0.3 < b["e"] - sit_end < 1.2:      # undgå et kort hak bagefter
@@ -302,9 +312,16 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         w["sent"] = sent
         if re.search(r"[.?!][\"”]?$", w["w"]):
             sent += 1
+    # Format D (gatekeeper 13/12-2026): ingen undertekst oven i en fuldskærmsgrafik,
+    # så øjet ikke skal vælge mellem to tekster. Slås til igen med "undertekst_paa_graf": true.
+    graf_spaend = [] if cfg.get("undertekst_paa_graf") else \
+        [(b["s"], b["e"]) for b in beats if b["type"] == "GRAF" and b.get("graf") and "s" in b]
     for g in groups(words, accents):
         s, e = g[0]["s"], g[-1]["e"]
         if sk and e <= SKAERM_SLUT:
+            continue
+        midt = (s + e) / 2
+        if any(a <= midt < b for a, b in graf_spaend):
             continue
         s = max(s, SKAERM_SLUT if sk else 0)
         e = max(e, s + 0.3)
@@ -319,7 +336,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         ev.append(f"Dialogue: 0,{asst(s)},{asst(e)},Sub,,0,0,0,,{' '.join(toks)}")
     # grafik-punkter: på brystet, under ansigtet og over underteksterne
     for b in beats:
-        if b["type"] != "GRAF" and not b.get("grafik"):
+        if (b["type"] != "GRAF" and not b.get("grafik")) or b.get("graf"):
             continue
         lines = b.get("grafik", [])
         i0, i1 = b["wi"]
@@ -330,6 +347,60 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             ev.append(f"Dialogue: 2,{asst(t)},{asst(b['e'])},Graf,,0,0,{y},,{{\\fad(200,0)}}{label} {GUL}{value}{HVID}")
             y += 150
     return hdr + "\n".join(ev) + "\n"
+
+
+def graf_beats(beats, words, tmp):
+    """Format D: render hvert GRAF-beat med "graf" som klip. Returnerer (bokse, pop-tider)."""
+    bokse, pops = [], []
+    for k, b in enumerate(beats):
+        if not (b["type"] == "GRAF" and b.get("graf")):
+            continue
+        d = b["e"] - b["s"]
+        i0, i1 = b["wi"]
+        out = os.path.join(tmp, f"graf{k + 1:02d}.mp4")
+        _, bb, tider = grafik_d.render_graf(b["graf"], d, out, words[i0:i1], b["s"], tmp)
+        b["klip"] = out
+        navn = f"beat {k + 1} ({b['graf']['type']})"
+        bokse += [(*x, navn) for x in bb]
+        pops += [b["s"] + t for t in tider if t < MAX_MID]
+        sene = [t for t in tider if t >= MAX_MID]
+        if sene:
+            sys.stderr.write(f"Advarsel: {navn} har elementer efter {MAX_MID} sek.; de bliver klippet væk. Del beatet.\n")
+    return bokse, pops
+
+
+def lyd_ved_klip(segs, pops, tale, tmp):
+    """Sus på billedskift, pop på grafik, tyndet ud og dukket under talen."""
+    ev = [(a, "sus") for (a, c, src, kode, avk), (_, _, src0, _, _) in zip(segs[1:], segs) if src != src0 or src == "AV"]
+    ev += [(t, "pop") for t in pops]
+    ev = grafik_d.tynd_ud(ev)
+    return grafik_d.mix_lyd(tale, ev, os.path.join(tmp, "lyd.wav"), tmp)
+
+
+def kvalitet(cfg, words, graf_bokse, out):
+    """Sikker zone (grafik, skærmtekst, undertekster) og lydniveau. Advarer, stopper ikke."""
+    linjer = []
+    bokse = list(graf_bokse)
+    bund = H - 350                                  # Sub/Hook: Alignment 2, MarginV 350
+    sk = cfg.get("skaermtekst")
+    plads = W - 120                                 # MarginL/R 60: libass bryder linjen her
+
+    def tekstboks(tekst, fs, navn):
+        w = grafik_d.bredde(tekst, fs)
+        n = max(1, int(w // plads) + 1)
+        w = min(w, plads)
+        return (W / 2 - w / 2, bund - fs * 1.2 * n, W / 2 + w / 2, bund, navn)
+    if sk:
+        bokse.append(tekstboks(sk, 100, "skærmtekst"))
+    if words:
+        g = max(groups(words, []), key=lambda g: grafik_d.bredde(" ".join(x["w"] for x in g), 86))
+        bokse.append(tekstboks(" ".join(x["w"] for x in g), 86, "undertekster"))
+    fejl = grafik_d.tjek_zone(bokse)
+    linjer.append("Sikker zone: OK" if not fejl else "Sikker zone (advarsel): " + " · ".join(fejl))
+    lufs, peak = grafik_d.maal_lyd(out)
+    if lufs is not None:
+        linjer.append(f"Lyd: {lufs:.1f} LUFS, true peak {peak:.1f} dBTP")
+    return linjer
 
 
 def split(cfg_p, lyd, srt, mappe):
@@ -362,18 +433,25 @@ def main():
     words = srt_words(srt)
     beats = align(cfg["beats"], words)
     total = dur(avatar)
-    segs = plan(beats, total, av_mappe, har_video(avatar))
     tmp = tempfile.mkdtemp(prefix="reel_")
+    grænser(beats, total)
+    bokse, pops = graf_beats(beats, words, tmp)
+    segs = plan(beats, total, av_mappe, har_video(avatar))
     vid = render(segs, avatar, tmp)
     ass = os.path.join(tmp, "tekst.ass")
     open(ass, "w", encoding="utf-8").write(build_ass(cfg, words, beats))
-    run(["ffmpeg", "-y", "-i", vid, "-i", avatar, "-map", "0:v", "-map", "1:a",
+    lyd = avatar
+    if cfg.get("lyd_ved_klip"):
+        lyd = lyd_ved_klip(segs, pops, avatar, tmp) or avatar
+    run(["ffmpeg", "-y", "-i", vid, "-i", lyd, "-map", "0:v", "-map", "1:a",
          "-vf", f"subtitles={ass}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
          "-pix_fmt", "yuv420p", "-r", str(FPS), "-c:a", "aac", "-b:a", "160k", "-shortest",
          "-movflags", "+faststart", out])
     for a, c, src, kode, avk in segs:
         navn = (f"AV-{kode}" + (f" ({os.path.basename(avk[0])})" if avk else "")) if src == "AV" else os.path.basename(src)
         print(f"{a:6.2f}-{c:6.2f}  {c-a:4.2f}s  {navn}")
+    for linje in kvalitet(cfg, words, bokse, out):
+        print(linje)
     print("OK", out)
 
 
