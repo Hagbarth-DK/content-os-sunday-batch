@@ -312,9 +312,16 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         w["sent"] = sent
         if re.search(r"[.?!][\"”]?$", w["w"]):
             sent += 1
+    # Format D (gatekeeper 13/12-2026): ingen undertekst oven i en fuldskærmsgrafik,
+    # så øjet ikke skal vælge mellem to tekster. Slås til igen med "undertekst_paa_graf": true.
+    graf_spaend = [] if cfg.get("undertekst_paa_graf") else \
+        [(b["s"], b["e"]) for b in beats if b["type"] == "GRAF" and b.get("graf") and "s" in b]
     for g in groups(words, accents):
         s, e = g[0]["s"], g[-1]["e"]
         if sk and e <= SKAERM_SLUT:
+            continue
+        midt = (s + e) / 2
+        if any(a <= midt < b for a, b in graf_spaend):
             continue
         s = max(s, SKAERM_SLUT if sk else 0)
         e = max(e, s + 0.3)

@@ -1,0 +1,61 @@
+{
+ "2": {
+  "type": "keyword",
+  "ord": "Stadig i *sofaen*",
+  "u": "sofaen"
+ },
+ "4": {
+  "type": "keyword",
+  "ord": "*Hvornår*?",
+  "u": "hvornår"
+ },
+ "5": {
+  "type": "keyword",
+  "ord": "Om aftenen, *træt*",
+  "u": "træt"
+ },
+ "6": {
+  "type": "keyword",
+  "ord": "Sofaen *vinder*",
+  "u": "vinder"
+ },
+ "8": {
+  "type": "trin",
+  "titel": "Din sætning",
+  "punkter": [
+   [
+    "Kommer *hjem*",
+    "hjem"
+   ],
+   [
+    "*Skoene* på",
+    "skoene"
+   ]
+  ],
+  "fremhaev": 2
+ },
+ "9": {
+  "type": "keyword",
+  "ord": "Til *en anden*",
+  "u": "anden"
+ },
+ "10": {
+  "type": "foer_efter",
+  "titel": "Hvornår du beslutter",
+  "foer": [
+   "Før",
+   "om aftenen",
+   "aftenen"
+  ],
+  "efter": [
+   "Nu",
+   "på *forhånd*",
+   "forhånd"
+  ]
+ },
+ "11": {
+  "type": "keyword",
+  "ord": "En bedre *plan*",
+  "u": "plan"
+ }
+}

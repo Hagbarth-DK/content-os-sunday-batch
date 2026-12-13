@@ -119,8 +119,8 @@ def udloeser_tider(graf_spec, ord, beat_start):
 
 def _titel(ev, spec, t0, slut):
     if spec.get("titel"):
-        ev.append((t0, slut, f"{{\\an8\\pos(540,{FELT_TOP})\\fs60\\c{C_DAEMP}\\fad(150,0)}}{gul(spec['titel'])}"))
-        return [boks_centreret(spec["titel"], 60, 540, FELT_TOP)]
+        ev.append((t0, slut, f"{{\\an8\\pos(540,{FELT_TOP})\\fs76\\c{C_DAEMP}\\fad(150,0)}}{gul(spec['titel'])}"))
+        return [boks_centreret(spec["titel"], 76, 540, FELT_TOP)]
     return []
 
 
@@ -165,7 +165,7 @@ def trin(spec, tid, d):
     ev, tider = [], []
     bokse = _titel(ev, spec, 0.0, d)
     y = 470
-    fs = min(tilpas(p[0], 72, 760) for p in punkter)   # samme størrelse på alle punkter
+    fs = min(tilpas(p[0], 110, 760) for p in punkter)   # samme størrelse på alle punkter
     for k, (tekst, u) in enumerate(punkter):
         t = tid(u, 0.15 + k * 0.5)
         tider.append(t)
@@ -187,9 +187,9 @@ def foer_efter(spec, tid, d):
         label, vaerdi, u = spec[side]
         t = tid(u, 0.15 if side == "foer" else 0.9)
         tider.append(t)
-        ev.append((t, d, f"{{\\an5\\pos(540,{y})\\fs60\\c{C_DAEMP}\\fad(150,0)}}{ren(label)}"))
+        ev.append((t, d, f"{{\\an5\\pos(540,{y})\\fs84\\c{C_HVID}\\fad(150,0)}}{ren(label)}"))
         ev.append((t, d, f"{{\\an5\\pos(540,{y + 120})\\fs{fs}\\c{farve}\\fad(150,0)\\fscx120\\fscy120\\t(0,180,\\fscx100\\fscy100)}}{ren(vaerdi)}"))
-        bokse.append(boks_centreret(label, 60, 540, y - 36))
+        bokse.append(boks_centreret(label, 84, 540, y - 50))
         bokse.append(boks_centreret(vaerdi, fs, 540, y + 120 - fs * 0.6))
     # skillelinje mellem før og efter
     ev.append((0.0, d, f"{{\\an7\\pos(390,710)\\c{C_BLAA}\\bord0\\shad0\\p1}}m 0 0 l 300 0 l 300 4 l 0 4{{\\p0}}"))
