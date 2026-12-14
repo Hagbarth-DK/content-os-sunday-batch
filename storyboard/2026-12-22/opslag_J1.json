@@ -1,0 +1,120 @@
+[
+ {
+  "id": "J1",
+  "dag": "Tirsdag 22/12-2026 · December 2026: Kroppen først (uge 52)",
+  "dato": "2026-12-22",
+  "titel": "Jeg missede gåturen i går",
+  "videoformat": "A",
+  "soejle": "2. Speedbåden",
+  "tragt": "Attract",
+  "indholdstype": "Konkret greb",
+  "skaermtekst": "Jeg missede *gåturen* i går",
+  "billedtekst": "Jeg missede gåturen i går, så kan jeg lige så godt vente til januar. Det tænker du måske, når julen har taget en dag fra dig.\nHvad sker der hos dig, når du har misset en dag?\nÉn misset dag er ikke det samme som at starte forfra. Jeg ser det lidt som en speedbåd: Slipper du gassen et øjeblik, taber den bare lidt fart. Den skal kun starte forfra, hvis du slukker motoren helt.\nForskere ved University College London fulgte en gruppe mennesker i tolv uger, mens de prøvede at gøre én ny ting med mad, drikke eller motion hver dag. Når de sprang én enkelt dag over, betød det næsten ingenting for, om det blev noget, de gjorde helt af sig selv (Lally m.fl., 2010). Deltagerne vurderede det selv, og studiet så kun på én dag ad gangen, ikke flere dage i træk.\nMit greb: Tag gåturen igen i dag, på samme tidspunkt som du plejer, og gør den kortere, hvis der er familie på besøg.\nKommenter START, så viser den gratis test dig, hvad der typisk får dig til at stoppe helt.\n\n#jul #hverdag\n\n🤖 Skabt med AI (avatar, stemme og video).",
+  "lyd": "Rolig tale.",
+  "stemning": "Ét miljø (Twin V2 - Video -- 2, skov og blå jakke).",
+  "beats": [
+   [
+    "AV",
+    "Hook",
+    "Jeg missede gåturen i går.",
+    "[TÆT] Look: Hagbarth Twin V2 - Video -- 2."
+   ],
+   [
+    "KLIP",
+    "Hook",
+    "Så kan jeg lige så godt vente til januar.",
+    "gaasko-ved-doeren-bilnoegler.mp4: gåskoene står ved døren, hånden tager bilnøglerne i stedet"
+   ],
+   [
+    "AV",
+    "Genkendelse",
+    "Det tænker du måske, når julen har taget en dag fra dig.",
+    "[UDE] Look: Hagbarth Twin V2 - Video -- 2."
+   ],
+   [
+    "GRAF",
+    "Genkendelse",
+    "Men én misset dag er ikke det samme som at starte forfra.",
+    "GRAF over avatar: Én misset dag · ikke en ny start"
+   ],
+   [
+    "AV",
+    "Billede",
+    "Jeg ser det lidt som en speedbåd.",
+    "[TÆT] Look: Hagbarth Twin V2 - Video -- 2."
+   ],
+   [
+    "KLIP",
+    "Billede",
+    "Den bruger masser af kraft på at komme op i fart.",
+    "speedbaad-i-fart.mp4: hvid speedbåd i høj fart mod kameraet, roligt blåt vand"
+   ],
+   [
+    "KLIP",
+    "Billede",
+    "Slipper du gassen et øjeblik, taber den bare lidt fart.",
+    "speedbaad-taber-fart.mp4: hvid speedbåd på vandet, set forfra, sætter farten ned"
+   ],
+   [
+    "GRAF",
+    "Billede",
+    "Slukker du motoren helt, så skal du starte forfra.",
+    "GRAF over avatar: Slukket motor · start forfra"
+   ],
+   [
+    "GRAF",
+    "Forståelse",
+    "Forskere i London fulgte en gruppe mennesker i tolv uger,",
+    "GRAF over avatar: Fulgt i 12 uger"
+   ],
+   [
+    "KLIP",
+    "Forståelse",
+    "mens de prøvede at gøre én ny ting hver dag, for eksempel lidt motion.",
+    "gaatur-foedder-vaade-blade.mp4: fødder går på fortov med våde efterårsblade"
+   ],
+   [
+    "GRAF",
+    "Forståelse",
+    "Når de sprang én dag over,",
+    "GRAF over avatar: Én dag sprunget over"
+   ],
+   [
+    "GRAF",
+    "Forståelse",
+    "betød det næsten ingenting for, om det blev noget, de gjorde helt af sig selv.",
+    "GRAF over avatar: Næsten ingen forskel"
+   ],
+   [
+    "AV",
+    "Forståelse",
+    "Men husk, at det gælder én dag. Ikke hele julen.",
+    "[MEDIUM] Look: Hagbarth Twin V2 - Video -- 2."
+   ],
+   [
+    "KLIP",
+    "Handling",
+    "Så mit greb er: Tag gåturen igen i dag, på samme tidspunkt som du plejer.",
+    "haand-doerhaandtag-regn.mp4: en hånd på dørhåndtaget i entréen, holder en pause og trykker håndtaget ned"
+   ],
+   [
+    "GRAF",
+    "Handling",
+    "Og gør den kortere, hvis der er familie på besøg.",
+    "GRAF over avatar: Samme tid · kortere tur"
+   ],
+   [
+    "AV",
+    "Udbytte",
+    "Så har du kun sluppet gassen. Motoren kører stadig.",
+    "[UDE] Look: Hagbarth Twin V2 - Video -- 2."
+   ],
+   [
+    "AV",
+    "CTA",
+    "Kommenter START, så viser den gratis test dig, hvad der typisk får dig til at stoppe helt.",
+    "[TÆT] Nærbillede, zoom 1,25x. Look: Hagbarth Twin V2 - Video -- 2. Tekst: Kommenter START"
+   ]
+  ]
+ }
+]
