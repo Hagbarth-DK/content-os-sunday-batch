@@ -1,0 +1,140 @@
+{
+ "skaermtekst": "Du vil gå en *tur*",
+ "beats": [
+  {
+   "type": "AV",
+   "text": "Du vil gå en tur i aften.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek polo og vest."
+  },
+  {
+   "type": "GRAF",
+   "text": "Og klokken ni sidder du stadig i sofaen.",
+   "billede": "GRAF fuld skærm (format D) · keyword: Stadig i *sofaen* · udløser: sofaen",
+   "graf": {
+    "type": "keyword",
+    "ord": "Stadig i *sofaen*",
+    "u": "sofaen"
+   }
+  },
+  {
+   "type": "AV",
+   "text": "Kender du det?",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek polo og vest."
+  },
+  {
+   "type": "GRAF",
+   "text": "Men du har ikke bestemt, hvornår du går.",
+   "billede": "GRAF fuld skærm (format D) · keyword: *Hvornår*? · udløser: hvornår",
+   "graf": {
+    "type": "keyword",
+    "ord": "*Hvornår*?",
+    "u": "hvornår"
+   }
+  },
+  {
+   "type": "GRAF",
+   "text": "Så skal du beslutte det om aftenen, når du er træt.",
+   "billede": "GRAF fuld skærm (format D) · keyword: Om aftenen, *træt* · udløser: træt",
+   "graf": {
+    "type": "keyword",
+    "ord": "Om aftenen, *træt*",
+    "u": "træt"
+   }
+  },
+  {
+   "type": "GRAF",
+   "text": "Og der vinder sofaen tit.",
+   "billede": "GRAF fuld skærm (format D) · keyword: Sofaen *vinder* · udløser: vinder",
+   "graf": {
+    "type": "keyword",
+    "ord": "Sofaen *vinder*",
+    "u": "vinder"
+   }
+  },
+  {
+   "type": "AV",
+   "text": "Prøv i stedet at bestemme det på forhånd, med én sætning.",
+   "billede": "[UDE] Look: Twin V2 - Bibliotek polo og vest."
+  },
+  {
+   "type": "GRAF",
+   "text": "Når jeg kommer hjem fra arbejde, så tager jeg skoene på.",
+   "billede": "GRAF fuld skærm (format D) · trin: Din sætning — 1 Kommer *hjem* (udløser: hjem) · 2 *Skoene* på (udløser: skoene), punkt 2 fremhævet",
+   "graf": {
+    "type": "trin",
+    "titel": "Din sætning",
+    "punkter": [
+     [
+      "Kommer *hjem*",
+      "hjem"
+     ],
+     [
+      "*Skoene* på",
+      "skoene"
+     ]
+    ],
+    "fremhaev": 2
+   }
+  },
+  {
+   "type": "GRAF",
+   "text": "Og sig til en anden, hvornår du går.",
+   "billede": "GRAF fuld skærm (format D) · keyword: Til *en anden* · udløser: anden",
+   "graf": {
+    "type": "keyword",
+    "ord": "Til *en anden*",
+    "u": "anden"
+   }
+  },
+  {
+   "type": "GRAF",
+   "text": "Før skulle du beslutte det om aftenen. Nu er det besluttet på forhånd.",
+   "billede": "GRAF fuld skærm (format D) · før/efter: Hvornår du beslutter — Før: om aftenen (udløser: aftenen) · Nu: på *forhånd* (udløser: forhånd)",
+   "graf": {
+    "type": "foer_efter",
+    "titel": "Hvornår du beslutter",
+    "foer": [
+     "Før",
+     "om aftenen",
+     "aftenen"
+    ],
+    "efter": [
+     "Nu",
+     "på *forhånd*",
+     "forhånd"
+    ]
+   }
+  },
+  {
+   "type": "GRAF",
+   "text": "Måske er det bare en bedre plan, du mangler.",
+   "billede": "GRAF fuld skærm (format D) · keyword: En bedre *plan* · udløser: plan",
+   "graf": {
+    "type": "keyword",
+    "ord": "En bedre *plan*",
+    "u": "plan"
+   }
+  },
+  {
+   "type": "AV",
+   "text": "Kommenter START, så viser den gratis test dig, hvor dine planer typisk går i stå.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek polo og vest. Tekst: Kommenter START"
+  }
+ ],
+ "lyd_ved_klip": true,
+ "accent": [
+  "tur",
+  "sofaen",
+  "det",
+  "bestemt",
+  "træt",
+  "sofaen",
+  "forhånd",
+  "skoene",
+  "anden",
+  "aftenen",
+  "forhånd",
+  "plan",
+  "START"
+ ]
+}
