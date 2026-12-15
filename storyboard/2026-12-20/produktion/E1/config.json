@@ -1,0 +1,167 @@
+{
+ "skaermtekst": "Jeg kan ikke slappe af",
+ "beats": [
+  {
+   "type": "AV",
+   "text": "Jeg kan ikke slappe af, før det hele er klaret.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte."
+  },
+  {
+   "type": "SIT",
+   "text": "Det tænker du måske her lige før jul.",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/sofa-telefon-sent-aften.mp4",
+   "billede": "sofa-telefon-sent-aften.mp4: mørk stue om aftenen, hånd med telefon under et tæppe, lille ur på bordet"
+  },
+  {
+   "type": "GRAF",
+   "text": "Gaverne, julemaden og den opgave på jobbet, der skal være færdig før ferien.",
+   "billede": "[MEDIUM] GRAF over avatar: Gaverne · julemaden · opgaven på jobbet",
+   "grafik": [
+    [
+     "Gaverne",
+     "julemaden · opgaven på jobbet",
+     "gaverne"
+    ]
+   ]
+  },
+  {
+   "type": "SIT",
+   "text": "Og så kører det hele rundt i hovedet, også når du er gået i seng.",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/sovevaerelse-telefon-lyser-nat.mp4",
+   "billede": "telefon-scroll-moerke.mp4: tommelfinger på telefonen i mørket, skærmen sløret"
+  },
+  {
+   "type": "AV",
+   "text": "Hvad er det, der kører rundt hos dig i aften?",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte."
+  },
+  {
+   "type": "AV",
+   "text": "Det overraskende er,",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte."
+  },
+  {
+   "type": "GRAF",
+   "text": "at du godt kan få en opgave ud af hovedet, før den er lavet.",
+   "billede": "[MEDIUM] GRAF over avatar: Ud af hovedet · før den er lavet",
+   "grafik": [
+    [
+     "Ud af hovedet",
+     "før den er lavet",
+     "ud"
+    ]
+   ]
+  },
+  {
+   "type": "SIT",
+   "text": "Forskere testede det i en række korte forsøg med studerende.",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/bibliotek-laeser-blad.mp4",
+   "billede": "bibliotek-laeser-blad.mp4: Hagbarth læser i et blad i biblioteket, tæt på"
+  },
+  {
+   "type": "GRAF",
+   "text": "Opgaver, de ikke havde gjort færdige, blev ved med at dukke op i tankerne.",
+   "billede": "[TÆT] GRAF over avatar: Ufærdig opgave · dukker op igen og igen",
+   "grafik": [
+    [
+     "Ufærdig opgave",
+     "dukker op igen og igen",
+     "opgaver"
+    ]
+   ]
+  },
+  {
+   "type": "GRAF",
+   "text": "Men når de skrev en konkret plan for opgaven, så stoppede det.",
+   "billede": "[TÆT] GRAF over avatar: Konkret plan · så stoppede det",
+   "grafik": [
+    [
+     "Konkret plan",
+     "så stoppede det",
+     "konkret"
+    ]
+   ]
+  },
+  {
+   "type": "AV",
+   "text": "Opgaven var jo stadig ikke lavet, den havde bare fået en plan.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte."
+  },
+  {
+   "type": "SIT",
+   "text": "På jobbet får en opgave en dato og et næste skridt.",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/orkanens-oje-kontor.mp4",
+   "billede": "orkanens-oje-kontor.mp4: skrivebord i et åbent kontor, notesbog og kaffekop står stille, sløret travlhed omkring"
+  },
+  {
+   "type": "GRAF",
+   "text": "Derhjemme har den hverken en dato eller et næste skridt.",
+   "billede": "[MEDIUM] GRAF over avatar: Derhjemme · ingen dato · intet næste skridt",
+   "grafik": [
+    [
+     "Derhjemme",
+     "ingen dato · intet næste skridt",
+     "derhjemme"
+    ]
+   ]
+  },
+  {
+   "type": "SIT",
+   "text": "Så tag den opgave, der fylder mest, og skriv tre ting på en seddel:",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/haand-skriver-brev.mp4",
+   "billede": "haand-skriver-brev.mp4: en hånd skriver med fyldepen på et ark"
+  },
+  {
+   "type": "GRAF",
+   "text": "Hvornår du gør den, hvor du gør den, og hvad det første skridt er.",
+   "billede": "[TÆT] GRAF over avatar: Hvornår · hvor · første skridt",
+   "grafik": [
+    [
+     "Hvornår",
+     "hvor · første skridt",
+     "hvornår"
+    ]
+   ]
+  },
+  {
+   "type": "SIT",
+   "text": "Så har den fået sin plads,",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/kalender-dato-cirkles.mp4",
+   "billede": "kalender-dato-cirkles.mp4: hånd tegner en cirkel om en dato i en papirkalender"
+  },
+  {
+   "type": "GRAF",
+   "text": "og så kan det være lettere at få den ud af hovedet i aften.",
+   "billede": "[MEDIUM] GRAF over avatar: Lettere at få den ud af hovedet",
+   "grafik": [
+    [
+     "Lettere at få den ud af hovedet",
+     "",
+     "lettere"
+    ]
+   ]
+  },
+  {
+   "type": "AV",
+   "text": "Kommenter START, så viser den gratis test dig, hvor jobbet følger med dig hjem.",
+   "billede": "[TÆT] Nærbillede, zoom 1,25x. Look: Twin V2 - Bibliotek lyseblå skjorte. Tekst: Kommenter START"
+  }
+ ],
+ "accent": [
+  "slappe",
+  "tænker",
+  "julemaden",
+  "hovedet",
+  "kører",
+  "overraskende",
+  "studerende",
+  "tankerne",
+  "stoppede",
+  "Opgaven",
+  "jobbet",
+  "Derhjemme",
+  "Hvornår",
+  "lettere",
+  "START"
+ ]
+}
