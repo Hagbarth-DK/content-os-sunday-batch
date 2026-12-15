@@ -45,3 +45,11 @@ Original 720x1280, 10 sek., skaleret til 1080x1920, 5,2 sek., uden lyd. Prompts 
 - telefon-scroll-moerke.mp4 — tæt: tommelfinger scroller på telefonen i mørket, skærmen sløret (udsnit 1,0–6,2 sek.)
 - telefon-alarm-kvart-over-ti.mp4 — tommelfinger stiller alarm til 22:15 på telefonen, sofa i baggrunden (udsnit 2,3–7,5 sek.; efter 8 sek. kommer ulæselig pseudotekst)
 - telefon-oplader-koekken.mp4 — hånd lægger telefonen til opladning på køkkenbordet, dæmpet køkkenlys (udsnit 2,0–7,2 sek.)
+
+## Gemini (Veo) 15/12-2026 — Kroppen først 5 (16/12) — 0 HeyGen-credits
+Original 720x1280, skaleret til 1080x1920, uden lyd. Prompts står i B-roll-biblioteket i Notion.
+- stue-aften-telefon-fra-bord.mp4 — POV i stue en vinteraften kl. ca. 19, tom tallerken, hånd tager telefonen fra bordet (udsnit 1,0–6,2 sek.; filmkant-overlay med tekst beskåret væk)
+- mail-indbakke-sofa.mp4 — tæt: tommelfinger i en neutral mail-indbakke på telefonen i sofaen, juleaften-stue i baggrunden (udsnit 2,5–7,7 sek.; før 2,5 sek. ses app-ikoner)
+- computer-lukkes-i-taske.mp4 — hænder lukker en bærbar og lægger den i en arbejdstaske i entréen (udsnit 1,2–4,6 sek.; efter 5 sek. ses et logo og en glitch)
+- telefon-notifikationer-fra.mp4 — tommelfinger slår notifikationer fra i en neutral indstillingsskærm, køkken om aftenen (udsnit 1,0–6,2 sek.)
+- skjorte-paa-boejle-troeje-paa.mp4 — hænder hænger arbejdsskjorten på en bøjle og tager en strikket trøje fra knagen (udsnit 2,8–8,0 sek.)

@@ -1,0 +1,162 @@
+{
+ "skaermtekst": "Jeg skal lige *lade op*",
+ "beats": [
+  {
+   "type": "AV",
+   "text": "Jeg skal lige lade op i sofaen.",
+   "billede": "[TÆT] Look: Hagbarth Twin V2 - Video."
+  },
+  {
+   "type": "SIT",
+   "text": "Det tænker du måske, når aftensmaden er spist, og du er træt.",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/stue-aften-telefon-fra-bord.mp4",
+   "billede": "sofa-telefon-sent-aften.mp4: POV i stuen om aftenen, hånd med telefon under et tæppe"
+  },
+  {
+   "type": "AV",
+   "text": "Men jeg ser energien som en vandstand.",
+   "billede": "[MEDIUM] Look: Hagbarth Twin V2 - Video."
+  },
+  {
+   "type": "GRAF",
+   "text": "Den stiger kun, når der ikke løber noget ud.",
+   "billede": "[TÆT] GRAF over avatar: En vandstand · stiger kun, når intet løber ud",
+   "grafik": [
+    [
+     "En vandstand",
+     "stiger kun, når intet løber ud",
+     "den"
+    ]
+   ]
+  },
+  {
+   "type": "SIT",
+   "text": "Alligevel tjekker du lige mailen fra jobbet.",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/mail-indbakke-sofa.mp4",
+   "billede": "telefon-scroll-moerke.mp4: tommelfinger på telefonen i sofaen, skærmen sløret"
+  },
+  {
+   "type": "AV",
+   "text": "Og hver gang løber der lidt energi ud.",
+   "billede": "[TÆT] Look: Hagbarth Twin V2 - Video."
+  },
+  {
+   "type": "SIT",
+   "text": "Kobler du af fra jobbet, så snart du kommer ind ad døren,",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/traeningstaske-i-entre.mp4",
+   "billede": "traeningstaske-i-entre.mp4: jakken hænges op i entréen, lige kommet hjem"
+  },
+  {
+   "type": "SIT",
+   "text": "eller først sent, når du lige har svaret på den sidste mail?",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/sofa-telefon-sent-aften.mp4",
+   "billede": "sofa-telefon-sent-aften.mp4: mørk stue sent på aftenen, hånd med telefon, lille ur på bordet"
+  },
+  {
+   "type": "GRAF",
+   "text": "Forskere fulgte folk med fuldtidsjob i USA, aften efter aften.",
+   "billede": "[TÆT] GRAF over avatar: Fuldtidsjob i USA · aften efter aften",
+   "grafik": [
+    [
+     "Fuldtidsjob i USA",
+     "aften efter aften",
+     "fuldtidsjob"
+    ]
+   ]
+  },
+  {
+   "type": "GRAF",
+   "text": "På aftener, hvor de koblede af tidligt og blev ved med det,",
+   "billede": "[TÆT] GRAF over avatar: Koblede af tidligt · og blev ved",
+   "grafik": [
+    [
+     "Koblede af tidligt",
+     "og blev ved",
+     "koblede"
+    ]
+   ]
+  },
+  {
+   "type": "GRAF",
+   "text": "havde de lidt mere energi næste morgen end på aftener, hvor de ventede med det.",
+   "billede": "[MEDIUM] GRAF over avatar: Lidt mere energi næste morgen",
+   "grafik": [
+    [
+     "Lidt mere energi næste morgen",
+     "",
+     "lidt"
+    ]
+   ]
+  },
+  {
+   "type": "AV",
+   "text": "Forskellen var lille, og det var deres egen vurdering af energien.",
+   "billede": "[MEDIUM] Look: Hagbarth Twin V2 - Video."
+  },
+  {
+   "type": "GRAF",
+   "text": "Så mit råd er: Luk ned for jobbet, når du kommer ind ad døren.",
+   "billede": "[TÆT] GRAF over avatar: Luk ned for jobbet ved døren",
+   "grafik": [
+    [
+     "Luk ned for jobbet ved døren",
+     "",
+     "luk"
+    ]
+   ]
+  },
+  {
+   "type": "SIT",
+   "text": "Et: Luk computeren, og læg den i tasken.",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/computer-lukkes-i-taske.mp4",
+   "billede": "kontor-skriver-paa-pc.mp4: hænder ved den bærbare computer på skrivebordet"
+  },
+  {
+   "type": "SIT",
+   "text": "To: Slå arbejdsmailen fra på telefonen til i morgen.",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/telefon-notifikationer-fra.mp4",
+   "billede": "telefon-oplader-koekken.mp4: hånd lægger telefonen fra sig på køkkenbordet"
+  },
+  {
+   "type": "SIT",
+   "text": "Tre: Skift tøj, så du kan mærke, at jobbet er slut.",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/skjorte-paa-boejle-troeje-paa.mp4",
+   "billede": "traeningstoej-lagt-frem-aften.mp4: hænder lægger tøj frem på en stol, aftenlys"
+  },
+  {
+   "type": "GRAF",
+   "text": "Så har vandstanden en chance for at stige igen.",
+   "billede": "[MEDIUM] GRAF over avatar: Vandstanden får en chance",
+   "grafik": [
+    [
+     "Vandstanden får en chance",
+     "",
+     "vandstanden"
+    ]
+   ]
+  },
+  {
+   "type": "AV",
+   "text": "Kommenter START, så viser den gratis test dig, hvor jobbet tager pladsen fra dit eget liv.",
+   "billede": "[TÆT] Nærbillede, zoom 1,25x. Look: Hagbarth Twin V2 - Video. Tekst: Kommenter START"
+  }
+ ],
+ "accent": [
+  "sofaen",
+  "aftensmaden",
+  "vandstand",
+  "stiger",
+  "Alligevel",
+  "energi",
+  "Kobler",
+  "fuldtidsjob",
+  "aftener",
+  "Forskellen",
+  "jobbet",
+  "computeren",
+  "arbejdsmailen",
+  "jobbet",
+  "vandstanden",
+  "START"
+ ]
+}
