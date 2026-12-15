@@ -53,3 +53,5 @@ Original 720x1280, skaleret til 1080x1920, uden lyd. Prompts står i B-roll-bibl
 - computer-lukkes-i-taske.mp4 — hænder lukker en bærbar og lægger den i en arbejdstaske i entréen (udsnit 1,2–4,6 sek.; efter 5 sek. ses et logo og en glitch)
 - telefon-notifikationer-fra.mp4 — tommelfinger slår notifikationer fra i en neutral indstillingsskærm, køkken om aftenen (udsnit 1,0–6,2 sek.)
 - skjorte-paa-boejle-troeje-paa.mp4 — hænder hænger arbejdsskjorten på en bøjle og tager en strikket trøje fra knagen (udsnit 2,8–8,0 sek.)
+- sofa-scroller-sent-ur.mp4 — hænder scroller på telefonen under tæppe i sofaen, vægur og lamper i baggrunden (udsnit 1,0–6,2 sek.) — Kroppen først 6
+- sovevaerelse-telefon-lyser-nat.mp4 — mørkt soveværelse en vinternat, hånd på dynen, telefonen på natbordet lyser kort op (udsnit 1,5–6,7 sek.; første forsøg havde et kamerastativ i billedet) — E1

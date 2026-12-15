@@ -1,0 +1,133 @@
+{
+ "skaermtekst": "Halv elleve om aftenen",
+ "beats": [
+  {
+   "type": "AV",
+   "text": "Halv elleve om aftenen, og nu er det endelig din tid.",
+   "billede": "[TÆT] Look: Twin V2 - Kontor hvid væg v2."
+  },
+  {
+   "type": "SIT",
+   "text": "Så du bliver lige siddende med telefonen lidt endnu.",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/sofa-scroller-sent-ur.mp4",
+   "billede": "sofa-telefon-sent-aften.mp4: mørk stue sent på aftenen, hånd med telefon, lille ur på bordet"
+  },
+  {
+   "type": "AV",
+   "text": "Det føles som en belønning. Men det er et lån.",
+   "billede": "[MEDIUM] Look: Twin V2 - Kontor hvid væg v2."
+  },
+  {
+   "type": "GRAF",
+   "text": "Og det er dig selv, der betaler det tilbage i morgen.",
+   "billede": "[TÆT] GRAF over avatar: Et lån · du betaler i morgen",
+   "grafik": [
+    [
+     "Et lån",
+     "du betaler i morgen",
+     "og"
+    ]
+   ]
+  },
+  {
+   "type": "SIT",
+   "text": "Du har sikkert sagt til dig selv, at i aften går du tidligt i seng.",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/telefon-scroll-moerke.mp4",
+   "billede": "telefon-scroll-moerke.mp4: tommelfinger på telefonen i sofaen, skærmen sløret"
+  },
+  {
+   "type": "SIT",
+   "text": "Og så blev klokken alligevel tolv.",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/notesbog-plan-streget-over.mp4",
+   "billede": "notesbog-plan-streget-over.mp4: planen i notesbogen bliver streget over"
+  },
+  {
+   "type": "AV",
+   "text": "Du har fortjent tid til dig selv, det er der ingen tvivl om.",
+   "billede": "[TÆT] Look: Twin V2 - Kontor hvid væg v2."
+  },
+  {
+   "type": "SIT",
+   "text": "Men tager du den fra søvnen, så går det ud over dig i morgen.",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/cykelstyr-cykelsti-morgen.mp4",
+   "billede": "cykelstyr-cykelsti-morgen.mp4: cykelstyr på cykelstien en tidlig morgen"
+  },
+  {
+   "type": "GRAF",
+   "text": "Dem, der går tidligere i seng, bevæger sig i snit mere dagen efter.",
+   "billede": "[MEDIUM] GRAF over avatar: Tidligere i seng · i snit mere bevægelse dagen efter",
+   "grafik": [
+    [
+     "Tidligere i seng",
+     "i snit mere bevægelse dagen efter",
+     "tidligere"
+    ]
+   ]
+  },
+  {
+   "type": "AV",
+   "text": "Det beviser ikke, at det er sengetiden, der gør det.",
+   "billede": "[MEDIUM] Look: Twin V2 - Kontor hvid væg v2."
+  },
+  {
+   "type": "GRAF",
+   "text": "Men de to ting hænger sammen.",
+   "billede": "[TÆT] GRAF over avatar: Ikke et bevis · men en sammenhæng",
+   "grafik": [
+    [
+     "Ikke et bevis",
+     "men en sammenhæng",
+     "men"
+    ]
+   ]
+  },
+  {
+   "type": "SIT",
+   "text": "Så sæt en alarm på telefonen i aften. Kvart over ti.",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/telefon-alarm-kvart-over-ti.mp4",
+   "billede": "telefon-alarm-kvart-over-ti.mp4: alarmen på telefonen viser kvart over ti"
+  },
+  {
+   "type": "SIT",
+   "text": "Når den ringer, lægger du telefonen i køkkenet og går i seng.",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/telefon-oplader-koekken.mp4",
+   "billede": "telefon-oplader-koekken.mp4: hånd lægger telefonen fra sig på køkkenbordet"
+  },
+  {
+   "type": "GRAF",
+   "text": "Så skal du ikke betale for aftenen i morgen.",
+   "billede": "[MEDIUM] GRAF over avatar: Alarm kl. 22.15 · telefonen i køkkenet · i seng",
+   "grafik": [
+    [
+     "Alarm kl. 22.15",
+     "telefonen i køkkenet · i seng",
+     "så"
+    ]
+   ]
+  },
+  {
+   "type": "AV",
+   "text": "Kommenter START, så viser den gratis test dig, hvor dine aftener forsvinder hen.",
+   "billede": "[TÆT] Nærbillede, zoom 1,25x. Look: Twin V2 - Kontor hvid væg v2. Tekst: Kommenter START"
+  }
+ ],
+ "accent": [
+  "aftenen",
+  "telefonen",
+  "belønning",
+  "lån",
+  "betaler",
+  "sikkert",
+  "alligevel",
+  "fortjent",
+  "søvnen",
+  "tidligere",
+  "sengetiden",
+  "hænger",
+  "telefonen",
+  "Kvart",
+  "telefonen",
+  "aftenen",
+  "START"
+ ]
+}
