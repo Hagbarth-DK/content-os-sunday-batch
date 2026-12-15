@@ -1,0 +1,155 @@
+{
+ "skaermtekst": "I juleferien får jeg tid",
+ "beats": [
+  {
+   "type": "AV",
+   "text": "I juleferien får jeg tid til det.",
+   "billede": "[TÆT] Look: Twin V2 - Kontor hvid væg v2."
+  },
+  {
+   "type": "SIT",
+   "text": "Det siger du om det, du har skubbet foran dig hele efteråret.",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/notesbog-plan-streget-over.mp4",
+   "billede": "notesbog-plan-streget-over.mp4: hånd vender side i notesbogen, planen er streget over"
+  },
+  {
+   "type": "GRAF",
+   "text": "Kælderen, træningen eller det projekt, der venter derhjemme.",
+   "billede": "[MEDIUM] GRAF over avatar: Kælderen · træningen · projektet derhjemme",
+   "grafik": [
+    [
+     "Kælderen",
+     "træningen · projektet derhjemme",
+     "kælderen"
+    ]
+   ]
+  },
+  {
+   "type": "GRAF",
+   "text": "Hvad er det, du har gemt til juleferien?",
+   "billede": "[MEDIUM] GRAF over avatar: Hvad har du gemt til juleferien?",
+   "grafik": [
+    [
+     "Hvad har du gemt til juleferien?",
+     "",
+     "hvad"
+    ]
+   ]
+  },
+  {
+   "type": "AV",
+   "text": "Men juleferien bliver hurtigt fyldt op med familie, mad og besøg.",
+   "billede": "[TÆT] Look: Twin V2 - Kontor hvid væg v2."
+  },
+  {
+   "type": "AV",
+   "text": "Og når opgaven er stor, føles det tungt bare at gå i gang med den.",
+   "billede": "[MEDIUM] Look: Twin V2 - Kontor hvid væg v2."
+  },
+  {
+   "type": "GRAF",
+   "text": "Så ender den med at ligge til januar igen.",
+   "billede": "[MEDIUM] GRAF over avatar: Ligger til januar igen",
+   "grafik": [
+    [
+     "Ligger til januar igen",
+     "",
+     "til"
+    ]
+   ]
+  },
+  {
+   "type": "AV",
+   "text": "Men du behøver ikke en hel fridag for at komme i gang.",
+   "billede": "[TÆT] Look: Twin V2 - Kontor hvid væg v2."
+  },
+  {
+   "type": "SIT",
+   "text": "På jobbet deler du jo også et stort projekt op i mindre opgaver.",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/kontor-skriver-paa-pc.mp4",
+   "billede": "kontor-skriver-paa-pc.mp4: Hagbarth skriver på pc ved skrivebordet, notesbog på bordet"
+  },
+  {
+   "type": "GRAF",
+   "text": "Det kan du også gøre derhjemme, og jeg har to råd.",
+   "billede": "[MEDIUM] GRAF over avatar: To råd derhjemme",
+   "grafik": [
+    [
+     "To råd derhjemme",
+     "",
+     "to"
+    ]
+   ]
+  },
+  {
+   "type": "SIT",
+   "text": "Et: Del opgaven op i små bidder,",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/statusmoede-med-sig-selv.mp4",
+   "billede": "statusmoede-med-sig-selv.mp4: hånd lægger notesbog og pen på et bord, tom stol overfor, morgenlys"
+  },
+  {
+   "type": "SIT",
+   "text": "der hver tager et kvarters tid.",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/statusmoede-med-sig-selv-taet.mp4",
+   "billede": "statusmoede-med-sig-selv.mp4: hånd lægger notesbog og pen på et bord, tom stol overfor, morgenlys"
+  },
+  {
+   "type": "GRAF",
+   "text": "Og tag kun den første bid i dag.",
+   "billede": "[TÆT] GRAF over avatar: 1 · Små bidder · kun den første i dag",
+   "grafik": [
+    [
+     "1",
+     "Små bidder · kun den første i dag",
+     "og"
+    ]
+   ]
+  },
+  {
+   "type": "SIT",
+   "text": "To: Sæt et flueben, hver gang en bid er gjort.",
+   "klip": "/home/claude/content-os-sunday-batch/assets/situationer/opgave-afkrydset-paa-liste.mp4",
+   "billede": "opgave-afkrydset-paa-liste.mp4: hånd sætter flueben ud for opgaver på en papirliste"
+  },
+  {
+   "type": "AV",
+   "text": "Fluebenet er der for at give dig lyst til at tage den næste.",
+   "billede": "[TÆT] Look: Twin V2 - Kontor hvid væg v2."
+  },
+  {
+   "type": "GRAF",
+   "text": "Så er du allerede i gang, når januar kommer.",
+   "billede": "[MEDIUM] GRAF over avatar: I gang, før januar kommer",
+   "grafik": [
+    [
+     "I gang, før januar kommer",
+     "",
+     "i"
+    ]
+   ]
+  },
+  {
+   "type": "AV",
+   "text": "Kommenter START, så viser den gratis test dig, hvor du typisk går i stå.",
+   "billede": "[TÆT] Nærbillede, zoom 1,25x. Look: Twin V2 - Kontor hvid væg v2. Tekst: Kommenter START"
+  }
+ ],
+ "accent": [
+  "juleferien",
+  "efteråret",
+  "træningen",
+  "juleferien",
+  "juleferien",
+  "opgaven",
+  "januar",
+  "behøver",
+  "projekt",
+  "derhjemme",
+  "kvarters",
+  "første",
+  "flueben",
+  "Fluebenet",
+  "allerede",
+  "START"
+ ]
+}

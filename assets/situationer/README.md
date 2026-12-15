@@ -55,3 +55,4 @@ Original 720x1280, skaleret til 1080x1920, uden lyd. Prompts står i B-roll-bibl
 - skjorte-paa-boejle-troeje-paa.mp4 — hænder hænger arbejdsskjorten på en bøjle og tager en strikket trøje fra knagen (udsnit 2,8–8,0 sek.)
 - sofa-scroller-sent-ur.mp4 — hænder scroller på telefonen under tæppe i sofaen, vægur og lamper i baggrunden (udsnit 1,0–6,2 sek.) — Kroppen først 6
 - sovevaerelse-telefon-lyser-nat.mp4 — mørkt soveværelse en vinternat, hånd på dynen, telefonen på natbordet lyser kort op (udsnit 1,5–6,7 sek.; første forsøg havde et kamerastativ i billedet) — E1
+- statusmoede-med-sig-selv-taet.mp4 — tæt udsnit (punch-in) af statusmoede-med-sig-selv.mp4 fra 2,0 sek., bruges når et beat er for langt til ét klip (15/12-2026, E2)
