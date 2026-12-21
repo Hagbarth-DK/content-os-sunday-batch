@@ -1,0 +1,98 @@
+[
+ {
+  "id": "U25",
+  "dag": "Fredag 25/12-2026 · December 2026: Kroppen først (uge 52)",
+  "dato": "2026-12-25",
+  "titel": "Du har en halv time",
+  "soejle": "2. Speedbåden",
+  "tragt": "Activate",
+  "indholdstype": "System-guide",
+  "look": "Twin V2 - Bibliotek lyseblå skjorte",
+  "hook": "Du har en halv time, før gæsterne kommer.",
+  "skaermtekst": "Du har en *halv* time",
+  "beats": [
+   [
+    "AV",
+    "Hook",
+    "Du har en halv time, før gæsterne kommer.",
+    "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "KLIP",
+    "Genkendelse",
+    "Så kan det ikke betale sig at gå en tur, tænker du.",
+    "gaasko-ved-doeren-bilnoegler.mp4: gåskoene står ved døren"
+   ],
+   [
+    "KLIP",
+    "Genkendelse",
+    "Og så går den halve time med telefonen i stedet.",
+    "mail-indbakke-sofa.mp4: en tommelfinger på telefonen i sofaen, julepyntet stue bagved"
+   ],
+   [
+    "GRAF",
+    "Genkendelse",
+    "Sker det hver dag i en uge, er der gået over tre timer.",
+    "GRAF over avatar: En halv time om dagen · over tre timer på en uge"
+   ],
+   [
+    "AV",
+    "Forståelse",
+    "Det tunge er tit ikke selve turen.",
+    "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "KLIP",
+    "Forståelse",
+    "Det er at komme ud ad døren.",
+    "haand-doerhaandtag-regn.mp4: en hånd hviler på dørhåndtaget i entréen, regn på ruden"
+   ],
+   [
+    "AV",
+    "Handling",
+    "Så stil dig selv tre spørgsmål først. Det tager et par minutter.",
+    "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "GRAF",
+    "Handling",
+    "Et: Hvad er det, der holder mig tilbage? Måske er det bare regnen.",
+    "GRAF over avatar: 1 · Hvad holder mig tilbage? Måske regnen"
+   ],
+   [
+    "GRAF",
+    "Handling",
+    "To: Hvad er det letteste, jeg kan starte med? For eksempel at tage skoene på.",
+    "GRAF over avatar: 2 · Det letteste først: skoene på"
+   ],
+   [
+    "GRAF",
+    "Handling",
+    "Tre: Hvad kan jeg glæde mig til, når jeg kommer hjem? Måske en kop kaffe.",
+    "GRAF over avatar: 3 · Noget at glæde sig til: en kop kaffe"
+   ],
+   [
+    "AV",
+    "Udbytte",
+    "Så er der stadig tid til en tur rundt om blokken, før det ringer på.",
+    "[UDE] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "GRAF",
+    "Udbytte",
+    "Og du kan bruge de samme tre, næste gang du kun har en halv time.",
+    "GRAF over avatar: De samme tre spørgsmål · hver gang"
+   ],
+   [
+    "AV",
+    "CTA",
+    "Kommenter START, så viser den gratis test dig, hvor din egen tid forsvinder hen.",
+    "[TÆT] Nærbillede, zoom 1,25x. Look: Twin V2 - Bibliotek lyseblå skjorte. Tekst: Kommenter START"
+   ]
+  ],
+  "billedtekst": "Du har en halv time, før gæsterne kommer. Så kan det ikke betale sig at gå en tur, tænker du. Og så går den halve time med telefonen i stedet.\nDet tunge er tit ikke selve turen. Det er at komme ud ad døren. Så stil dig selv tre spørgsmål først:\n1) Hvad er det, der holder mig tilbage?\n2) Hvad er det letteste, jeg kan starte med?\n3) Hvad kan jeg glæde mig til, når jeg kommer hjem?\nI et onlineforsøg med godt 1.000 voksne fik nogle af dem en række korte spørgsmål af samme slags om en opgave, de selv udskød. Bagefter troede de lidt mere på, at de ville få den gjort inden for et døgn, end de andre gjorde. Forskellen var lille, og forskerne målte ikke, om folk faktisk gik i gang (Garg m.fl., 2025).\nDe tre spørgsmål tager kun et par minutter, og så er der stadig tid til en tur rundt om blokken, før det ringer på.\nKommenter START, så viser den gratis test dig, hvor din egen tid forsvinder hen.\n\n#jul #hverdag\n\n🤖 Skabt med AI (avatar, stemme og video).",
+  "videoformat": "A",
+  "lyd": "Rolig tale.",
+  "stemning": "Ét miljø (Twin V2 - Bibliotek lyseblå skjorte)."
+ }
+]
