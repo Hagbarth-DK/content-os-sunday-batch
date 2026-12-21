@@ -1,0 +1,104 @@
+[
+ {
+  "id": "U28",
+  "dag": "Mandag 28/12-2026 · December 2026: Kroppen først (uge 53)",
+  "dato": "2026-12-28",
+  "titel": "Det blev sent igen i går",
+  "soejle": "3. Kroppen som indgang",
+  "tragt": "Activate",
+  "indholdstype": "Konkret greb",
+  "look": "Hagbarth Twin V2 - Video -- 2",
+  "hook": "Det blev sent igen i går.",
+  "skaermtekst": "Det blev *sent* igen",
+  "beats": [
+   [
+    "AV",
+    "Hook",
+    "Det blev sent igen i går.",
+    "[TÆT] Look: Hagbarth Twin V2 - Video -- 2."
+   ],
+   [
+    "KLIP",
+    "Genkendelse",
+    "Du fik sovet alt for lidt, og nu er du træt.",
+    "sovevaerelse-telefon-lyser-nat.mp4: mørkt soveværelse, telefonen på natbordet lyser kort op"
+   ],
+   [
+    "AV",
+    "Genkendelse",
+    "Hvad bliver det til i dag? Sofaen eller gåturen?",
+    "[MEDIUM] Look: Hagbarth Twin V2 - Video -- 2."
+   ],
+   [
+    "KLIP",
+    "Indsats",
+    "Når man er træt, føles det jo rigtigt bare at blive siddende.",
+    "sofa-telefon-sent-aften.mp4: mørk stue, hånd med telefon under et tæppe"
+   ],
+   [
+    "GRAF",
+    "Forståelse",
+    "Forskere lod 56 unge sove fire timer en enkelt nat.",
+    "GRAF over avatar: 56 unge · fire timers søvn"
+   ],
+   [
+    "GRAF",
+    "Forståelse",
+    "Bagefter skulle nogle af dem motionere, mens de andre bare sad stille.",
+    "GRAF over avatar: Nogle motionerede · andre sad stille"
+   ],
+   [
+    "GRAF",
+    "Forståelse",
+    "Dem, der motionerede, følte sig friskere og mindre trætte end de andre.",
+    "GRAF over avatar: Motion · friskere og mindre træt"
+   ],
+   [
+    "AV",
+    "Forståelse",
+    "Men de var ikke hurtigere eller mere præcise i en test.",
+    "[TÆT] Look: Hagbarth Twin V2 - Video -- 2."
+   ],
+   [
+    "GRAF",
+    "Forståelse",
+    "Så det erstatter ikke søvnen. Den skal du stadig have.",
+    "GRAF over avatar: Søvnen skal du stadig have"
+   ],
+   [
+    "KLIP",
+    "Handling",
+    "Mit råd er at gå en rask tur, før du sætter dig i sofaen.",
+    "gaasko-ved-doeren-bilnoegler.mp4: gåskoene står ved døren"
+   ],
+   [
+    "GRAF",
+    "Handling",
+    "Gå et kvarter, og mærk så efter, om du stadig er lige så træt.",
+    "GRAF over avatar: Et kvarter · og mærk så efter"
+   ],
+   [
+    "KLIP",
+    "Handling",
+    "Er du det, så står sofaen der jo stadig.",
+    "sofa-scroller-sent-ur.mp4: hænder med telefon under et tæppe i sofaen, vægur i baggrunden"
+   ],
+   [
+    "AV",
+    "Udbytte",
+    "Og så har du i hvert fald nået noget for dig selv i dag.",
+    "[UDE] Look: Hagbarth Twin V2 - Video -- 2."
+   ],
+   [
+    "AV",
+    "CTA",
+    "Kommenter START, så viser den gratis test dig, hvad der typisk får sofaen til at vinde.",
+    "[TÆT] Nærbillede, zoom 1,25x. Look: Hagbarth Twin V2 - Video -- 2. Tekst: Kommenter START"
+   ]
+  ],
+  "billedtekst": "Det blev sent igen i går. Du fik sovet alt for lidt, og nu er du træt.\nHvad bliver det til i dag? Sofaen eller gåturen?\nI et forsøg sov 56 unge kun fire timer en enkelt nat. Bagefter skulle nogle af dem motionere, mens de andre sad stille. Dem, der motionerede, følte sig friskere og mindre trætte end de andre, men de var ikke hurtigere eller mere præcise i en test bagefter. De motionerede kun én gang, og de vurderede selv, hvor trætte de var (Olson m.fl., 2026). Og motion erstatter ikke søvnen.\nMit råd er at gå en rask tur på et kvarter, før du sætter dig i sofaen, og så mærke efter, om du stadig er lige så træt. Er du det, så står sofaen der jo stadig. Og så har du i hvert fald nået noget for dig selv i dag.\nKommenter START, så viser den gratis test dig, hvad der typisk får sofaen til at vinde.\n\n#søvn #hverdag\n\n🤖 Skabt med AI (avatar, stemme og video).",
+  "videoformat": "A",
+  "lyd": "Rolig tale.",
+  "stemning": "Ét miljø (Hagbarth Twin V2 - Video -- 2)."
+ }
+]

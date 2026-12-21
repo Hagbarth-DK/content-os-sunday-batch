@@ -1,0 +1,104 @@
+[
+ {
+  "id": "U26",
+  "dag": "Lørdag 26/12-2026 · December 2026: Kroppen først (uge 52)",
+  "dato": "2026-12-26",
+  "titel": "Hvad dag er det egentlig i dag?",
+  "soejle": "4. Systemet og ansvaret",
+  "tragt": "Attract",
+  "indholdstype": "Konkret greb",
+  "look": "Twin V2 - Bibliotek sort jakke",
+  "hook": "Hvad dag er det egentlig i dag?",
+  "skaermtekst": "Hvad *dag* er det egentlig",
+  "beats": [
+   [
+    "AV",
+    "Hook",
+    "Hvad dag er det egentlig i dag?",
+    "[TÆT] Look: Twin V2 - Bibliotek sort jakke."
+   ],
+   [
+    "KLIP",
+    "Genkendelse",
+    "Det kan man godt komme i tvivl om, når man har fri i julen.",
+    "bibliotek-laeser-i-loungestol.mp4: Hagbarth sidder i en orange loungestol og læser"
+   ],
+   [
+    "GRAF",
+    "Genkendelse",
+    "Og gåturen bliver hele tiden til senere.",
+    "GRAF over avatar: Gåturen · senere"
+   ],
+   [
+    "AV",
+    "Genkendelse",
+    "Var du ude at gå i går? Ja eller nej?",
+    "[MEDIUM] Look: Twin V2 - Bibliotek sort jakke."
+   ],
+   [
+    "GRAF",
+    "Forståelse",
+    "Alle siger jo, at når du har fri, så får du tid til dig selv.",
+    "GRAF over avatar: \"Når du har fri, får du tid til dig selv\""
+   ],
+   [
+    "KLIP",
+    "Forståelse",
+    "Men den tid kommer jo ikke af sig selv.",
+    "sofa-scroller-sent-ur.mp4: hænder med telefon under et tæppe i sofaen, vægur i baggrunden"
+   ],
+   [
+    "AV",
+    "Forståelse",
+    "På en almindelig dag er der noget, der sætter dig i gang.",
+    "[TÆT] Look: Twin V2 - Bibliotek sort jakke."
+   ],
+   [
+    "KLIP",
+    "Forståelse",
+    "Vækkeuret ringer, mødet starter, og klokken fire får du fri.",
+    "moedebord-kaffe-kontor.mp4: mødebord med kaffe og notesbog på kontoret"
+   ],
+   [
+    "GRAF",
+    "Forståelse",
+    "I juledagene er alt det væk.",
+    "GRAF over avatar: Vækkeur · møde · fyraften: væk"
+   ],
+   [
+    "AV",
+    "Forståelse",
+    "Så du er ikke doven. Der er bare ikke noget, der sætter dig i gang.",
+    "[UDE] Look: Twin V2 - Bibliotek sort jakke."
+   ],
+   [
+    "KLIP",
+    "Handling",
+    "Så hold fast i ét tidspunkt fra hverdagen: det, hvor du plejer at få fri.",
+    "kalender-paa-telefon.mp4: en tommelfinger opretter en aftale i telefonens kalender"
+   ],
+   [
+    "GRAF",
+    "Handling",
+    "Når klokken er fire, tager du skoene på og går, uanset hvilken dag det er.",
+    "GRAF over avatar: Klokken fire · skoene på"
+   ],
+   [
+    "KLIP",
+    "Handling",
+    "Og sig det til en anden, så er det sværere at springe over.",
+    "gaatur-foedder-vaade-blade.mp4: fødder går på fortov med våde efterårsblade"
+   ],
+   [
+    "AV",
+    "CTA",
+    "Kommenter START, så viser den gratis test dig, hvor dit eget liv falder igennem.",
+    "[TÆT] Nærbillede, zoom 1,25x. Look: Twin V2 - Bibliotek sort jakke. Tekst: Kommenter START"
+   ]
+  ],
+  "billedtekst": "Hvad dag er det egentlig i dag? Det kan man godt komme i tvivl om, når man har fri i julen. Og gåturen bliver hele tiden til senere.\nVar du ude at gå i går? Ja eller nej?\nAlle siger jo, at når du har fri, så får du tid til dig selv. Men den tid kommer jo ikke af sig selv. På en almindelig dag er der noget, der sætter dig i gang: Vækkeuret ringer, mødet starter, og klokken fire får du fri. I juledagene er alt det væk. Så du er ikke doven. Der er bare ikke noget, der sætter dig i gang.\nMit greb: Hold fast i ét tidspunkt fra hverdagen: det, hvor du plejer at få fri. Når klokken er fire, tager du skoene på og går. Og sig det til en anden, så er det sværere at springe over.\nKommenter START, så viser den gratis test dig, hvor dit eget liv falder igennem.\n\n#jul #hverdag\n\n🤖 Skabt med AI (avatar, stemme og video).",
+  "videoformat": "A",
+  "lyd": "Rolig tale.",
+  "stemning": "Ét miljø (Twin V2 - Bibliotek sort jakke)."
+ }
+]
