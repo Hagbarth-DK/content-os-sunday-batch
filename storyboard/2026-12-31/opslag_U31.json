@@ -1,0 +1,98 @@
+[
+ {
+  "id": "U31",
+  "dag": "Torsdag 31/12-2026 · December 2026: Kroppen først (uge 53)",
+  "dato": "2026-12-31",
+  "titel": "Du starter ikke med taget",
+  "soejle": "3. Kroppen som indgang",
+  "tragt": "Attract",
+  "indholdstype": "Konkret greb",
+  "look": "Twin V2 - Bibliotek lyseblå skjorte",
+  "hook": "Du starter ikke med taget, når du bygger et hus.",
+  "skaermtekst": "Du starter ikke med *taget*",
+  "beats": [
+   [
+    "AV",
+    "Hook",
+    "Du starter ikke med taget, når du bygger et hus.",
+    "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "KLIP",
+    "Genkendelse",
+    "Men det er tit det, vi gør i januar.",
+    "haand-skriver-i-notesbog.mp4: en hånd skriver i en notesbog"
+   ],
+   [
+    "GRAF",
+    "Genkendelse",
+    "Vi vil tabe ti kilo, løbe et halvmaraton og nå det hele på én gang.",
+    "GRAF over avatar: Ti kilo · et halvmaraton · det hele på én gang"
+   ],
+   [
+    "AV",
+    "Forståelse",
+    "Det er taget. Og der er ikke noget under det endnu.",
+    "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "KLIP",
+    "Forståelse",
+    "Og i dag sker der ikke noget, for det nye år begynder først i morgen.",
+    "bibliotek-laeser-i-loungestol.mp4: Hagbarth sidder i en orange loungestol og læser"
+   ],
+   [
+    "GRAF",
+    "Forståelse",
+    "Et hus begynder med fundamentet.",
+    "GRAF over avatar: Først fundamentet"
+   ],
+   [
+    "AV",
+    "Forståelse",
+    "For mig er det energien. Den skal bære alt det andet.",
+    "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "KLIP",
+    "Handling",
+    "Så læg den første sten i dag.",
+    "gaasko-ved-doeren-bilnoegler.mp4: gåskoene står ved døren"
+   ],
+   [
+    "GRAF",
+    "Handling",
+    "Gå en tur på ti minutter, før du klæder om til i aften.",
+    "GRAF over avatar: Ti minutter · før du klæder om"
+   ],
+   [
+    "KLIP",
+    "Udbytte",
+    "Så er du allerede i gang, når klokken slår tolv.",
+    "gaatur-foedder-vaade-blade.mp4: fødder går på et vådt fortov"
+   ],
+   [
+    "GRAF",
+    "Udbytte",
+    "Og i morgen skal du bare gøre det samme igen.",
+    "GRAF over avatar: I morgen · ti minutter igen"
+   ],
+   [
+    "AV",
+    "Udbytte",
+    "Taget kan godt vente. Det kommer på til sidst.",
+    "[UDE] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "AV",
+    "CTA",
+    "Kommenter START, så viser den gratis test dig, hvor der er hul i dit fundament.",
+    "[TÆT] Nærbillede, zoom 1,25x. Look: Twin V2 - Bibliotek lyseblå skjorte. Tekst: Kommenter START"
+   ]
+  ],
+  "billedtekst": "Du starter ikke med taget, når du bygger et hus. Men det er tit det, vi gør i januar. Vi vil tabe ti kilo, løbe et halvmaraton og nå det hele på én gang. Og i dag sker der ikke noget, for det nye år begynder jo først i morgen.\nEt hus begynder med fundamentet. For mig er det energien, for den skal bære alt det andet.\nMit greb: Læg den første sten i dag. Gå en tur på ti minutter, før du klæder om til i aften. Så er du allerede i gang, når klokken slår tolv, og i morgen skal du bare gøre det samme igen. Taget kan godt vente.\nGodt nytår.\nKommenter START, så viser den gratis test dig, hvor der er hul i dit fundament.\n\n#nytår #hverdag\n\n🤖 Skabt med AI (avatar, stemme og video).",
+  "videoformat": "A",
+  "lyd": "Rolig tale.",
+  "stemning": "Ét miljø (Twin V2 - Bibliotek lyseblå skjorte)."
+ }
+]
