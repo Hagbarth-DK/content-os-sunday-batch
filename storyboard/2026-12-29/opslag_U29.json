@@ -1,0 +1,122 @@
+[
+ {
+  "id": "U29",
+  "dag": "Tirsdag 29/12-2026 · December 2026: Kroppen først (uge 53)",
+  "dato": "2026-12-29",
+  "titel": "Jeg var træt af trafikken",
+  "soejle": "3. Kroppen som indgang",
+  "tragt": "Ascend",
+  "indholdstype": "Tilbud",
+  "look": "Twin V2 - Bibliotek polo og vest",
+  "hook": "Jeg var træt af trafikken.",
+  "skaermtekst": "Jeg var *træt* af trafikken",
+  "beats": [
+   [
+    "AV",
+    "Hook",
+    "Jeg var træt af trafikken.",
+    "[TÆT] Look: Twin V2 - Bibliotek polo og vest."
+   ],
+   [
+    "KLIP",
+    "Hook",
+    "Så jeg begyndte at cykle på arbejde.",
+    "cykelstyr-cykelsti-morgen.mp4: cykelstyr på en rolig cykelsti om morgenen"
+   ],
+   [
+    "GRAF",
+    "Hook",
+    "22 kilometer hver vej.",
+    "GRAF over avatar: 22 kilometer hver vej"
+   ],
+   [
+    "AV",
+    "Genkendelse",
+    "Det var ikke for at komme i form. Jeg skulle jo bare på arbejde.",
+    "[MEDIUM] Look: Twin V2 - Bibliotek polo og vest."
+   ],
+   [
+    "KLIP",
+    "Indsats",
+    "Kender du det, at du venter på at få lyst til at træne?",
+    "traeningstaske-i-entre.mp4: træningstasken står urørt i entréen"
+   ],
+   [
+    "GRAF",
+    "Indsats",
+    "Den lyst er svær at finde efter en lang arbejdsdag.",
+    "GRAF over avatar: Lysten · svær at finde efter arbejde"
+   ],
+   [
+    "AV",
+    "Indsats",
+    "Jeg skulle ikke vente på at få lyst. Jeg ville bare slippe for trafikken.",
+    "[TÆT] Look: Twin V2 - Bibliotek polo og vest."
+   ],
+   [
+    "GRAF",
+    "Indsats",
+    "Det var irritationen, der fik mig i gang.",
+    "GRAF over avatar: Irritationen · ikke lysten"
+   ],
+   [
+    "KLIP",
+    "Autoritet",
+    "Sådan er det også på jobbet.",
+    "moedebord-kaffe-kontor.mp4: mødebord med kaffe og notesbog på kontoret"
+   ],
+   [
+    "KLIP",
+    "Autoritet",
+    "Jeg har brugt mere end 30 år på systemer i virksomheder.",
+    "kontor-skriver-paa-pc.mp4: Hagbarth skriver på pc ved skrivebordet"
+   ],
+   [
+    "GRAF",
+    "Jobreglen",
+    "Og et system holder bedst, når det løser noget, folk er trætte af.",
+    "GRAF over avatar: Et system holder · når det løser et problem"
+   ],
+   [
+    "KLIP",
+    "Handling",
+    "Så skriv én ting ned, der irriterer dig i din hverdag.",
+    "haand-skriver-i-notesbog.mp4: en hånd skriver i en notesbog"
+   ],
+   [
+    "GRAF",
+    "Handling",
+    "Er det køen eller parkeringen, kan du så gå eller cykle i stedet?",
+    "GRAF over avatar: Køen · parkeringen · kan du gå eller cykle?"
+   ],
+   [
+    "KLIP",
+    "Udbytte",
+    "I mit forløb bygger vi det system, du har på jobbet,",
+    "bibliotek-gaar-mod-kameraet.mp4: Hagbarth går roligt mod kameraet"
+   ],
+   [
+    "GRAF",
+    "Udbytte",
+    "ind i dit eget liv.",
+    "GRAF over avatar: Systemet fra jobbet · i dit eget liv"
+   ],
+   [
+    "AV",
+    "Udbytte",
+    "Vi starter med kroppen, fordi energien er det, alt andet hviler på.",
+    "[UDE] Look: Twin V2 - Bibliotek polo og vest."
+   ],
+   [
+    "AV",
+    "CTA",
+    "Kommenter START, så viser den gratis test dig, hvor din hverdag spænder ben for dig.",
+    "[TÆT] Nærbillede, zoom 1,25x. Look: Twin V2 - Bibliotek polo og vest. Tekst: Kommenter START"
+   ]
+  ],
+  "billedtekst": "Jeg var træt af trafikken, så jeg begyndte at cykle på arbejde. 22 kilometer hver vej.\nDet var ikke for at komme i form. Jeg ville bare slippe for trafikken. Og derfor skulle jeg heller ikke vente på at få lyst til at træne, for den lyst er svær at finde efter en lang arbejdsdag.\nMit råd: Skriv én ting ned, der irriterer dig i din hverdag. Er det køen eller parkeringen, kan du så gå eller cykle i stedet?\nDet var irritationen, der fik mig i gang, og sådan er det også på jobbet. Jeg har brugt mere end 30 år på systemer i virksomheder, og et system holder bedst, når det løser noget, folk er trætte af. Sådan arbejder vi også i mit forløb Foundation for High Performance™, hvor vi bygger det system, du har på jobbet, ind i dit eget liv. Vi starter med kroppen, fordi energien er det, alt andet hviler på. Det er et betalt forløb, og vejen til første hold går gennem den gratis test og en optagelsessamtale.\nKommenter START, så viser den gratis test dig, hvor din hverdag spænder ben for dig.\n\n#cykling #hverdag\n\n🤖 Skabt med AI (avatar, stemme og video).",
+  "videoformat": "A",
+  "lyd": "Rolig tale.",
+  "stemning": "Ét miljø (Twin V2 - Bibliotek polo og vest)."
+ }
+]
