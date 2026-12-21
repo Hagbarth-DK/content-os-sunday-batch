@@ -1,0 +1,104 @@
+[
+ {
+  "id": "U30",
+  "dag": "Onsdag 30/12-2026 · December 2026: Kroppen først (uge 53)",
+  "dato": "2026-12-30",
+  "titel": "Fem gange om ugen",
+  "soejle": "2. Speedbåden",
+  "tragt": "Attract",
+  "indholdstype": "System-guide",
+  "look": "Twin V2 - Kontor hvid væg v2",
+  "hook": "Fem gange om ugen. Det er planen for træningen i januar.",
+  "skaermtekst": "*Fem* gange om ugen",
+  "beats": [
+   [
+    "AV",
+    "Hook",
+    "Fem gange om ugen.",
+    "[TÆT] Look: Twin V2 - Kontor hvid væg v2."
+   ],
+   [
+    "KLIP",
+    "Hook",
+    "Det er planen for træningen i januar.",
+    "kalender-dato-cirkles.mp4: en hånd sætter en cirkel om en dato i vægkalenderen"
+   ],
+   [
+    "AV",
+    "Genkendelse",
+    "Hvor mange gange trænede du i sidste uge?",
+    "[MEDIUM] Look: Twin V2 - Kontor hvid væg v2."
+   ],
+   [
+    "GRAF",
+    "Genkendelse",
+    "Er svaret nul, så vil du altså gå fra nul til fem.",
+    "GRAF over avatar: Fra nul · til fem"
+   ],
+   [
+    "KLIP",
+    "Genkendelse",
+    "Sådan en plan havde du jo aldrig sagt ja til på jobbet.",
+    "orkanens-oje-kontor.mp4: mødebord med kaffe og papirer, kolleger i baggrunden"
+   ],
+   [
+    "GRAF",
+    "Forståelse",
+    "Vi har jo lært, at det skal være hårdt, før det tæller.",
+    "GRAF over avatar: \"Det skal være hårdt, før det tæller\""
+   ],
+   [
+    "KLIP",
+    "Forståelse",
+    "Men det, der er tungt hver gang, holder vi tit op med igen.",
+    "notesbog-plan-streget-over.mp4: en plan i en notesbog er streget over"
+   ],
+   [
+    "AV",
+    "Handling",
+    "Så lav planen om i tre trin.",
+    "[TÆT] Look: Twin V2 - Kontor hvid væg v2."
+   ],
+   [
+    "GRAF",
+    "Handling",
+    "Et: Gør det let. To gange ti minutter i stedet for fem gange en time.",
+    "GRAF over avatar: 1 · Gør det let: to gange ti minutter"
+   ],
+   [
+    "GRAF",
+    "Handling",
+    "To: Gør det på samme tidspunkt hver gang, for eksempel lige efter arbejde.",
+    "GRAF over avatar: 2 · Samme tidspunkt: lige efter arbejde"
+   ],
+   [
+    "GRAF",
+    "Handling",
+    "Tre: Stop, mens du stadig har lyst til lidt mere.",
+    "GRAF over avatar: 3 · Stop, mens du har lyst til mere"
+   ],
+   [
+    "AV",
+    "Udbytte",
+    "Så får du måske også lyst til næste gang.",
+    "[UDE] Look: Twin V2 - Kontor hvid væg v2."
+   ],
+   [
+    "KLIP",
+    "Udbytte",
+    "Og du kan altid skrue op, når det først kører.",
+    "traeningstoej-lagt-frem-aften.mp4: hænder lægger træningstøjet klar på en stol"
+   ],
+   [
+    "AV",
+    "CTA",
+    "Kommenter START, så viser den gratis test dig, hvad der plejer at vælte dine planer.",
+    "[TÆT] Nærbillede, zoom 1,25x. Look: Twin V2 - Kontor hvid væg v2. Tekst: Kommenter START"
+   ]
+  ],
+  "billedtekst": "Fem gange om ugen. Det er planen for træningen i januar.\nHvor mange gange trænede du i sidste uge? Er svaret nul, så vil du altså gå fra nul til fem. Sådan en plan havde du jo aldrig sagt ja til på jobbet.\nVi har jo lært, at det skal være hårdt, før det tæller. Men det, der er tungt hver gang, holder vi tit op med igen. Så lav planen om i tre trin:\n1) Gør det let. To gange ti minutter i stedet for fem gange en time.\n2) Gør det på samme tidspunkt hver gang, for eksempel lige efter arbejde.\n3) Stop, mens du stadig har lyst til lidt mere.\nForskere har set på et halvt års svar fra 254 mennesker for at se, hvad der hænger sammen med, at noget bliver en fast del af hverdagen. Det, der sad bedst fast, var tit det, folk var glade for og gjorde ofte i faste rammer, og som ikke føltes for svært. Det viser en sammenhæng, ikke en årsag, og svarene er fra coronatiden (Bürgler m.fl., 2026). De tre trin er mine egne råd.\nKommenter START, så viser den gratis test dig, hvad der plejer at vælte dine planer.\n\n#nytår #træning\n\n🤖 Skabt med AI (avatar, stemme og video).",
+  "videoformat": "A",
+  "lyd": "Rolig tale.",
+  "stemning": "Ét miljø (Twin V2 - Kontor hvid væg v2)."
+ }
+]
