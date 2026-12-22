@@ -9,8 +9,10 @@ on:
     # opslag, hvis en tidligere kørsel blev droppet. Et opslag publiceres kun én
     # gang, fordi det sættes til Published. Ikke på hele klokkeslæt (GitHub
     # forsinker dem mest).
-    - cron: "7 7 * * *"
-    - cron: "7 8 * * *"
+    # Fra 22/12-2026 også 04-06 UTC: GitHub er ofte flere timer forsinket, så de
+    # tidlige starter øger chancen for, at en af dem lander lige efter kl. 9.
+    # Lander de før kl. 9, gør de intet. Målet er at overflødiggøre AI-vagten kl. 9.13.
+    - cron: "7 4-8 * * *"
     - cron: "37 10 * * *"
     - cron: "37 13 * * *"
   workflow_dispatch: {}  # tillader manuel kørsel fra Actions-fanen til test
