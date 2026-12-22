@@ -56,3 +56,9 @@ Original 720x1280, skaleret til 1080x1920, uden lyd. Prompts står i B-roll-bibl
 - sofa-scroller-sent-ur.mp4 — hænder scroller på telefonen under tæppe i sofaen, vægur og lamper i baggrunden (udsnit 1,0–6,2 sek.) — Kroppen først 6
 - sovevaerelse-telefon-lyser-nat.mp4 — mørkt soveværelse en vinternat, hånd på dynen, telefonen på natbordet lyser kort op (udsnit 1,5–6,7 sek.; første forsøg havde et kamerastativ i billedet) — E1
 - statusmoede-med-sig-selv-taet.mp4 — tæt udsnit (punch-in) af statusmoede-med-sig-selv.mp4 fra 2,0 sek., bruges når et beat er for langt til ét klip (15/12-2026, E2)
+
+## Gemini (Veo) 22/12-2026 — Juleaften sidder du ned (24/12) — 0 HeyGen-credits
+Original 720x1280, 10 sek., skaleret til 1080x1920, uden lyd. Prompts står i B-roll-biblioteket i Notion.
+- julebord-glas-saettes.mp4 — julebord med and, rødkål og stearinlys, hånd sætter et glas, juletræ i baggrunden (udsnit 1,2–6,4 sek.)
+- gaatur-vinterstoevler-fortov.mp4 — vinterstøvler går på våde fliser, hæk med lyskæde i baggrunden (udsnit 1,0–6,2 sek.)
+- juleaften-rejser-sig-fra-stol.mp4 — mand i mørk strik rejser sig fra lænestolen og går, juletræ i baggrunden (udsnit 2,8–9,8 sek., tempo 1,35x; beskåret, fordi hagen på en fremmed mand sås øverst)

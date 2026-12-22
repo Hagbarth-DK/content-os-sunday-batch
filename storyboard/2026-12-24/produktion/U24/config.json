@@ -1,0 +1,141 @@
+{
+ "skaermtekst": "*Juleaften* sidder du ned",
+ "beats": [
+  {
+   "type": "AV",
+   "text": "Juleaften sidder du ned det meste af dagen.",
+   "billede": "[TÆT] Look: Twin V2 - Skovsti grå jakke"
+  },
+  {
+   "type": "SIT",
+   "text": "Ved bordet, i sofaen og foran fjernsynet.",
+   "klip": "assets/situationer/julebord-glas-saettes.mp4"
+  },
+  {
+   "type": "GRAF",
+   "text": "Og gåturen? Den tager du efter helligdagene. Den er jo kun til dig selv.",
+   "billede": "[TÆT] Look: Twin V2 - Skovsti grå jakke",
+   "grafik": [
+    [
+     "Gåturen:",
+     "efter helligdagene",
+     "helligdagene"
+    ]
+   ]
+  },
+  {
+   "type": "AV",
+   "text": "Hvor meget af dagen sidder du ned i dag?",
+   "billede": "[MEDIUM] Look: Twin V2 - Skovsti grå jakke"
+  },
+  {
+   "type": "GRAF",
+   "text": "Forskere i USA fik over 11.000 mennesker til at gå fem minutter ad gangen,",
+   "billede": "[TÆT] Look: Twin V2 - Skovsti grå jakke",
+   "grafik": [
+    [
+     "Over",
+     "11.000",
+     "11.000"
+    ],
+    [
+     "Fem minutters",
+     "gang",
+     "fem"
+    ]
+   ]
+  },
+  {
+   "type": "SIT",
+   "text": "i løbet af dagen, hvor de ellers sad ned.",
+   "klip": "assets/situationer/gaatur-vinterstoevler-fortov.mp4"
+  },
+  {
+   "type": "GRAF",
+   "text": "Efter to uger følte de sig mindre trætte end før.",
+   "billede": "[TÆT] Look: Twin V2 - Skovsti grå jakke",
+   "grafik": [
+    [
+     "To",
+     "uger",
+     "uger"
+    ],
+    [
+     "Mindre",
+     "træt",
+     "mindre"
+    ]
+   ]
+  },
+  {
+   "type": "GRAF",
+   "text": "Og jo oftere de gik, jo mindre trætte følte de sig.",
+   "billede": "[MEDIUM] Look: Twin V2 - Skovsti grå jakke",
+   "grafik": [
+    [
+     "",
+     "Oftere",
+     "oftere"
+    ],
+    [
+     "Mindre",
+     "træt",
+     "trætte"
+    ]
+   ]
+  },
+  {
+   "type": "AV",
+   "text": "Så du behøver ikke vente på den store tur.",
+   "billede": "[TÆT] Look: Twin V2 - Skovsti grå jakke"
+  },
+  {
+   "type": "SIT",
+   "text": "Rejs dig, når der er gået en times tid, og gå fem minutter.",
+   "klip": "assets/situationer/juleaften-rejser-sig-fra-stol.mp4"
+  },
+  {
+   "type": "GRAF",
+   "text": "En tur rundt om huset er nok.",
+   "billede": "[TÆT] Look: Twin V2 - Skovsti grå jakke",
+   "grafik": [
+    [
+     "Hver",
+     "time",
+     "tur"
+    ],
+    [
+     "Fem",
+     "minutter",
+     "huset"
+    ]
+   ]
+  },
+  {
+   "type": "AV",
+   "text": "Mellem anden og risalamanden er der fem minutter.",
+   "billede": "[MEDIUM] Look: Twin V2 - Skovsti grå jakke"
+  },
+  {
+   "type": "AV",
+   "text": "Kommenter START, så viser den gratis test dig, hvad der holder dig i stolen.",
+   "billede": "[TÆT] Look: Twin V2 - Skovsti grå jakke"
+  }
+ ],
+ "accent": [
+  "",
+  "sofaen",
+  "gåturen",
+  "helligdagene",
+  "dig",
+  "meget",
+  "11.000",
+  "mindre",
+  "oftere",
+  "ikke",
+  "fem",
+  "huset",
+  "risalamanden",
+  "START"
+ ]
+}
