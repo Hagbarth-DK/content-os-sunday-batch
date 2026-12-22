@@ -4,7 +4,7 @@
   {
    "type": "AV",
    "text": "Juleaften sidder du ned det meste af dagen.",
-   "billede": "[TÆT] Look: Twin V2 - Skovsti grå jakke"
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek sort jakke"
   },
   {
    "type": "SIT",
@@ -14,7 +14,7 @@
   {
    "type": "GRAF",
    "text": "Og gåturen? Den tager du efter helligdagene. Den er jo kun til dig selv.",
-   "billede": "[TÆT] Look: Twin V2 - Skovsti grå jakke",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek sort jakke",
    "grafik": [
     [
      "Gåturen:",
@@ -26,12 +26,12 @@
   {
    "type": "AV",
    "text": "Hvor meget af dagen sidder du ned i dag?",
-   "billede": "[MEDIUM] Look: Twin V2 - Skovsti grå jakke"
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek sort jakke"
   },
   {
    "type": "GRAF",
    "text": "Forskere i USA fik over 11.000 mennesker til at gå fem minutter ad gangen,",
-   "billede": "[TÆT] Look: Twin V2 - Skovsti grå jakke",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek sort jakke",
    "grafik": [
     [
      "Over",
@@ -53,7 +53,7 @@
   {
    "type": "GRAF",
    "text": "Efter to uger følte de sig mindre trætte end før.",
-   "billede": "[TÆT] Look: Twin V2 - Skovsti grå jakke",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek sort jakke",
    "grafik": [
     [
      "To",
@@ -70,7 +70,7 @@
   {
    "type": "GRAF",
    "text": "Og jo oftere de gik, jo mindre trætte følte de sig.",
-   "billede": "[MEDIUM] Look: Twin V2 - Skovsti grå jakke",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek sort jakke",
    "grafik": [
     [
      "",
@@ -87,7 +87,7 @@
   {
    "type": "AV",
    "text": "Så du behøver ikke vente på den store tur.",
-   "billede": "[TÆT] Look: Twin V2 - Skovsti grå jakke"
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek sort jakke"
   },
   {
    "type": "SIT",
@@ -97,7 +97,7 @@
   {
    "type": "GRAF",
    "text": "En tur rundt om huset er nok.",
-   "billede": "[TÆT] Look: Twin V2 - Skovsti grå jakke",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek sort jakke",
    "grafik": [
     [
      "Hver",
@@ -114,12 +114,12 @@
   {
    "type": "AV",
    "text": "Mellem anden og risalamanden er der fem minutter.",
-   "billede": "[MEDIUM] Look: Twin V2 - Skovsti grå jakke"
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek sort jakke"
   },
   {
    "type": "AV",
    "text": "Kommenter START, så viser den gratis test dig, hvad der holder dig i stolen.",
-   "billede": "[TÆT] Look: Twin V2 - Skovsti grå jakke"
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek sort jakke"
   }
  ],
  "accent": [
