@@ -1,0 +1,148 @@
+{
+ "skaermtekst": "Det burde jeg *huske* selv",
+ "beats": [
+  {
+   "type": "AV",
+   "text": "Det burde jeg huske selv.",
+   "billede": "[TÆT] Look: Twin V2 - Kontor hvid væg v2"
+  },
+  {
+   "type": "SIT",
+   "text": "Det siger du måske, når du igen har glemt træningen i julen.",
+   "klip": "assets/situationer/traeningstaske-i-entre.mp4"
+  },
+  {
+   "type": "AV",
+   "text": "Kender du det? På jobbet har du styr på det hele.",
+   "billede": "[MEDIUM] Look: Twin V2 - Kontor hvid væg v2"
+  },
+  {
+   "type": "SIT",
+   "text": "Der står opgaverne på en liste, og møderne står i kalenderen.",
+   "klip": "assets/situationer/kalender-paa-telefon.mp4"
+  },
+  {
+   "type": "GRAF",
+   "text": "Og ingen kalder dig svag for det. Det er bare professionelt.",
+   "billede": "[TÆT] Look: Twin V2 - Kontor hvid væg v2",
+   "grafik": [
+    [
+     "På jobbet:",
+     "professionelt",
+     "professionelt"
+    ]
+   ]
+  },
+  {
+   "type": "SIT",
+   "text": "Men derhjemme skal du helst kunne huske det hele selv.",
+   "klip": "assets/situationer/sofa-telefon-sent-aften.mp4"
+  },
+  {
+   "type": "SIT",
+   "text": "Og en seddel på køleskabet føles nærmest som et nederlag.",
+   "klip": "assets/situationer/seddel-plan-b-koeleskab.mp4"
+  },
+  {
+   "type": "AV",
+   "text": "Jeg har brugt mere end 30 år",
+   "billede": "[TÆT] Look: Twin V2 - Kontor hvid væg v2"
+  },
+  {
+   "type": "GRAF",
+   "text": "på at få systemer til at holde i virksomheder.",
+   "billede": "[MEDIUM] Look: Twin V2 - Kontor hvid væg v2",
+   "grafik": [
+    [
+     "Mere end",
+     "30 år",
+     "få"
+    ],
+    [
+     "Systemer,",
+     "der holder",
+     "holde"
+    ]
+   ]
+  },
+  {
+   "type": "SIT",
+   "text": "Også når konsulenten ikke er der. Systemet skal jo bare virke.",
+   "klip": "assets/situationer/orkanens-oje-kontor.mp4"
+  },
+  {
+   "type": "AV",
+   "text": "Og det er ikke svagt at bruge et system.",
+   "billede": "[MEDIUM] Look: Twin V2 - Kontor hvid væg v2"
+  },
+  {
+   "type": "GRAF",
+   "text": "Det er sådan, du får tingene gjort, også når du er træt.",
+   "billede": "[TÆT] Look: Twin V2 - Kontor hvid væg v2",
+   "grafik": [
+    [
+     "Et",
+     "system",
+     "sådan"
+    ],
+    [
+     "Også når",
+     "du er træt",
+     "også"
+    ]
+   ]
+  },
+  {
+   "type": "SIT",
+   "text": "Så gør derhjemme, som du gør på jobbet.",
+   "klip": "assets/situationer/haand-skriver-i-notesbog.mp4"
+  },
+  {
+   "type": "GRAF",
+   "text": "Skriv det ned, og fortæl en anden, hvornår du gør det.",
+   "billede": "[TÆT] Look: Twin V2 - Kontor hvid væg v2",
+   "grafik": [
+    [
+     "Skriv det",
+     "ned",
+     "ned"
+    ],
+    [
+     "Sig det til",
+     "en anden",
+     "anden"
+    ]
+   ]
+  },
+  {
+   "type": "AV",
+   "text": "Så er det ikke længere din hukommelse, det hele hænger på.",
+   "billede": "[UDE] Look: Twin V2 - Kontor hvid væg v2"
+  },
+  {
+   "type": "AV",
+   "text": "Kommenter START, så viser den gratis test dig, hvor dit eget liv mangler et system.",
+   "billede": "[TÆT] Look: Twin V2 - Kontor hvid væg v2"
+  }
+ ],
+ "accent": [
+  "",
+  "træningen",
+  "",
+  "styr",
+  "liste",
+  "svag",
+  "professionelt",
+  "selv",
+  "nederlag",
+  "30",
+  "konsulenten",
+  "virke",
+  "ikke",
+  "træt",
+  "derhjemme",
+  "anden",
+  "hukommelse",
+  "START"
+ ]
+}
