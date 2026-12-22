@@ -62,3 +62,12 @@ Original 720x1280, 10 sek., skaleret til 1080x1920, uden lyd. Prompts står i B-
 - julebord-glas-saettes.mp4 — julebord med and, rødkål og stearinlys, hånd sætter et glas, juletræ i baggrunden (udsnit 1,2–6,4 sek.)
 - gaatur-vinterstoevler-fortov.mp4 — vinterstøvler går på våde fliser, hæk med lyskæde i baggrunden (udsnit 1,0–6,2 sek.)
 - juleaften-rejser-sig-fra-stol.mp4 — mand i mørk strik rejser sig fra lænestolen og går, juletræ i baggrunden (udsnit 2,8–9,8 sek., tempo 1,35x; beskåret, fordi hagen på en fremmed mand sås øverst)
+
+## Gemini (Veo) 22/12-2026 — Det burde jeg huske selv (23/12) — 0 HeyGen-credits
+Original 720x1280, 10 sek., skaleret til 1080x1920, 5,2 sek., uden lyd. Prompts står i B-roll-biblioteket i Notion.
+- jul-traeningstaske-uroert.mp4 — sportstaske med løbesko står urørt på gulvet, en mand går forbi, juletræ i baggrunden (udsnit 2,0–7,2 sek.)
+- kontor-tjekliste-og-ugeplan.mp4 — hånd med kuglepen ved tjekliste på clipboard, åben ugeplan ved siden af, lyst kontor (udsnit 0,6–5,8 sek.)
+- koekkenbord-haender-huske.mp4 — POV: hænder på køkkenbord om aftenen, en finger tøver, krus, mandarin og indpakningspapir (udsnit 1,6–6,8 sek.; filmkant med tekst beskåret væk)
+- seddel-magnet-koeleskab.mp4 — hænder sætter en gul seddel fast på køleskabet med en magnet, lyskæde i baggrunden (udsnit 2,6–7,8 sek.)
+- kontor-tom-stol-travlhed.mp4 — tom kontorstol og lukket computer, slørede kolleger arbejder i baggrunden (udsnit 4,6–9,8 sek.; før 4,6 sek. går folk tættere på)
+- notesbog-koekken-aften.mp4 — hånd skriver med blyant i en notesbog på køkkenbordet, stearinlys og lyskæde (udsnit 1,8–7,0 sek.)

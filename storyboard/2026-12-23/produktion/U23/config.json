@@ -9,7 +9,7 @@
   {
    "type": "SIT",
    "text": "Det siger du måske, når du igen har glemt træningen i julen.",
-   "klip": "assets/situationer/traeningstaske-i-entre.mp4"
+   "klip": "assets/situationer/jul-traeningstaske-uroert.mp4"
   },
   {
    "type": "AV",
@@ -19,7 +19,7 @@
   {
    "type": "SIT",
    "text": "Der står opgaverne på en liste, og møderne står i kalenderen.",
-   "klip": "assets/situationer/kalender-paa-telefon.mp4"
+   "klip": "assets/situationer/kontor-tjekliste-og-ugeplan.mp4"
   },
   {
    "type": "GRAF",
@@ -36,12 +36,12 @@
   {
    "type": "SIT",
    "text": "Men derhjemme skal du helst kunne huske det hele selv.",
-   "klip": "assets/situationer/sofa-telefon-sent-aften.mp4"
+   "klip": "assets/situationer/koekkenbord-haender-huske.mp4"
   },
   {
    "type": "SIT",
    "text": "Og en seddel på køleskabet føles nærmest som et nederlag.",
-   "klip": "assets/situationer/seddel-plan-b-koeleskab.mp4"
+   "klip": "assets/situationer/seddel-magnet-koeleskab.mp4"
   },
   {
    "type": "AV",
@@ -68,7 +68,7 @@
   {
    "type": "SIT",
    "text": "Også når konsulenten ikke er der. Systemet skal jo bare virke.",
-   "klip": "assets/situationer/orkanens-oje-kontor.mp4"
+   "klip": "assets/situationer/kontor-tom-stol-travlhed.mp4"
   },
   {
    "type": "AV",
@@ -95,7 +95,7 @@
   {
    "type": "SIT",
    "text": "Så gør derhjemme, som du gør på jobbet.",
-   "klip": "assets/situationer/haand-skriver-i-notesbog.mp4"
+   "klip": "assets/situationer/notesbog-koekken-aften.mp4"
   },
   {
    "type": "GRAF",
