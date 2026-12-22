@@ -8,7 +8,9 @@ name: Hent Instagram-tal
 
 on:
   schedule:
-    - cron: "41 5 * * *"   # kl. 6.41 dansk tid om vinteren, 7.41 om sommeren
+    # 22/12-2026 flyttet fra 05.41 til 00.41 UTC: GitHub starter typisk 5-6 timer
+    # for sent, så tallene ligger klar om morgenen uden hjælp fra AI-vagten.
+    - cron: "41 0 * * *"
   workflow_dispatch: {}
   push:
     paths:
