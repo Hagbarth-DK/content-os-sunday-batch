@@ -7,7 +7,7 @@
   "soejle": "3. Kroppen som indgang",
   "tragt": "Attract",
   "indholdstype": "Konkret greb",
-  "look": "Twin V2 - Skovsti grå jakke",
+  "look": "Twin V2 - Bibliotek sort jakke",
   "hook": "Juleaften sidder du ned det meste af dagen.",
   "skaermtekst": "*Juleaften* sidder du ned",
   "beats": [
@@ -15,13 +15,13 @@
     "AV",
     "Hook",
     "Juleaften sidder du ned det meste af dagen.",
-    "[TÆT] Look: Twin V2 - Skovsti grå jakke."
+    "[TÆT] Look: Twin V2 - Bibliotek sort jakke."
    ],
    [
     "KLIP",
     "Genkendelse",
     "Ved bordet, i sofaen og foran fjernsynet.",
-    "bibliotek-saetter-sig-med-kaffe.mp4: Hagbarth sætter sig til rette med en kop kaffe"
+    "julebord-glas-saettes.mp4: julebord med and, hånd sætter et glas"
    ],
    [
     "GRAF",
@@ -33,7 +33,7 @@
     "AV",
     "Genkendelse",
     "Hvor meget af dagen sidder du ned i dag?",
-    "[MEDIUM] Look: Twin V2 - Skovsti grå jakke."
+    "[MEDIUM] Look: Twin V2 - Bibliotek sort jakke."
    ],
    [
     "GRAF",
@@ -45,7 +45,7 @@
     "KLIP",
     "Forståelse",
     "i løbet af dagen, hvor de ellers sad ned.",
-    "gaatur-foedder-vaade-blade.mp4: fødder går på fortov med våde efterårsblade"
+    "gaatur-vinterstoevler-fortov.mp4: vinterstøvler går på vådt fortov"
    ],
    [
     "GRAF",
@@ -63,13 +63,13 @@
     "AV",
     "Handling",
     "Så du behøver ikke vente på den store tur.",
-    "[TÆT] Look: Twin V2 - Skovsti grå jakke."
+    "[TÆT] Look: Twin V2 - Bibliotek sort jakke."
    ],
    [
     "KLIP",
     "Handling",
     "Rejs dig, når der er gået en times tid, og gå fem minutter.",
-    "bibliotek-rejser-sig-og-gaar.mp4: Hagbarth rejser sig fra stolen og går"
+    "juleaften-rejser-sig-fra-stol.mp4: mand rejser sig fra lænestolen og går"
    ],
    [
     "GRAF",
@@ -81,18 +81,18 @@
     "AV",
     "Udbytte",
     "Mellem anden og risalamanden er der fem minutter.",
-    "[UDE] Look: Twin V2 - Skovsti grå jakke."
+    "[UDE] Look: Twin V2 - Bibliotek sort jakke."
    ],
    [
     "AV",
     "CTA",
     "Kommenter START, så viser den gratis test dig, hvad der holder dig i stolen.",
-    "[TÆT] Nærbillede, zoom 1,25x. Look: Twin V2 - Skovsti grå jakke. Tekst: Kommenter START"
+    "[TÆT] Nærbillede, zoom 1,25x. Look: Twin V2 - Bibliotek sort jakke. Tekst: Kommenter START"
    ]
   ],
   "billedtekst": "Juleaften sidder du ned det meste af dagen. Ved bordet, i sofaen og foran fjernsynet. Og gåturen tager du efter helligdagene. Den er jo kun til dig selv.\nHvor meget af dagen sidder du ned i dag?\nForskere i USA fik over 11.000 mennesker til at rejse sig og gå fem minutter ad gangen i løbet af dagen, enten hver halve time, hver time eller hver anden time. Efter to uger følte de sig mindre trætte end i ugen før, og jo oftere de gik, jo mindre trætte følte de sig. Det er deres egen oplevelse, og der var ingen gruppe uden pauser at sammenligne med (Diaz m.fl., 2026).\nMit greb: Rejs dig, når der er gået en times tid, og gå fem minutter. En tur rundt om huset er nok. Mellem anden og risalamanden er der fem minutter.\nKommenter START, så viser den gratis test dig, hvad der holder dig i stolen.\n\n#juleaften #hverdag\n\n🤖 Skabt med AI (avatar, stemme og video).",
   "videoformat": "A",
   "lyd": "Rolig tale.",
-  "stemning": "Ét miljø (Twin V2 - Skovsti grå jakke)."
+  "stemning": "Ét miljø (Twin V2 - Bibliotek sort jakke)."
  }
 ]
