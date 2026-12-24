@@ -1,0 +1,136 @@
+{
+ "skaermtekst": "Hvad *dag* er det egentlig",
+ "beats": [
+  {
+   "type": "AV",
+   "text": "Hvad dag er det egentlig i dag?",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek sort jakke"
+  },
+  {
+   "type": "SIT",
+   "text": "Det kan man godt komme i tvivl om, når man har fri i julen.",
+   "klip": "assets/situationer/jul-sofa-bog-taeppe.mp4"
+  },
+  {
+   "type": "GRAF",
+   "text": "Og gåturen bliver hele tiden til senere.",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek sort jakke",
+   "grafik": [
+    [
+     "Gåturen:",
+     "senere",
+     "senere"
+    ]
+   ]
+  },
+  {
+   "type": "AV",
+   "text": "Var du ude at gå i går? Ja eller nej?",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek sort jakke"
+  },
+  {
+   "type": "GRAF",
+   "text": "Alle siger jo, at når du har fri, så får du tid til dig selv.",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek sort jakke",
+   "grafik": [
+    [
+     "Når du har fri,",
+     "får du tid",
+     "fri"
+    ]
+   ]
+  },
+  {
+   "type": "SIT",
+   "text": "Men den tid kommer jo ikke af sig selv.",
+   "klip": "assets/situationer/jul-fjernbetjening-sofa.mp4"
+  },
+  {
+   "type": "AV",
+   "text": "På en almindelig dag er der noget, der sætter dig i gang.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek sort jakke"
+  },
+  {
+   "type": "SIT",
+   "text": "Vækkeuret ringer,",
+   "klip": "assets/situationer/vaekkeur-slukkes-morgen.mp4"
+  },
+  {
+   "type": "SIT",
+   "text": "mødet starter, og klokken fire får du fri.",
+   "klip": "assets/situationer/moedebord-kaffe-kontor.mp4"
+  },
+  {
+   "type": "GRAF",
+   "text": "I juledagene er alt det væk.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek sort jakke",
+   "grafik": [
+    [
+     "Vækkeur, møde, fyraften:",
+     "væk",
+     "væk"
+    ]
+   ]
+  },
+  {
+   "type": "AV",
+   "text": "Så du er ikke doven. Der er bare ikke noget, der sætter dig i gang.",
+   "billede": "[UDE] Look: Twin V2 - Bibliotek sort jakke"
+  },
+  {
+   "type": "SIT",
+   "text": "Så hold fast i ét tidspunkt fra hverdagen:",
+   "klip": "assets/situationer/kalender-paa-telefon-opretter.mp4"
+  },
+  {
+   "type": "SIT",
+   "text": "det, hvor du plejer at få fri.",
+   "klip": "assets/situationer/computer-lukkes-i-taske.mp4"
+  },
+  {
+   "type": "GRAF",
+   "text": "Når klokken er fire, tager du skoene på og går, uanset hvilken dag det er.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek sort jakke",
+   "grafik": [
+    [
+     "Klokken",
+     "fire",
+     "fire"
+    ],
+    [
+     "Skoene",
+     "på",
+     "skoene"
+    ]
+   ]
+  },
+  {
+   "type": "SIT",
+   "text": "Og sig det til en anden, så er det sværere at springe over.",
+   "klip": "assets/situationer/gaatur-vinterstoevler-fortov.mp4"
+  },
+  {
+   "type": "AV",
+   "text": "Kommenter START, så viser den gratis test dig, hvor dit eget liv falder igennem.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek sort jakke"
+  }
+ ],
+ "accent": [
+  "dag",
+  "tvivl",
+  "senere",
+  "gå",
+  "nej",
+  "tid",
+  "ikke",
+  "gang",
+  "fire",
+  "væk",
+  "ikke",
+  "gang",
+  "tidspunkt",
+  "fire",
+  "anden",
+  "START"
+ ]
+}

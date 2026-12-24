@@ -71,3 +71,13 @@ Original 720x1280, 10 sek., skaleret til 1080x1920, 5,2 sek., uden lyd. Prompts 
 - seddel-magnet-koeleskab.mp4 — hænder sætter en gul seddel fast på køleskabet med en magnet, lyskæde i baggrunden (udsnit 2,6–7,8 sek.)
 - kontor-tom-stol-travlhed.mp4 — tom kontorstol og lukket computer, slørede kolleger arbejder i baggrunden (udsnit 4,6–9,8 sek.; før 4,6 sek. går folk tættere på)
 - notesbog-koekken-aften.mp4 — hånd skriver med blyant i en notesbog på køkkenbordet, stearinlys og lyskæde (udsnit 1,8–7,0 sek.)
+
+## Gemini (Veo) 24/12-2026 — Du har en halv time (25/12) og Hvad dag er det egentlig i dag? (26/12) — 0 HeyGen-credits
+Original 720x1280, 10 sek., skaleret til 1080x1920, uden lyd. Prompts står i B-roll-biblioteket i Notion.
+- jul-gaasko-uroerte-entre.mp4 — brune gåsko på en måtte i entréen, en hånd når dem, tøver og trækker sig (udsnit 5,6–10,0 sek.)
+- jul-telefon-sofa-dag.mp4 — hænder med telefon i sofaen juledag, klementiner og juletræ i baggrunden (udsnit 1,5–6,7 sek.)
+- hoveddoer-aabnes-vinter.mp4 — en hånd åbner hoveddøren ud til en våd vej med bare træer (udsnit 3,15–4,87 sek.; senere ses en hage)
+- jul-sofa-bog-taeppe.mp4 — bog på et tæppe i sofaen, en hånd tager et stykke klementin (udsnit 1,6–6,8 sek.)
+- jul-fjernbetjening-sofa.mp4 — en hånd trykker på en fjernbetjening, skiftende tv-lys, chokolade og lyskæde (udsnit 0,6–5,8 sek.)
+- vaekkeur-slukkes-morgen.mp4 — en hånd slukker et vækkeur i et mørkt soveværelse (udsnit 2,5–6,5 sek.; uret viser 10.10, så brug det kun kort)
+- kalender-paa-telefon-opretter.mp4 — udsnit af kalender-paa-telefon.mp4 (1,6–5,1 sek.), hvor aftalen bliver oprettet

@@ -1,0 +1,149 @@
+{
+ "skaermtekst": "Du har en *halv* time",
+ "beats": [
+  {
+   "type": "AV",
+   "text": "Du har en halv time, før gæsterne kommer.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte"
+  },
+  {
+   "type": "SIT",
+   "text": "Så kan det ikke betale sig at gå en tur, tænker du.",
+   "klip": "assets/situationer/jul-gaasko-uroerte-entre.mp4"
+  },
+  {
+   "type": "SIT",
+   "text": "Og så går den halve time med telefonen i stedet.",
+   "klip": "assets/situationer/jul-telefon-sofa-dag.mp4"
+  },
+  {
+   "type": "GRAF",
+   "text": "Sker det hver dag i en uge, er der gået over tre timer.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte",
+   "grafik": [
+    [
+     "En halv time",
+     "om dagen",
+     "dag"
+    ],
+    [
+     "På en uge:",
+     "over tre timer",
+     "over"
+    ]
+   ]
+  },
+  {
+   "type": "AV",
+   "text": "Det tunge er tit ikke selve turen.",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte"
+  },
+  {
+   "type": "SIT",
+   "text": "Det er at komme ud ad døren.",
+   "klip": "assets/situationer/hoveddoer-aabnes-vinter.mp4"
+  },
+  {
+   "type": "AV",
+   "text": "Så stil dig selv tre spørgsmål først. Det tager et par minutter.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte"
+  },
+  {
+   "type": "GRAF",
+   "text": "Et: Hvad er det, der holder mig tilbage? Måske er det bare regnen.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte",
+   "grafik": [
+    [
+     "1.",
+     "Hvad holder mig tilbage?",
+     "holder"
+    ],
+    [
+     "Måske",
+     "regnen",
+     "regnen"
+    ]
+   ]
+  },
+  {
+   "type": "GRAF",
+   "text": "To: Hvad er det letteste, jeg kan starte med? For eksempel at tage skoene på.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte",
+   "grafik": [
+    [
+     "2.",
+     "Det letteste først",
+     "letteste"
+    ],
+    [
+     "Skoene",
+     "på",
+     "skoene"
+    ]
+   ]
+  },
+  {
+   "type": "GRAF",
+   "text": "Tre: Hvad kan jeg glæde mig til, når jeg kommer hjem? Måske en kop kaffe.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte",
+   "grafik": [
+    [
+     "3.",
+     "Noget at glæde sig til",
+     "glæde"
+    ],
+    [
+     "En kop",
+     "kaffe",
+     "kaffe"
+    ]
+   ]
+  },
+  {
+   "type": "AV",
+   "text": "Så er der stadig tid til en tur rundt om blokken, før det ringer på.",
+   "billede": "[UDE] Look: Twin V2 - Bibliotek lyseblå skjorte"
+  },
+  {
+   "type": "GRAF",
+   "text": "Og du kan bruge de samme tre, næste gang du kun har en halv time.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte",
+   "grafik": [
+    [
+     "De samme",
+     "tre spørgsmål",
+     "tre"
+    ],
+    [
+     "Hver",
+     "gang",
+     "gang"
+    ]
+   ]
+  },
+  {
+   "type": "AV",
+   "text": "Kommenter START, så viser den gratis test dig, hvor din egen tid forsvinder hen.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte"
+  }
+ ],
+ "accent": [
+  "halv",
+  "ikke",
+  "telefonen",
+  "tre",
+  "turen",
+  "døren",
+  "tre",
+  "minutter",
+  "tilbage",
+  "regnen",
+  "letteste",
+  "skoene",
+  "hjem",
+  "kaffe",
+  "stadig",
+  "samme",
+  "START"
+ ]
+}
