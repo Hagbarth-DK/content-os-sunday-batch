@@ -1,0 +1,142 @@
+{
+ "skaermtekst": "*Fem* gange om ugen",
+ "beats": [
+  {
+   "type": "AV",
+   "text": "Fem gange om ugen.",
+   "billede": "[TÆT] Look: Twin V2 - Kontor hvid væg v2"
+  },
+  {
+   "type": "SIT",
+   "text": "Det er planen for træningen i januar.",
+   "klip": "assets/situationer/kalender-dato-cirkles.mp4"
+  },
+  {
+   "type": "AV",
+   "text": "Hvor mange gange trænede du i sidste uge?",
+   "billede": "[MEDIUM] Look: Twin V2 - Kontor hvid væg v2"
+  },
+  {
+   "type": "GRAF",
+   "text": "Er svaret nul, så vil du altså gå fra nul til fem.",
+   "billede": "[TÆT] Look: Twin V2 - Kontor hvid væg v2",
+   "grafik": [
+    [
+     "Fra",
+     "nul til fem",
+     "nul"
+    ]
+   ]
+  },
+  {
+   "type": "SIT",
+   "text": "Sådan en plan havde du jo aldrig sagt ja til på jobbet.",
+   "klip": "assets/situationer/orkanens-oje-kontor.mp4"
+  },
+  {
+   "type": "GRAF",
+   "text": "Vi har jo lært, at det skal være hårdt, før det tæller.",
+   "billede": "[MEDIUM] Look: Twin V2 - Kontor hvid væg v2",
+   "grafik": [
+    [
+     "Det skal være hårdt,",
+     "før det tæller?",
+     "hårdt"
+    ]
+   ]
+  },
+  {
+   "type": "SIT",
+   "text": "Men det, der er tungt hver gang, holder vi tit op med igen.",
+   "klip": "assets/situationer/notesbog-plan-streget-over.mp4"
+  },
+  {
+   "type": "AV",
+   "text": "Så lav planen om i tre trin.",
+   "billede": "[TÆT] Look: Twin V2 - Kontor hvid væg v2"
+  },
+  {
+   "type": "GRAF",
+   "text": "Et: Gør det let. To gange ti minutter i stedet for fem gange en time.",
+   "billede": "[MEDIUM] Look: Twin V2 - Kontor hvid væg v2",
+   "grafik": [
+    [
+     "1.",
+     "Gør det let",
+     "let"
+    ],
+    [
+     "To gange",
+     "10 minutter",
+     "ti"
+    ]
+   ]
+  },
+  {
+   "type": "GRAF",
+   "text": "To: Gør det på samme tidspunkt hver gang, for eksempel lige efter arbejde.",
+   "billede": "[MEDIUM] Look: Twin V2 - Kontor hvid væg v2",
+   "grafik": [
+    [
+     "2.",
+     "Samme tidspunkt",
+     "samme"
+    ],
+    [
+     "Fx",
+     "lige efter arbejde",
+     "efter"
+    ]
+   ]
+  },
+  {
+   "type": "GRAF",
+   "text": "Tre: Stop, mens du stadig har lyst til lidt mere.",
+   "billede": "[MEDIUM] Look: Twin V2 - Kontor hvid væg v2",
+   "grafik": [
+    [
+     "3.",
+     "Stop i tide",
+     "stop"
+    ],
+    [
+     "Mens du har lyst",
+     "til mere",
+     "lyst"
+    ]
+   ]
+  },
+  {
+   "type": "AV",
+   "text": "Så får du måske også lyst til næste gang.",
+   "billede": "[TÆT] Look: Twin V2 - Kontor hvid væg v2"
+  },
+  {
+   "type": "SIT",
+   "text": "Og du kan altid skrue op, når det først kører.",
+   "klip": "assets/situationer/traeningstoej-klar-dagslys.mp4"
+  },
+  {
+   "type": "AV",
+   "text": "Kommenter START, så viser den gratis test dig, hvad der plejer at vælte dine planer.",
+   "billede": "[TÆT] Look: Twin V2 - Kontor hvid væg v2"
+  }
+ ],
+ "accent": [
+  "fem",
+  "planen",
+  "mange",
+  "nul",
+  "jobbet",
+  "hårdt",
+  "tungt",
+  "tre",
+  "let",
+  "ti",
+  "samme",
+  "stop",
+  "lyst",
+  "op",
+  "START"
+ ]
+}

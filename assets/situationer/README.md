@@ -89,3 +89,8 @@ Original 720x1280, 10 sek., skaleret til 1080x1920, uden lyd. Prompts står i B-
 - gaasko-snoeres-entre.mp4 — hænder binder brune gåsko i entréen (udsnit 0,8–5,8 sek.)
 - gaasko-ud-ad-doeren.mp4 — gåskoene går ud ad en åben hoveddør, set bagfra (udsnit 8,2–10,0 sek., samme råklip)
 - sofa-tom-skumring.mp4 — tom sofa i lampelys ved skumring, en hånd lægger handsker på armlænet (udsnit 1,6–6,8 sek.)
+- cykel-forbi-bilkoe.mp4 — POV fra cyklen på en våd cykelsti forbi en bilkø med røde bremselys (udsnit 0,6–5,8 sek.) — Jeg var træt af trafikken
+- gaatur-nytaarsaften.mp4 — ben og gåsko på et vådt fortov ved skumring, fyrværkeri langt væk (udsnit 4,0–9,2 sek.) — Du starter ikke med taget
+- traeningstaske-gaar-forbi.mp4 — træningstaske med løbesko i entréen om aftenen, en mand går forbi den (udsnit 1,2–6,4 sek.; meget lille mærke på bukserne) — Jeg var træt af trafikken
+- traeningstoej-klar-dagslys.mp4 — hænder lægger T-shirt og løbesko klar på en stol i dagslys (udsnit 3,0–8,2 sek., beskåret, fordi der stod et kamerastativ under stolen) — Fem gange om ugen
+- notesbog-tegner-hus.mp4 — hånd tegner et hus nedefra i en notesbog, kaffekop ved siden af (udsnit 1,5–6,7 sek.) — Du starter ikke med taget
