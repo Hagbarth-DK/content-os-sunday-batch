@@ -1,0 +1,205 @@
+{
+ "skaermtekst": "Hvorfor går jeg *ikke* bare en tur?",
+ "beats": [
+  {
+   "type": "AV",
+   "text": "Hvorfor går jeg ikke bare en tur?",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek sort jakke"
+  },
+  {
+   "type": "AV",
+   "text": "Jeg vidste jo en masse om kost og motion.",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek sort jakke"
+  },
+  {
+   "type": "GRAF",
+   "text": "Men jeg gjorde det ikke altid selv.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek sort jakke",
+   "grafik": [
+    [
+     "Vidste meget,",
+     "gjorde det ikke altid",
+     "gjorde"
+    ]
+   ]
+  },
+  {
+   "type": "GRAF",
+   "text": "I 2011 fik jeg en blodprop i hjertet.",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek sort jakke",
+   "grafik": [
+    [
+     "2011:",
+     "blodprop i hjertet",
+     "blodprop"
+    ]
+   ]
+  },
+  {
+   "type": "AV",
+   "text": "Det var ikke viden, jeg manglede.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek sort jakke"
+  },
+  {
+   "type": "SIT",
+   "text": "Måske kender du det med gåturen, der igen ikke blev til noget.",
+   "klip": "assets/situationer/gaasko-ved-doeren-bilnoegler.mp4"
+  },
+  {
+   "type": "GRAF",
+   "text": "Hvad gør du dagen efter, du har droppet den?",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek sort jakke",
+   "grafik": [
+    [
+     "Hvad gør du",
+     "dagen efter?",
+     "dagen"
+    ]
+   ]
+  },
+  {
+   "type": "AV",
+   "text": "Måske tænker du: Hvad er der galt med mig?",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek sort jakke"
+  },
+  {
+   "type": "GRAF",
+   "text": "Når du skælder dig selv ud, føles det som ansvar.",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek sort jakke",
+   "grafik": [
+    [
+     "Skælde ud",
+     "føles som ansvar",
+     "føles"
+    ]
+   ]
+  },
+  {
+   "type": "SIT",
+   "text": "Men næste aften sidder du samme sted.",
+   "klip": "assets/situationer/sofa-telefon-sent-aften.mp4"
+  },
+  {
+   "type": "SIT",
+   "text": "Og så starter du forfra igen.",
+   "klip": "assets/situationer/notesbog-plan-streget-over.mp4"
+  },
+  {
+   "type": "AV",
+   "text": "Øhh, jeg kan sige det på en anden måde. Jeg har arbejdet med systemer i virksomheder i mere end 30 år.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek sort jakke"
+  },
+  {
+   "type": "SIT",
+   "text": "Og når noget glipper i et projekt,",
+   "klip": "assets/situationer/hullet-rettes-i-proces.mp4"
+  },
+  {
+   "type": "GRAF",
+   "text": "så spørger vi ikke, hvis skyld det er.",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek sort jakke",
+   "grafik": [
+    [
+     "Ikke:",
+     "Hvis skyld er det?",
+     "skyld"
+    ]
+   ]
+  },
+  {
+   "type": "SIT",
+   "text": "Vi kigger på resultatet og spørger: Hvad gør vi nu?",
+   "klip": "assets/situationer/moedebord-kaffe-kontor.mp4"
+  },
+  {
+   "type": "AV",
+   "text": "Det samme kan du gøre derhjemme.",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek sort jakke"
+  },
+  {
+   "type": "SIT",
+   "text": "Skriv ét svar ned, før du går i seng i aften:",
+   "klip": "assets/situationer/notesbog-sengebord-aften.mp4"
+  },
+  {
+   "type": "GRAF",
+   "text": "Hvad er det mindste, jeg kan gøre i morgen?",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek sort jakke",
+   "grafik": [
+    [
+     "Det mindste,",
+     "jeg kan gøre i morgen",
+     "mindste"
+    ]
+   ]
+  },
+  {
+   "type": "GRAF",
+   "text": "Og så stopper du der. Du skal ikke skælde dig selv ud.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek sort jakke",
+   "grafik": [
+    [
+     "Ét svar",
+     "og stop",
+     "stopper"
+    ],
+    [
+     "Ingen",
+     "skældud",
+     "skælde"
+    ]
+   ]
+  },
+  {
+   "type": "SIT",
+   "text": "Det er sådan et system, vi bygger i mit forløb,",
+   "klip": "assets/situationer/statusmoede-med-sig-selv.mp4"
+  },
+  {
+   "type": "GRAF",
+   "text": "så det, du kan på jobbet, også virker i dit eget liv.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek sort jakke",
+   "grafik": [
+    [
+     "Foundation for",
+     "High Performance™",
+     "jobbet"
+    ],
+    [
+     "Fra jobbet",
+     "til dit eget liv",
+     "eget"
+    ]
+   ]
+  },
+  {
+   "type": "AV",
+   "text": "Vil du se, hvor du typisk starter forfra? Så skriv START i kommentarerne.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek sort jakke"
+  }
+ ],
+ "accent": [
+  "ikke",
+  "masse",
+  "gjorde",
+  "blodprop",
+  "viden",
+  "gåturen",
+  "efter",
+  "galt",
+  "ansvar",
+  "samme",
+  "forfra",
+  "anden",
+  "30",
+  "ikke",
+  "nu",
+  "derhjemme",
+  "mindste",
+  "stopper",
+  "ikke",
+  "system",
+  "forfra",
+  "START"
+ ]
+}

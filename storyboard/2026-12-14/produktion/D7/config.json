@@ -1,0 +1,136 @@
+{
+ "skaermtekst": "Nu tager du lige en *pause*",
+ "beats": [
+  {
+   "type": "AV",
+   "text": "Nu tager du lige en pause, så kan du mere bagefter.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek polo og vest"
+  },
+  {
+   "type": "SIT",
+   "text": "Det siger alle jo. Det er til dit eget bedste.",
+   "klip": "assets/situationer/bibliotek-saetter-sig-med-kaffe.mp4"
+  },
+  {
+   "type": "AV",
+   "text": "Og du får det så godt bagefter, bla bla bla.",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek polo og vest"
+  },
+  {
+   "type": "GRAF",
+   "text": "Forskere har samlet 22 studier om korte pauser i arbejdet.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek polo og vest",
+   "grafik": [
+    [
+     "22 studier",
+     "",
+     "22"
+    ],
+    [
+     "om",
+     "korte pauser",
+     "korte"
+    ]
+   ]
+  },
+  {
+   "type": "GRAF",
+   "text": "I snit følte folk sig lidt mere friske og lidt mindre trætte bagefter.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek polo og vest",
+   "grafik": [
+    [
+     "Lidt",
+     "mere friske",
+     "friske"
+    ],
+    [
+     "Lidt",
+     "mindre trætte",
+     "mindre"
+    ]
+   ]
+  },
+  {
+   "type": "GRAF",
+   "text": "Men samlet set fik de ikke målbart mere fra hånden.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek polo og vest",
+   "grafik": [
+    [
+     "Samlet set",
+     "ikke målbart mere",
+     "målbart"
+    ],
+    [
+     "fra",
+     "hånden",
+     "hånden"
+    ]
+   ]
+  },
+  {
+   "type": "AV",
+   "text": "Så pausen giver dig et pusterum. Men den får dig ikke i gang igen.",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek polo og vest"
+  },
+  {
+   "type": "SIT",
+   "text": "Øhh, og når du kommer hjem, bliver ti minutter i sofaen nemt til hele aftenen.",
+   "klip": "assets/situationer/frakke-taske-hjemme.mp4"
+  },
+  {
+   "type": "AV",
+   "text": "Det er ikke dig, der fejler. Pausen har bare ingen slutning.",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek polo og vest"
+  },
+  {
+   "type": "SIT",
+   "text": "Så læg træningstøjet frem, før du sætter dig i sofaen i dag.",
+   "klip": "assets/situationer/traeningstoej-lagt-frem-aften.mp4"
+  },
+  {
+   "type": "SIT",
+   "text": "Når kaffen er drukket, er pausen slut, og tøjet kommer på.",
+   "klip": "assets/situationer/bibliotek-rejser-sig-og-gaar.mp4"
+  },
+  {
+   "type": "GRAF",
+   "text": "Så ved du, hvornår pausen er slut, før du sætter dig.",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek polo og vest",
+   "grafik": [
+    [
+     "Tøjet frem,",
+     "kaffen drukket",
+     "pausen"
+    ],
+    [
+     "Tøjet",
+     "på",
+     "slut"
+    ]
+   ]
+  },
+  {
+   "type": "AV",
+   "text": "Kommenter START, så viser den gratis test dig, hvor dit eget liv falder igennem.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek polo og vest"
+  }
+ ],
+ "accent": [
+  "pause",
+  "alle",
+  "bedste",
+  "bla",
+  "22",
+  "friske",
+  "ikke",
+  "pusterum",
+  "gang",
+  "aftenen",
+  "ikke",
+  "slutning",
+  "frem",
+  "slut",
+  "før",
+  "START"
+ ]
+}
