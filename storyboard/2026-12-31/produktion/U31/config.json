@@ -1,0 +1,131 @@
+{
+ "skaermtekst": "Du starter ikke med *taget*",
+ "beats": [
+  {
+   "type": "AV",
+   "text": "Du starter ikke med taget, når du bygger et hus.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte"
+  },
+  {
+   "type": "SIT",
+   "text": "Men det er tit det, vi gør i januar.",
+   "klip": "assets/situationer/notesbog-tegner-hus.mp4"
+  },
+  {
+   "type": "GRAF",
+   "text": "Vi vil tabe ti kilo, løbe et halvmaraton og nå det hele på én gang.",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte",
+   "grafik": [
+    [
+     "Ti kilo",
+     "",
+     "kilo"
+    ],
+    [
+     "Et",
+     "halvmaraton",
+     "halvmaraton"
+    ],
+    [
+     "Det hele",
+     "på én gang",
+     "hele"
+    ]
+   ]
+  },
+  {
+   "type": "AV",
+   "text": "Det er taget. Og der er ikke noget under det endnu.",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte"
+  },
+  {
+   "type": "SIT",
+   "text": "Og i dag sker der ikke noget, for det nye år begynder først i morgen.",
+   "klip": "assets/situationer/bibliotek-laeser-i-loungestol.mp4"
+  },
+  {
+   "type": "GRAF",
+   "text": "Et hus begynder med fundamentet.",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte",
+   "grafik": [
+    [
+     "Først",
+     "fundamentet",
+     "fundamentet"
+    ]
+   ]
+  },
+  {
+   "type": "AV",
+   "text": "For mig er det energien. Den skal bære alt det andet.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte"
+  },
+  {
+   "type": "SIT",
+   "text": "Så læg den første sten i dag.",
+   "klip": "assets/situationer/gaasko-ud-ad-doeren.mp4"
+  },
+  {
+   "type": "GRAF",
+   "text": "Gå en tur på ti minutter, før du klæder om til i aften.",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte",
+   "grafik": [
+    [
+     "Ti minutters",
+     "gåtur",
+     "ti"
+    ],
+    [
+     "før du",
+     "klæder om",
+     "klæder"
+    ]
+   ]
+  },
+  {
+   "type": "SIT",
+   "text": "Så er du allerede i gang, når klokken slår tolv.",
+   "klip": "assets/situationer/gaatur-nytaarsaften.mp4"
+  },
+  {
+   "type": "GRAF",
+   "text": "Og i morgen skal du bare gøre det samme igen.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte",
+   "grafik": [
+    [
+     "I morgen:",
+     "det samme igen",
+     "samme"
+    ]
+   ]
+  },
+  {
+   "type": "AV",
+   "text": "Taget kan godt vente. Det kommer på til sidst.",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte"
+  },
+  {
+   "type": "AV",
+   "text": "Kommenter START, så viser den gratis test dig, hvor der er hul i dit fundament.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte"
+  }
+ ],
+ "accent": [
+  "taget",
+  "januar",
+  "hele",
+  "taget",
+  "under",
+  "morgen",
+  "fundamentet",
+  "energien",
+  "alt",
+  "første",
+  "ti",
+  "gang",
+  "samme",
+  "vente",
+  "sidst",
+  "START"
+ ]
+}

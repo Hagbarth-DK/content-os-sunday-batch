@@ -94,3 +94,5 @@ Original 720x1280, 10 sek., skaleret til 1080x1920, uden lyd. Prompts står i B-
 - traeningstaske-gaar-forbi.mp4 — træningstaske med løbesko i entréen om aftenen, en mand går forbi den (udsnit 1,2–6,4 sek.; meget lille mærke på bukserne) — Jeg var træt af trafikken
 - traeningstoej-klar-dagslys.mp4 — hænder lægger T-shirt og løbesko klar på en stol i dagslys (udsnit 3,0–8,2 sek., beskåret, fordi der stod et kamerastativ under stolen) — Fem gange om ugen
 - notesbog-tegner-hus.mp4 — hånd tegner et hus nedefra i en notesbog, kaffekop ved siden af (udsnit 1,5–6,7 sek.) — Du starter ikke med taget
+- frakke-taske-hjemme.mp4 — frakke hænger på knagen, en hånd sætter en brun arbejdstaske på gulvet, sofa i baggrunden (udsnit 4,9–9,8 sek.; før det ses et øre) — Kroppen først 7
+- notesbog-sengebord-aften.mp4 — hånd skriver i en lille notesbog på natbordet under en lampe (udsnit 0,4–5,6 sek.) — Kroppen først 8
