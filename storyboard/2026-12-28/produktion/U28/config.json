@@ -1,0 +1,143 @@
+{
+ "skaermtekst": "Det blev *sent* igen",
+ "beats": [
+  {
+   "type": "AV",
+   "text": "Det blev sent igen i går.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte"
+  },
+  {
+   "type": "SIT",
+   "text": "Du fik sovet alt for lidt, og nu er du træt.",
+   "klip": "assets/situationer/seng-tung-morgen.mp4"
+  },
+  {
+   "type": "AV",
+   "text": "Hvad bliver det til i dag? Sofaen eller gåturen?",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte"
+  },
+  {
+   "type": "SIT",
+   "text": "Når man er træt, føles det jo rigtigt bare at blive siddende.",
+   "klip": "assets/situationer/sofa-taeppe-hviler.mp4"
+  },
+  {
+   "type": "GRAF",
+   "text": "Forskere lod 56 unge sove fire timer en enkelt nat.",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte",
+   "grafik": [
+    [
+     "56 unge",
+     "fire timers søvn",
+     "56"
+    ]
+   ]
+  },
+  {
+   "type": "GRAF",
+   "text": "Bagefter skulle nogle af dem motionere, mens de andre bare sad stille.",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte",
+   "grafik": [
+    [
+     "Nogle",
+     "motionerede",
+     "motionere"
+    ],
+    [
+     "Andre",
+     "sad stille",
+     "stille"
+    ]
+   ]
+  },
+  {
+   "type": "GRAF",
+   "text": "Dem, der motionerede, følte sig friskere og mindre trætte end de andre.",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte",
+   "grafik": [
+    [
+     "Motion:",
+     "friskere",
+     "friskere"
+    ],
+    [
+     "og",
+     "mindre trætte",
+     "mindre"
+    ]
+   ]
+  },
+  {
+   "type": "AV",
+   "text": "Men de var ikke hurtigere eller mere præcise i en test.",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte"
+  },
+  {
+   "type": "GRAF",
+   "text": "Så det erstatter ikke søvnen. Den skal du stadig have.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte",
+   "grafik": [
+    [
+     "Søvnen",
+     "skal du stadig have",
+     "søvnen"
+    ]
+   ]
+  },
+  {
+   "type": "SIT",
+   "text": "Mit råd er at gå en rask tur, før du sætter dig i sofaen.",
+   "klip": "assets/situationer/gaasko-snoeres-entre.mp4"
+  },
+  {
+   "type": "GRAF",
+   "text": "Gå et kvarter, og mærk så efter, om du stadig er lige så træt.",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte",
+   "grafik": [
+    [
+     "Gå",
+     "et kvarter",
+     "kvarter"
+    ],
+    [
+     "Og",
+     "mærk så efter",
+     "mærk"
+    ]
+   ]
+  },
+  {
+   "type": "SIT",
+   "text": "Er du det, så står sofaen der jo stadig.",
+   "klip": "assets/situationer/sofa-tom-skumring.mp4"
+  },
+  {
+   "type": "AV",
+   "text": "Og så har du i hvert fald nået noget for dig selv i dag.",
+   "billede": "[UDE] Look: Twin V2 - Bibliotek lyseblå skjorte"
+  },
+  {
+   "type": "AV",
+   "text": "Kommenter START, så viser den gratis test dig, hvad der typisk får sofaen til at vinde.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte"
+  }
+ ],
+ "accent": [
+  "sent",
+  "træt",
+  "dag",
+  "gåturen",
+  "siddende",
+  "fire",
+  "stille",
+  "friskere",
+  "ikke",
+  "søvnen",
+  "have",
+  "før",
+  "kvarter",
+  "stadig",
+  "selv",
+  "START"
+ ]
+}

@@ -81,3 +81,11 @@ Original 720x1280, 10 sek., skaleret til 1080x1920, uden lyd. Prompts står i B-
 - jul-fjernbetjening-sofa.mp4 — en hånd trykker på en fjernbetjening, skiftende tv-lys, chokolade og lyskæde (udsnit 0,6–5,8 sek.)
 - vaekkeur-slukkes-morgen.mp4 — en hånd slukker et vækkeur i et mørkt soveværelse (udsnit 2,5–6,5 sek.; uret viser 10.10, så brug det kun kort)
 - kalender-paa-telefon-opretter.mp4 — udsnit af kalender-paa-telefon.mp4 (1,6–5,1 sek.), hvor aftalen bliver oprettet
+
+## Gemini (Veo) 27/12-2026 — Det blev sent igen i går (28/12) og opslagene 29/12-31/12 — 0 HeyGen-credits
+Original 720x1280, 10 sek., skaleret til 1080x1920, uden lyd. Prompts står i B-roll-biblioteket i Notion.
+- seng-tung-morgen.mp4 — en hånd trækker dynen til side i et dunkelt soveværelse, vandglas på natbordet (udsnit 0,8–4,4 sek.; senere ses et skæg øverst)
+- sofa-taeppe-hviler.mp4 — hænder hviler på et tæppe i sofaen, dampende krus i forgrunden (udsnit 4,6–9,8 sek., beskåret, fordi en hage sås øverst)
+- gaasko-snoeres-entre.mp4 — hænder binder brune gåsko i entréen (udsnit 0,8–5,8 sek.)
+- gaasko-ud-ad-doeren.mp4 — gåskoene går ud ad en åben hoveddør, set bagfra (udsnit 8,2–10,0 sek., samme råklip)
+- sofa-tom-skumring.mp4 — tom sofa i lampelys ved skumring, en hånd lægger handsker på armlænet (udsnit 1,6–6,8 sek.)
