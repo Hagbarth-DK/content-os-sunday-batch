@@ -1,0 +1,32 @@
+[
+ {
+  "id": "J08",
+  "dag": "Fredag 8/1-2027 · Januar 2027 (bro): Første uge tilbage på jobbet",
+  "dato": "2027-01-08",
+  "titel": "Du mangler ikke viljestyrke",
+  "soejle": "2. Speedbåden",
+  "tragt": "Activate",
+  "indholdstype": "System-guide",
+  "look": "Twin V2 - Kontor hvid væg v2",
+  "skaermtekst": "Du mangler ikke *viljestyrke*",
+  "beats": [
+   ["AV", "Hook", "Du mangler ikke viljestyrke. Du mangler en pakket taske.", "[TÆT] Look: Twin V2 - Kontor hvid væg v2."],
+   ["KLIP", "Genkendelse", "Fredag aften lover du dig selv, at du træner i morgen tidlig.", "sofa-tom-skumring.mp4: en tom sofa i lampelys, en hånd lægger handsker på armlænet"],
+   ["KLIP", "Genkendelse", "Lørdag morgen er du træt, og tasken er ikke pakket.", "seng-tung-morgen.mp4: en hånd trækker dynen til side i et dunkelt soveværelse"],
+   ["GRAF", "Genkendelse", "Så bliver det ikke til noget, og du tænker, at det er viljen.", "GRAF over avatar: Træt · tasken ikke pakket"],
+   ["AV", "Forståelse", "Men det er sjældent viljen. Det er to små ting, der står i vejen.", "[MEDIUM] Look: Twin V2 - Kontor hvid væg v2."],
+   ["GRAF", "Handling", "Først: Skriv de to ting ned i aften.", "GRAF over avatar: 1. Skriv de to ting ned"],
+   ["KLIP", "Handling", "Den ene er dig selv. Du er træt, eller du gider ikke.", "sofa-taeppe-hviler.mp4: hænder hviler på et tæppe i sofaen"],
+   ["KLIP", "Handling", "Den anden er praktisk. Tasken står ikke klar.", "traeningstaske-gaar-forbi.mp4: en træningstaske i entréen om aftenen, en mand går forbi den"],
+   ["AV", "Handling", "Bagefter: Fjern den ene af dem, allerede i aften.", "[TÆT] Look: Twin V2 - Kontor hvid væg v2."],
+   ["KLIP", "Handling", "Pak tasken, og stil den ved døren.", "traeningstoej-klar-dagslys.mp4: hænder lægger T-shirt og løbesko klar på en stol"],
+   ["GRAF", "Udbytte", "Så er der kun én ting tilbage i morgen tidlig.", "GRAF over avatar: 2. Fjern den ene · kun én tilbage"],
+   ["AV", "Udbytte", "Og det er meget lettere at komme forbi én ting end to.", "[UDE] Look: Twin V2 - Kontor hvid væg v2."],
+   ["AV", "CTA", "Kommenter START, så viser den gratis test dig, hvor du typisk går i stå.", "[TÆT] Nærbillede, zoom 1,25x. Look: Twin V2 - Kontor hvid væg v2. Tekst: Kommenter START"]
+  ],
+  "billedtekst": "Du mangler ikke viljestyrke. Du mangler en pakket taske. Fredag aften lover du dig selv, at du træner i morgen tidlig. Lørdag morgen er du træt, og tasken er ikke pakket.\nDet er sjældent viljen. Det er to små ting, der står i vejen: dig selv, fordi du er træt, og noget praktisk, fordi tasken ikke står klar.\nMit greb i to trin:\n1. Skriv de to ting ned i aften.\n2. Fjern den ene af dem, allerede i aften. Pak tasken, og stil den ved døren.\nSå er der kun én ting tilbage i morgen tidlig.\nKommenter START, så viser den gratis test dig, hvor du typisk går i stå.\n\n#weekend #hverdag\n\n🤖 Skabt med AI (avatar, stemme og video).",
+  "videoformat": "A",
+  "lyd": "Rolig tale.",
+  "stemning": "Ét miljø (Twin V2 - Kontor hvid væg v2)."
+ }
+]
