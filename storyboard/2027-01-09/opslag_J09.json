@@ -1,0 +1,91 @@
+[
+ {
+  "id": "J09",
+  "dag": "Lørdag 9/1-2027 · Januar 2027 (bro): Første uge tilbage på jobbet",
+  "dato": "2027-01-09",
+  "titel": "Når der bliver tid",
+  "soejle": "1. Jobbet vs. resten af livet",
+  "tragt": "Attract",
+  "indholdstype": "Konkret greb",
+  "look": "Twin V2 - Bibliotek polo og vest",
+  "skaermtekst": "Når der bliver *tid*",
+  "beats": [
+   [
+    "AV",
+    "Hook",
+    "Når der bliver tid, gør jeg noget for mig selv.",
+    "[TÆT] Look: Twin V2 - Bibliotek polo og vest."
+   ],
+   [
+    "GRAF",
+    "Genkendelse",
+    "Siger du den sætning højt, eller tænker du den bare?",
+    "GRAF over avatar: Siger du den · eller tænker du den?"
+   ],
+   [
+    "KLIP",
+    "Genkendelse",
+    "På jobbet bliver det hele gjort. Møder, mails og deadlines.",
+    "opgave-afkrydset-paa-liste.mp4: en hånd sætter flueben ud for opgaver på en liste"
+   ],
+   [
+    "KLIP",
+    "Genkendelse",
+    "Men derhjemme står du selv nederst på listen.",
+    "notesbog-plan-streget-over.mp4: en hånd vender en side i en notesbog, planen er streget over"
+   ],
+   [
+    "AV",
+    "Forståelse",
+    "Det er ikke, fordi du har for mange ting at nå.",
+    "[MEDIUM] Look: Twin V2 - Bibliotek polo og vest."
+   ],
+   [
+    "GRAF",
+    "Forståelse",
+    "Det er, fordi du selv sætter alt andet foran.",
+    "GRAF over avatar: Du sætter alt andet foran"
+   ],
+   [
+    "AV",
+    "Forståelse",
+    "Og tid til dig selv kommer ikke af sig selv. Den skal sættes af.",
+    "[TÆT] Look: Twin V2 - Bibliotek polo og vest."
+   ],
+   [
+    "KLIP",
+    "Handling",
+    "Så tag de første tyve minutter i dag til noget, der er dit.",
+    "bibliotek-laeser-i-loungestol.mp4: Hagbarth sidder i en orange loungestol og læser"
+   ],
+   [
+    "GRAF",
+    "Handling",
+    "Før indkøb, oprydning og alt det, der også skal nås.",
+    "GRAF over avatar: Først dig · så resten"
+   ],
+   [
+    "KLIP",
+    "Handling",
+    "Det kan være en tur, en bog eller en kop kaffe i fred.",
+    "bibliotek-saetter-sig-med-kaffe.mp4: Hagbarth sætter sig med en kop kaffe"
+   ],
+   [
+    "AV",
+    "Udbytte",
+    "Så står du ikke bagerst i dag. Du står først, bare i tyve minutter.",
+    "[UDE] Look: Twin V2 - Bibliotek polo og vest."
+   ],
+   [
+    "AV",
+    "CTA",
+    "Kommenter START, så viser den gratis test dig, hvor dit eget liv kommer bagerst.",
+    "[TÆT] Nærbillede, zoom 1,25x. Look: Twin V2 - Bibliotek polo og vest. Tekst: Kommenter START"
+   ]
+  ],
+  "billedtekst": "\"Når der bliver tid, gør jeg noget for mig selv.\" Siger du den sætning højt, eller tænker du den bare?\nPå jobbet bliver det hele gjort, men derhjemme står du selv nederst på listen. Det er ikke, fordi du har for mange ting at nå. Det er, fordi du selv sætter alt andet foran. Og tid til dig selv kommer ikke af sig selv. Den skal sættes af.\nMit greb: Tag de første tyve minutter i dag til noget, der er dit, før indkøb, oprydning og alt det, der også skal nås. En tur, en bog eller en kop kaffe i fred.\nKommenter START, så viser den gratis test dig, hvor dit eget liv kommer bagerst.\n\n#weekend #hverdag\n\n🤖 Skabt med AI (avatar, stemme og video).",
+  "videoformat": "A",
+  "lyd": "Rolig tale.",
+  "stemning": "Ét miljø (Twin V2 - Bibliotek polo og vest)."
+ }
+]
