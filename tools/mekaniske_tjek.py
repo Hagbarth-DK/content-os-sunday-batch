@@ -18,10 +18,16 @@ Tilføjet 21/11-2026 (Hagbarth, dynamisk kamerastyring):
     [FORSKUDT] læses som [UDE]).
   - Advarsel, hvis en video har mere end 2 forskellige looks ("Look: …" i AV-beatenes billede).
 
+Tilføjet 28/12-2026 (Hagbarth, faktatjekket var for bredt):
+  - Advarsel med de sætninger, der skal faktatjekkes (tools/faktatjek_behov.py), og en advarsel,
+    hvis mere end ét opslag i batchen nævner forskning (loftet er pr. uge, Skrivekæden).
+
 Tjekket her fanger kun det, der aldrig må slippe igennem (Låste regler i Notion),
 plus det, produktionen teknisk afhænger af. ❌ = stop, ⚠️ = advarsel.
 """
 import json, os, re, sys
+
+from faktatjek_behov import find as faktatjek_find
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KLIP_MAPPER = ["assets/situationer"]
@@ -174,6 +180,9 @@ def tjek(p):
     lo, hi = round(30 * ORD_PR_SEK), round(90 * ORD_PR_SEK)
     res.append((f"Længde som Imans (ca. {lo}-{hi} ord, typisk 140-210)", lo <= n <= hi, f"{n} ord", "advarsel"))
     res += rytme(p)
+    # Faktatjek (Hagbarth 28/12-2026): kun når teksten nævner forskning, bruger et tal som bevis eller lover noget om helbredet.
+    f = faktatjek_find({"Hook": "", "Skærmtekst": skaerm, "Manuskript": manus, "Billedtekst": billedtekst})
+    res.append(("Faktatjek ikke nødvendigt", not f, " | ".join(s for _, s in f), "advarsel"))
     return res
 
 
@@ -192,5 +201,9 @@ if __name__ == "__main__":
             if not ok and alvor == "stop":
                 stop += 1
             print(f"  {mark(ok, alvor)} {navn} {('— ' + info) if info else ''}")
+    med = [p.get("titel") or p.get("id", "?") for p in posts if any(k in ("forskning", "tal som bevis") for k, _ in faktatjek_find(
+        {"Skærmtekst": p.get("skaermtekst"), "Manuskript": manuskript(p), "Billedtekst": p.get("billedtekst")}))]
+    if len(med) > 1:
+        print(f"\n⚠️ {len(med)} opslag nævner forskning eller tal som bevis: {', '.join(med)} (loft: ét om ugen)")
     print(f"\n{'OK' if stop == 0 else f'{stop} stop-fejl'}")
     sys.exit(1 if stop else 0)
