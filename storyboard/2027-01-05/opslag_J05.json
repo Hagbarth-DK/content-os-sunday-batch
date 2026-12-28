@@ -1,0 +1,97 @@
+[
+ {
+  "id": "J05",
+  "dag": "Tirsdag 5/1-2027 · Januar 2027 (bro): Første uge tilbage på jobbet",
+  "dato": "2027-01-05",
+  "titel": "Mørkt, når du kører",
+  "soejle": "3. Kroppen som indgang",
+  "tragt": "Activate",
+  "indholdstype": "Konkret greb",
+  "look": "Twin V2 - Kontor hvid væg v2",
+  "skaermtekst": "Mørkt, når du *kører*",
+  "beats": [
+   [
+    "AV",
+    "Hook",
+    "Mørkt, når du kører på arbejde, og mørkt, når du kommer hjem.",
+    "[TÆT] Look: Twin V2 - Kontor hvid væg v2."
+   ],
+   [
+    "GRAF",
+    "Genkendelse",
+    "Hvad er det egentlig, der vækker dig om morgenen? Kaffen eller lyset?",
+    "GRAF over avatar: Kaffen · eller lyset?"
+   ],
+   [
+    "KLIP",
+    "Genkendelse",
+    "Mange af os ville sige kaffen. Den rækker vi jo ud efter først.",
+    "bibliotek-saetter-sig-med-kaffe.mp4: Hagbarth sætter sig med en kop kaffe"
+   ],
+   [
+    "KLIP",
+    "Genkendelse",
+    "Og så sidder vi inde, fra vi møder ind, til det er mørkt igen.",
+    "kontor-skriver-paa-pc.mp4: hænder skriver på en computer på kontoret"
+   ],
+   [
+    "AV",
+    "Forståelse",
+    "I januar ser du næsten ikke dagslys på en almindelig arbejdsdag.",
+    "[MEDIUM] Look: Twin V2 - Kontor hvid væg v2."
+   ],
+   [
+    "GRAF",
+    "Forståelse",
+    "Og mere lys hænger sammen med, at du føler dig mere vågen bagefter.",
+    "GRAF over avatar: Mere lys · mere vågen bagefter"
+   ],
+   [
+    "AV",
+    "Forståelse",
+    "Kaffen må gerne blive. Den skal bare ikke klare det hele alene.",
+    "[TÆT] Look: Twin V2 - Kontor hvid væg v2."
+   ],
+   [
+    "KLIP",
+    "Handling",
+    "Så kom ud, så snart det er blevet lyst.",
+    "gaatur-foedder-vaade-blade.mp4: fødder går på et vådt fortov med blade i dagslys"
+   ],
+   [
+    "GRAF",
+    "Handling",
+    "Tag for eksempel ti minutter udenfor i frokostpausen.",
+    "GRAF over avatar: Ti minutter ude · i frokostpausen"
+   ],
+   [
+    "KLIP",
+    "Handling",
+    "Det er jo dér, lyset er.",
+    "gaatur-vinterstoevler-fortov.mp4: vinterstøvler går på et fortov"
+   ],
+   [
+    "AV",
+    "Udbytte",
+    "For mig handler det om at have noget tilbage, når jeg kommer hjem.",
+    "[UDE] Look: Twin V2 - Kontor hvid væg v2."
+   ],
+   [
+    "GRAF",
+    "Udbytte",
+    "Energien skal jo også række til resten af livet.",
+    "GRAF over avatar: Energi til resten af livet"
+   ],
+   [
+    "AV",
+    "CTA",
+    "Kommenter START, så viser den gratis test dig, hvor dit eget liv falder igennem. Måske er det energien.",
+    "[TÆT] Nærbillede, zoom 1,25x. Look: Twin V2 - Kontor hvid væg v2. Tekst: Kommenter START"
+   ]
+  ],
+  "billedtekst": "Mørkt, når du kører på arbejde, og mørkt, når du kommer hjem. I januar ser mange af os næsten ikke dagslys på en almindelig arbejdsdag.\nHvad vækker dig egentlig om morgenen, kaffen eller lyset? Forskere fulgte 58 voksne i Storbritannien med en lysmåler på håndleddet i en uge. Havde de fået mere lys inden for de sidste to timer, følte de sig mindre søvnige og reagerede hurtigere. Det er en sammenhæng, ikke et bevis for, at lyset er årsagen, og målingerne er fra den lyse del af året. Kaffe blev ikke testet.\nMit greb: Kom ud, så snart det er blevet lyst. Tag for eksempel ti minutter udenfor i frokostpausen. Kaffen må gerne blive.\nKommenter START, så viser den gratis test dig, hvor dit eget liv falder igennem. Måske er det energien.\n\n#januar #energi\n\n🤖 Skabt med AI (avatar, stemme og video).",
+  "videoformat": "A",
+  "lyd": "Rolig tale.",
+  "stemning": "Ét miljø (Twin V2 - Kontor hvid væg v2)."
+ }
+]
