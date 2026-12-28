@@ -1,0 +1,104 @@
+[
+ {
+  "id": "J03",
+  "dag": "Søndag 3/1-2027 · Januar 2027 (bro): Første uge tilbage på jobbet",
+  "dato": "2027-01-03",
+  "titel": "Ferien er ikke slut",
+  "soejle": "1. Jobbet vs. resten af livet",
+  "tragt": "Attract",
+  "indholdstype": "Konkret greb",
+  "look": "Twin V2 - Bibliotek polo og vest",
+  "hook": "Ferien er ikke slut, men i hovedet er du allerede på jobbet.",
+  "skaermtekst": "Ferien er ikke *slut*",
+  "beats": [
+   [
+    "AV",
+    "Hook",
+    "Ferien er ikke slut, men i hovedet er du allerede på jobbet.",
+    "[TÆT] Look: Twin V2 - Bibliotek polo og vest."
+   ],
+   [
+    "KLIP",
+    "Genkendelse",
+    "Det er søndag aften, og du tænker på mandagens møder.",
+    "sofa-telefon-sent-aften.mp4: en telefon lyser i sofaen om aftenen"
+   ],
+   [
+    "GRAF",
+    "Genkendelse",
+    "Du har haft fri, og alligevel føles mandagen tung, før den er begyndt.",
+    "GRAF over avatar: Fri · og alligevel tung"
+   ],
+   [
+    "AV",
+    "Forståelse",
+    "Det er ikke ferien, der har været for kort.",
+    "[MEDIUM] Look: Twin V2 - Bibliotek polo og vest."
+   ],
+   [
+    "KLIP",
+    "Forståelse",
+    "Det er jobbet, der allerede er kommet med hjem igen.",
+    "computer-lukkes-i-taske.mp4: en computer lukkes ned i en taske"
+   ],
+   [
+    "GRAF",
+    "Forståelse",
+    "På jobbet ved du altid, hvornår et møde slutter.",
+    "GRAF over avatar: Mødet slutter kl. 11"
+   ],
+   [
+    "AV",
+    "Forståelse",
+    "Men du ved sjældent, hvornår din arbejdsdag slutter.",
+    "[TÆT] Look: Twin V2 - Bibliotek polo og vest."
+   ],
+   [
+    "KLIP",
+    "Forståelse",
+    "Den bliver bare ved, også når du er kommet hjem.",
+    "stue-aften-telefon-fra-bord.mp4: en telefon tages fra bordet i stuen om aftenen"
+   ],
+   [
+    "KLIP",
+    "Handling",
+    "Så bestem i aften, hvornår du går hjem i morgen.",
+    "kalender-paa-telefon-opretter.mp4: en aftale oprettes i kalenderen på telefonen"
+   ],
+   [
+    "GRAF",
+    "Handling",
+    "Skriv klokkeslættet ned.",
+    "GRAF over avatar: Min sluttid i morgen"
+   ],
+   [
+    "KLIP",
+    "Handling",
+    "Og sig det højt til en derhjemme.",
+    "koekkenbord-haender-huske.mp4: hænder ved køkkenbordet"
+   ],
+   [
+    "AV",
+    "Udbytte",
+    "Så er det ikke kun dig, der skal holde øje med klokken.",
+    "[UDE] Look: Twin V2 - Bibliotek polo og vest."
+   ],
+   [
+    "GRAF",
+    "Udbytte",
+    "Der er også én, der venter på dig.",
+    "GRAF over avatar: Én venter på dig"
+   ],
+   [
+    "AV",
+    "CTA",
+    "Kommenter START, så viser den gratis test dig, hvor dit eget liv falder igennem, når jobbet går i gang igen.",
+    "[TÆT] Nærbillede, zoom 1,25x. Look: Twin V2 - Bibliotek polo og vest. Tekst: Kommenter START"
+   ]
+  ],
+  "billedtekst": "Ferien er ikke slut, men i hovedet er du allerede på jobbet. Du har haft fri, og alligevel føles mandagen tung, før den er begyndt.\nDet er ikke ferien, der har været for kort. Det er jobbet, der er kommet med hjem igen. På jobbet ved du altid, hvornår et møde slutter, men sjældent hvornår din arbejdsdag slutter.\nMit greb: Bestem allerede i aften, hvornår du går hjem i morgen. Skriv klokkeslættet ned, og sig det højt til en derhjemme. Så er det ikke kun dig, der holder øje med klokken.\nKommenter START, så viser den gratis test dig, hvor dit eget liv falder igennem, når jobbet går i gang igen.\n\n#arbejdsliv #hverdag\n\n🤖 Skabt med AI (avatar, stemme og video).",
+  "videoformat": "A",
+  "lyd": "Rolig tale.",
+  "stemning": "Ét miljø (Twin V2 - Bibliotek polo og vest)."
+ }
+]
