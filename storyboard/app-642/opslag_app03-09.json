@@ -94,15 +94,15 @@
   "indholdstype": "Tilbud",
   "hooktype": "Sætningen de selv siger",
   "vinkel": "Seeren tager sit første sæt på en stol, mens videoen kører.",
-  "skaermtekst": "Jeg starter på *mandag*",
-  "billedtekst": "Du begynder at træne på mandag. Det sagde du også i sidste uge.\n\nHar du en stol, kan du tage dit første sæt nu. Resten ligger i min app 6-4-2, og jeg skal bruge et par testpiloter, der vil prøve den gratis i fire uger og fortælle mig, hvad der er skidt ved den.\n\nSkriv JA TAK i en kommentar, så sender jeg dig resten i en besked.\n\n#styrketræning #nybegynder #hjemmetræning\n\n🤖 Skabt med AI (avatar, stemme og video).",
+  "skaermtekst": "Jeg begynder at træne på *mandag*",
+  "billedtekst": "Du begynder at træne på mandag. Det sagde du også i sidste uge.\n\nHar du en stol, kan du tage dit første sæt nu. De næste øvelser ligger i min app 6-4-2, og jeg skal bruge et par testpiloter, der vil prøve den gratis i fire uger og fortælle mig, hvad der er skidt ved den.\n\nSkriv JA TAK i en kommentar, så sender jeg dig resten i en besked.\n\n#styrketræning #nybegynder #hjemmetræning\n\n🤖 Skabt med AI (avatar, stemme og video).",
   "lyd": "Avatarens stemme. Ingen musik.",
   "stemning": "Fræk og direkte, med et glimt i øjet.",
   "beats": [
    [
     "AV",
     "Hook",
-    "Jeg starter på mandag. Fint. Hvilken mandag?",
+    "Jeg begynder at træne på mandag. Fint. Hvilken mandag?",
     "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte."
    ],
    [
@@ -114,7 +114,7 @@
    [
     "KLIP",
     "Genkendelse",
-    "Tasken står der endnu.",
+    "Sportstasken står stadig ude i gangen.",
     "traeningstaske-gaar-forbi.mp4: en mand går forbi tasken i entréen"
    ],
    [
@@ -240,7 +240,7 @@
    [
     "KLIP",
     "Handling",
-    "Den hedder 6-4-2. Du vælger, hvad du har ved hånden.",
+    "Den hedder 6-4-2. Du vælger, hvad du har at træne med.",
     "app-vaelg-udstyr.mp4: valget mellem stol, håndvægte, elastik og maskine, og et tryk vælger håndvægte"
    ],
    [
@@ -371,7 +371,7 @@
   "hooktype": "Spørgsmål",
   "vinkel": "Teknik før vægt og to gange om ugen i stedet for fem.",
   "skaermtekst": "Træne *fem* gange om ugen?",
-  "billedtekst": "Fra nul til fem træninger om ugen. Hvad kan gå galt?\n\nTo gange om ugen er nok til at komme i gang. Teknik før vægt. Jeg skal bruge et par testpiloter, der vil prøve min app 6-4-2 gratis i fire uger og sige det lige ud, hvis der er noget, der er noget lort.\n\nSkriv JA TAK i en kommentar, så sender jeg dig resten i en besked.\n\n#nytårsforsæt #styrketræning #nybegynder\n\n🤖 Skabt med AI (avatar, stemme og video).",
+  "billedtekst": "Fra nul til fem træninger om ugen. Hvad kan gå galt?\n\nTo gange om ugen er nok til at komme i gang. Teknik før vægt. Jeg skal bruge et par testpiloter, der vil prøve min app 6-4-2 gratis i fire uger og sige det lige ud, hvis noget af det er lort.\n\nSkriv JA TAK i en kommentar, så sender jeg dig resten i en besked.\n\n#nytårsforsæt #styrketræning #nybegynder\n\n🤖 Skabt med AI (avatar, stemme og video).",
   "lyd": "Avatarens stemme. Ingen musik.",
   "stemning": "Fræk og direkte, med et glimt i øjet.",
   "beats": [
