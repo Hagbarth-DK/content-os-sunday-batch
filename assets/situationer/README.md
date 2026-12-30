@@ -110,3 +110,5 @@ Optaget i 6-4-2-appen (healthiswealth.dk/traening, v0.99) som gæst, med mørk b
 - app-traek-til-brystet.mp4 — øvelsesvinduet i appen; bevægelsen er gentegnet efter skærmbilleder af appens egen animation
 - app-seks-oevelser.mp4 — "Dagens forløb" i appen; den grønne markering af øvelse 1-6 er lagt på i klippet og findes ikke i appen
 - app-saadan-goer-du.mp4 — øvelsessiden i appen med teknikken trin for trin (Træk til brystet i maskine)
+- app-rejs-dig-fra-stol.mp4 — det første sæt i appen: rejs dig fra en stol, 12 gentagelser — 6-4-2 Hvilken mandag?
+- app-saettet-er-taget.mp4 — et tryk på "Sættet er taget", og appen svarer "Godt gået. Du er i gang."

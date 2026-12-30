@@ -29,12 +29,12 @@
   {
    "type": "SIT",
    "text": "Tillykke. Du er i gang med at styrketræne.",
-   "klip": "assets/situationer/app-forside.mp4"
+   "klip": "assets/situationer/app-rejs-dig-fra-stol.mp4"
   },
   {
    "type": "SIT",
    "text": "Tag elleve mere, så har du taget dit første sæt.",
-   "klip": "assets/situationer/app-tag-foerste-saet.mp4"
+   "klip": "assets/situationer/app-saettet-er-taget.mp4"
   },
   {
    "type": "SIT",
