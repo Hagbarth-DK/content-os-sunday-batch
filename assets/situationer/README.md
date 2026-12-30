@@ -112,3 +112,8 @@ Optaget i 6-4-2-appen (healthiswealth.dk/traening, v0.99) som gæst, med mørk b
 - app-saadan-goer-du.mp4 — øvelsessiden i appen med teknikken trin for trin (Træk til brystet i maskine)
 - app-rejs-dig-fra-stol.mp4 — det første sæt i appen: rejs dig fra en stol, 12 gentagelser — 6-4-2 Hvilken mandag?
 - app-saettet-er-taget.mp4 — et tryk på "Sættet er taget", og appen svarer "Godt gået. Du er i gang."
+- app-vaelg-udstyr.mp4 — appens forside, et tryk skifter fra stol til håndvægte — 6-4-2 En liter mælk
+- app-haandvaegte-animation.mp4 — det første sæt med håndvægt i appen
+- ko-paa-mark.mp4 — en sortbroget ko tygger og vender hovedet mod kameraet (Gemini, udsnit 3,1–7,3 sek.) — 6-4-2 En liter mælk
+- traeningscenter-staar-stille.mp4 — mand står stille i et træningscenter, set bagfra (Gemini, udsnit 4,85–7,25 sek.; 1,5–5 sek. ses ansigtet i profil og er skåret fra)
+- traeningscenter-staar-stille-taet.mp4 — samme klip, tættere beskåret (udsnit 7,2–9,9 sek.)
