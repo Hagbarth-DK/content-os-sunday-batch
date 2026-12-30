@@ -106,3 +106,7 @@ Gemini (Veo), original 720x1280, 10 sek., skaleret til 1080x1920, uden lyd:
 
 Optaget i 6-4-2-appen (healthiswealth.dk/traening, v0.99) som gæst, med mørk bund til underteksterne:
 - app-forside.mp4, app-tag-foerste-saet.mp4, app-to-dage.mp4, app-benpres-animation.mp4, app-skift-oevelse.mp4
+- kransekage-haand-tager-stykke.mp4 — en hånd tager et stykke kransekage fra et fad nytårsaften (Gemini, udsnit 1,5–6,4 sek., tempo 1,35x) — 6-4-2 Kransekagen
+- app-traek-til-brystet.mp4 — øvelsesvinduet i appen; bevægelsen er gentegnet efter skærmbilleder af appens egen animation
+- app-seks-oevelser.mp4 — "Dagens forløb" i appen; den grønne markering af øvelse 1-6 er lagt på i klippet og findes ikke i appen
+- app-saadan-goer-du.mp4 — øvelsessiden i appen med teknikken trin for trin (Træk til brystet i maskine)

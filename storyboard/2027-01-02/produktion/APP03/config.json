@@ -8,12 +8,7 @@
   },
   {
    "type": "SIT",
-   "text": "Og nu sidder du der igen.",
-   "klip": "assets/situationer/kransekage-haand-tager-stykke.mp4"
-  },
-  {
-   "type": "SIT",
-   "text": "\"I år skal jeg altså træne noget mere.\"",
+   "text": "Og nu sidder du der igen. \"I år skal jeg altså træne noget mere.\"",
    "klip": "assets/situationer/kransekage-haand-tager-stykke.mp4"
   },
   {
@@ -29,7 +24,7 @@
   {
    "type": "SIT",
    "text": "Og du ved, hvad du skal, når du går ind ad døren.",
-   "klip": "assets/situationer/app-seks-oevelser.mp4"
+   "klip": "assets/situationer/app-saadan-goer-du.mp4"
   },
   {
    "type": "SIT",
