@@ -1,0 +1,82 @@
+{
+ "skaermtekst": "Jeg anede ikke, hvad jeg skulle i et *træningscenter*",
+ "beats": [
+  {
+   "type": "AV",
+   "text": "Jeg anede ikke, hvad jeg skulle i et træningscenter.",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte."
+  },
+  {
+   "type": "SIT",
+   "text": "Hvilke øvelser? Hvilken rækkefølge?",
+   "klip": "assets/situationer/traeningscenter-staar-stille.mp4"
+  },
+  {
+   "type": "SIT",
+   "text": "Skal jeg træne det hele eller kun armene?",
+   "klip": "assets/situationer/traeningscenter-staar-stille.mp4"
+  },
+  {
+   "type": "AV",
+   "text": "Så jeg endte med at uddanne mig til personlig træner.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte."
+  },
+  {
+   "type": "SIT",
+   "text": "Det er lidt ligesom at købe en gård, fordi man mangler en liter mælk.",
+   "klip": "assets/situationer/ko-paa-mark.mp4"
+  },
+  {
+   "type": "AV",
+   "text": "Den omvej kan du godt springe over. Jeg har jo gået den.",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte."
+  },
+  {
+   "type": "SIT",
+   "text": "Det, jeg lærte, har jeg lagt ind i en app.",
+   "klip": "assets/situationer/app-forside.mp4"
+  },
+  {
+   "type": "SIT",
+   "text": "Den hedder 6-4-2. Du vælger, hvad du har at træne med.",
+   "klip": "assets/situationer/app-vaelg-udstyr.mp4"
+  },
+  {
+   "type": "SIT",
+   "text": "Og så viser den dig, hvad du skal.",
+   "klip": "assets/situationer/app-haandvaegte-animation.mp4"
+  },
+  {
+   "type": "AV",
+   "text": "Og mælken er gratis.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte."
+  },
+  {
+   "type": "AV",
+   "text": "Jeg skal bare bruge et par testpiloter, der vil smage på den i fire uger.",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte."
+  },
+  {
+   "type": "AV",
+   "text": "Skriv JA TAK i en kommentar, så sender jeg dig resten i en besked.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte. Tekst: Skriv JA TAK"
+  }
+ ],
+ "accent": [
+  "træningscenter",
+  "øvelser",
+  "rækkefølge",
+  "armene",
+  "træner",
+  "mælk",
+  "over",
+  "gået",
+  "app",
+  "6-4-2",
+  "vælger",
+  "viser",
+  "gratis",
+  "testpiloter",
+  "ja"
+ ]
+}
