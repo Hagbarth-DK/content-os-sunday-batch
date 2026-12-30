@@ -1,0 +1,96 @@
+{
+ "skaermtekst": "AI kan ikke løfte en *skid* for dig",
+ "beats": [
+  {
+   "type": "AV",
+   "text": "Jeg er lavet med AI. Jeg kan tale hele dagen. Jeg bliver aldrig træt, og jeg får aldrig ondt i ryggen.",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte"
+  },
+  {
+   "type": "AV",
+   "text": "Men jeg kan ikke løfte en skid for dig.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte"
+  },
+  {
+   "type": "SIT",
+   "text": "Du kan få AI til at skrive et træningsprogram på ti sekunder.",
+   "klip": "assets/situationer/kontor-skriver-paa-pc.mp4"
+  },
+  {
+   "type": "SIT",
+   "text": "Flot. Det har du sikkert allerede gjort. Hvor mange gange har du trænet efter det?",
+   "klip": "assets/situationer/traeningsplan-som-underlag.mp4"
+  },
+  {
+   "type": "AV",
+   "text": "Tænkte jeg nok.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte"
+  },
+  {
+   "type": "SIT",
+   "text": "Selv ham den rigtige Hagbarth må slæbe sig hen i træningscenteret.",
+   "klip": "assets/situationer/traeningscenter-slaeber-sig-hen.mp4"
+  },
+  {
+   "type": "AV",
+   "text": "Jeg har tilbudt at tage hans plads,",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte"
+  },
+  {
+   "type": "AV",
+   "text": "men det får han jo ikke større muskler af.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte"
+  },
+  {
+   "type": "SIT",
+   "text": "Nu har han så lavet en app. Den hedder 6-4-2,",
+   "klip": "assets/situationer/app-forside.mp4"
+  },
+  {
+   "type": "SIT",
+   "text": "og du har den med dig, når du står dernede. Den viser dig øvelsen,",
+   "klip": "assets/situationer/app-benpres-animation.mp4"
+  },
+  {
+   "type": "SIT",
+   "text": "og er maskinen optaget, siger den, hvad du kan lave i stedet.",
+   "klip": "assets/situationer/app-skift-oevelse.mp4"
+  },
+  {
+   "type": "AV",
+   "text": "Resten må du selv klare. Han mangler et par testpiloter, der gider løfte selv.",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte"
+  },
+  {
+   "type": "AV",
+   "text": "Fire uger, to gange om ugen, gratis.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte"
+  },
+  {
+   "type": "AV",
+   "text": "Er du med? Skriv JA TAK i en kommentar.",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte"
+  }
+ ],
+ "accent": [
+  "AI",
+  "dagen",
+  "aldrig",
+  "skid",
+  "ti",
+  "flot",
+  "allerede",
+  "gange",
+  "nok",
+  "rigtige",
+  "muskler",
+  "app",
+  "med",
+  "optaget",
+  "selv",
+  "testpiloter",
+  "gratis",
+  "med",
+  "ja"
+ ]
+}
