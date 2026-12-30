@@ -1,0 +1,77 @@
+{
+ "skaermtekst": "Hvor længe holdt *nytårsforsættet?*",
+ "beats": [
+  {
+   "type": "AV",
+   "text": "Hvor længe holdt det sidste nytårsforsæt? Tre uger? Eller blev det til fire?",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte."
+  },
+  {
+   "type": "SIT",
+   "text": "Og nu sidder du der igen.",
+   "klip": "assets/situationer/kransekage-haand-tager-stykke.mp4"
+  },
+  {
+   "type": "SIT",
+   "text": "\"I år skal jeg altså træne noget mere.\"",
+   "klip": "assets/situationer/kransekage-haand-tager-stykke.mp4"
+  },
+  {
+   "type": "AV",
+   "text": "Det er ikke en plan. Det er noget, man siger med munden fuld af kransekage.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte."
+  },
+  {
+   "type": "SIT",
+   "text": "En plan er to gange om ugen. Seks øvelser.",
+   "klip": "assets/situationer/app-seks-oevelser.mp4"
+  },
+  {
+   "type": "SIT",
+   "text": "Og du ved, hvad du skal, når du går ind ad døren.",
+   "klip": "assets/situationer/app-seks-oevelser.mp4"
+  },
+  {
+   "type": "SIT",
+   "text": "Den plan har jeg lavet til dig.",
+   "klip": "assets/situationer/app-traek-til-brystet.mp4"
+  },
+  {
+   "type": "SIT",
+   "text": "Den ligger i en app, der hedder 6-4-2.",
+   "klip": "assets/situationer/app-forside.mp4"
+  },
+  {
+   "type": "AV",
+   "text": "Jeg skal bruge et par testpiloter, der vil prøve den gratis i fire uger.",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte."
+  },
+  {
+   "type": "AV",
+   "text": "Så ses vi i februar.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte."
+  },
+  {
+   "type": "AV",
+   "text": "Skriv JA TAK i en kommentar, så sender jeg dig resten i en besked.",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte. Tekst: Skriv JA TAK"
+  }
+ ],
+ "accent": [
+  "nytårsforsæt",
+  "uger",
+  "fire",
+  "igen",
+  "mere",
+  "plan",
+  "kransekage",
+  "ugen",
+  "øvelser",
+  "skal",
+  "plan",
+  "app",
+  "testpiloter",
+  "februar",
+  "ja"
+ ]
+}
