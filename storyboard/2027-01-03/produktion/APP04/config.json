@@ -1,0 +1,92 @@
+{
+ "skaermtekst": "Jeg begynder at træne på *mandag*",
+ "beats": [
+  {
+   "type": "AV",
+   "text": "Jeg begynder at træne på mandag. Fint. Hvilken mandag?",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte."
+  },
+  {
+   "type": "SIT",
+   "text": "Der var jo også en mandag i sidste uge. Og ugen før.",
+   "klip": "assets/situationer/traeningstaske-i-entre.mp4"
+  },
+  {
+   "type": "SIT",
+   "text": "Sportstasken står stadig ude i gangen.",
+   "klip": "assets/situationer/traeningstaske-gaar-forbi.mp4"
+  },
+  {
+   "type": "AV",
+   "text": "Ved du hvad, vi gør det nu. Har du en stol?",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte."
+  },
+  {
+   "type": "AV",
+   "text": "Så sæt dig. Og rejs dig op igen.",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte."
+  },
+  {
+   "type": "SIT",
+   "text": "Tillykke. Du er i gang med at styrketræne.",
+   "klip": "assets/situationer/app-forside.mp4"
+  },
+  {
+   "type": "SIT",
+   "text": "Tag elleve mere, så har du taget dit første sæt.",
+   "klip": "assets/situationer/app-tag-foerste-saet.mp4"
+  },
+  {
+   "type": "SIT",
+   "text": "Det er sådan, min app 6-4-2 begynder. Med en stol.",
+   "klip": "assets/situationer/app-forside.mp4"
+  },
+  {
+   "type": "SIT",
+   "text": "Du skal ikke engang have træningstøj på.",
+   "klip": "assets/situationer/skjorte-paa-boejle-troeje-paa.mp4"
+  },
+  {
+   "type": "AV",
+   "text": "Så kan du bruge mandagen på det næste sæt.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte."
+  },
+  {
+   "type": "AV",
+   "text": "Jeg skal bruge et par testpiloter til appen.",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte."
+  },
+  {
+   "type": "AV",
+   "text": "Det er gratis, og det varer fire uger.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte."
+  },
+  {
+   "type": "AV",
+   "text": "Skriv JA TAK i en kommentar, så sender jeg dig resten i en besked.",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte. Tekst: Skriv JA TAK"
+  }
+ ],
+ "accent": [
+  "mandag",
+  "Fint",
+  "mandag",
+  "mandag",
+  "ugen",
+  "Sportstasken",
+  "nu",
+  "stol",
+  "sæt",
+  "op",
+  "Tillykke",
+  "styrketræne",
+  "elleve",
+  "app",
+  "stol",
+  "træningstøj",
+  "mandagen",
+  "testpiloter",
+  "gratis",
+  "ja"
+ ]
+}
