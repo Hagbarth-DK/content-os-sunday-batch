@@ -1,0 +1,644 @@
+[
+ {
+  "id": "app03",
+  "dato": "2027-01-02",
+  "dag": "6-4-2 · app-opslag 3",
+  "titel": "6-4-2 · Kransekagen",
+  "videoformat": "A",
+  "soejle": "4. Systemet og ansvaret",
+  "tragt": "Activate",
+  "indholdstype": "Tilbud",
+  "hooktype": "Observation",
+  "vinkel": "\"Jeg skal træne noget mere\" er ikke en plan. To gange om ugen og seks øvelser er en plan.",
+  "skaermtekst": "Hvor længe holdt *nytårsforsættet?*",
+  "billedtekst": "Nytårsforsættet er på plads. Planen mangler.\n\n\"Jeg skal træne noget mere\" er ikke en plan. To gange om ugen og seks øvelser er en plan. Den ligger i min app 6-4-2, og jeg skal bruge et par testpiloter, der vil prøve den gratis i fire uger.\n\nSkriv JA TAK i en kommentar, så sender jeg dig resten i en besked.\n\n#nytårsforsæt #styrketræning #nybegynder\n\n🤖 Skabt med AI (avatar, stemme og video).",
+  "lyd": "Avatarens stemme. Ingen musik.",
+  "stemning": "Fræk og direkte, med et glimt i øjet.",
+  "beats": [
+   [
+    "AV",
+    "Hook",
+    "Hvor længe holdt det sidste nytårsforsæt? Tre uger? Eller blev det til fire?",
+    "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "KLIP",
+    "Genkendelse",
+    "Og nu sidder du der igen.",
+    "kransekage-haand-tager-stykke.mp4: en hånd tager et stykke kransekage fra fadet"
+   ],
+   [
+    "KLIP",
+    "Genkendelse",
+    "\"I år skal jeg altså træne noget mere.\"",
+    "kransekage-haand-tager-stykke.mp4: samme klip fortsætter, stykket løftes op"
+   ],
+   [
+    "AV",
+    "Genkendelse",
+    "Det er ikke en plan. Det er noget, man siger med munden fuld af kransekage.",
+    "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "KLIP",
+    "Forståelse",
+    "En plan er to gange om ugen. Seks øvelser.",
+    "app-seks-oevelser.mp4: appen ruller ned over de seks øvelser"
+   ],
+   [
+    "KLIP",
+    "Forståelse",
+    "Og du ved, hvad du skal, når du går ind ad døren.",
+    "app-seks-oevelser.mp4: samme klip fortsætter"
+   ],
+   [
+    "KLIP",
+    "Handling",
+    "Den plan har jeg lavet til dig.",
+    "app-traek-til-brystet.mp4: animationen af træk til brystet i roligt tempo"
+   ],
+   [
+    "KLIP",
+    "Handling",
+    "Den ligger i en app, der hedder 6-4-2.",
+    "app-forside.mp4: appens forside"
+   ],
+   [
+    "AV",
+    "Udbytte",
+    "Jeg skal bruge et par testpiloter, der vil prøve den gratis i fire uger.",
+    "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "AV",
+    "Udbytte",
+    "Så ses vi i februar.",
+    "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "AV",
+    "CTA",
+    "Skriv JA TAK i en kommentar, så sender jeg dig resten i en besked.",
+    "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte. Tekst: Skriv JA TAK"
+   ]
+  ]
+ },
+ {
+  "id": "app04",
+  "dato": "2027-01-03",
+  "dag": "6-4-2 · app-opslag 4",
+  "titel": "6-4-2 · Hvilken mandag?",
+  "videoformat": "A",
+  "soejle": "4. Systemet og ansvaret",
+  "tragt": "Activate",
+  "indholdstype": "Tilbud",
+  "hooktype": "Sætningen de selv siger",
+  "vinkel": "Seeren tager sit første sæt på en stol, mens videoen kører.",
+  "skaermtekst": "Jeg starter på *mandag*",
+  "billedtekst": "Du begynder at træne på mandag. Det sagde du også i sidste uge.\n\nHar du en stol, kan du tage dit første sæt nu. Resten ligger i min app 6-4-2, og jeg skal bruge et par testpiloter, der vil prøve den gratis i fire uger og fortælle mig, hvad der er skidt ved den.\n\nSkriv JA TAK i en kommentar, så sender jeg dig resten i en besked.\n\n#styrketræning #nybegynder #hjemmetræning\n\n🤖 Skabt med AI (avatar, stemme og video).",
+  "lyd": "Avatarens stemme. Ingen musik.",
+  "stemning": "Fræk og direkte, med et glimt i øjet.",
+  "beats": [
+   [
+    "AV",
+    "Hook",
+    "Jeg starter på mandag. Fint. Hvilken mandag?",
+    "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "KLIP",
+    "Genkendelse",
+    "Der var jo også en mandag i sidste uge. Og ugen før.",
+    "traeningstaske-i-entre.mp4: træningstasken står urørt i entréen"
+   ],
+   [
+    "KLIP",
+    "Genkendelse",
+    "Tasken står der endnu.",
+    "traeningstaske-gaar-forbi.mp4: en mand går forbi tasken i entréen"
+   ],
+   [
+    "AV",
+    "Handling",
+    "Ved du hvad, vi gør det nu. Har du en stol?",
+    "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "AV",
+    "Handling",
+    "Så sæt dig. Og rejs dig op igen.",
+    "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "KLIP",
+    "Handling",
+    "Tillykke. Du er i gang med at styrketræne.",
+    "app-forside.mp4: animationen: rejs dig fra en stol"
+   ],
+   [
+    "KLIP",
+    "Handling",
+    "Tag elleve mere, så har du taget dit første sæt.",
+    "app-tag-foerste-saet.mp4: et tryk på knappen til det første sæt"
+   ],
+   [
+    "KLIP",
+    "Forståelse",
+    "Det er sådan, min app 6-4-2 begynder. Med en stol.",
+    "app-forside.mp4: appens forside med stolen valgt"
+   ],
+   [
+    "KLIP",
+    "Forståelse",
+    "Du skal ikke engang have træningstøj på.",
+    "skjorte-paa-boejle-troeje-paa.mp4: skjorten hænges på bøjlen, og trøjen tages på"
+   ],
+   [
+    "AV",
+    "Udbytte",
+    "Så kan du bruge mandagen på det næste sæt.",
+    "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "AV",
+    "Udbytte",
+    "Jeg skal bruge et par testpiloter til appen.",
+    "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "AV",
+    "Udbytte",
+    "Det er gratis, og det varer fire uger.",
+    "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "AV",
+    "CTA",
+    "Skriv JA TAK i en kommentar, så sender jeg dig resten i en besked.",
+    "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte. Tekst: Skriv JA TAK"
+   ]
+  ]
+ },
+ {
+  "id": "app05",
+  "dato": "2027-01-04",
+  "dag": "6-4-2 · app-opslag 5",
+  "titel": "6-4-2 · En liter mælk",
+  "videoformat": "A",
+  "soejle": "4. Systemet og ansvaret",
+  "tragt": "Activate",
+  "indholdstype": "Tilbud",
+  "hooktype": "Jeg-form",
+  "vinkel": "Hagbarths egen historie: han uddannede sig til personlig træner for at finde ud af, hvad han skulle.",
+  "skaermtekst": "Jeg anede ikke, hvad jeg skulle i et *træningscenter*",
+  "billedtekst": "Jeg vidste ikke, hvad jeg skulle i et træningscenter. Så jeg blev personlig træner.\n\nDet behøver du ikke. Jeg har lavet appen 6-4-2 til dig, der bare gerne vil i gang. Lige nu skal jeg bruge et par testpiloter, der er helt nye i styrketræning og vil prøve den gratis i fire uger.\n\nSkriv JA TAK i en kommentar, så sender jeg dig resten i en besked.\n\n#styrketræning #personligtræner #nybegynder\n\n🤖 Skabt med AI (avatar, stemme og video).",
+  "lyd": "Avatarens stemme. Ingen musik.",
+  "stemning": "Fræk og direkte, med et glimt i øjet.",
+  "beats": [
+   [
+    "AV",
+    "Hook",
+    "Jeg anede ikke, hvad jeg skulle i et træningscenter.",
+    "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "KLIP",
+    "Genkendelse",
+    "Hvilke øvelser? Hvilken rækkefølge?",
+    "traeningscenter-staar-stille.mp4: en mand står stille midt i træningscenteret og kigger rundt"
+   ],
+   [
+    "KLIP",
+    "Genkendelse",
+    "Skal jeg træne det hele eller kun armene?",
+    "traeningscenter-staar-stille.mp4: samme klip fortsætter"
+   ],
+   [
+    "AV",
+    "Forståelse",
+    "Så jeg endte med at uddanne mig til personlig træner.",
+    "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "KLIP",
+    "Forståelse",
+    "Det er lidt ligesom at købe en gård, fordi man mangler en liter mælk.",
+    "ko-paa-mark.mp4: en ko på en mark kigger ind i kameraet"
+   ],
+   [
+    "AV",
+    "Forståelse",
+    "Den omvej kan du godt springe over. Jeg har jo gået den.",
+    "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "KLIP",
+    "Handling",
+    "Det, jeg lærte, har jeg lagt ind i en app.",
+    "app-forside.mp4: appens forside"
+   ],
+   [
+    "KLIP",
+    "Handling",
+    "Den hedder 6-4-2. Du vælger, hvad du har ved hånden.",
+    "app-vaelg-udstyr.mp4: valget mellem stol, håndvægte, elastik og maskine, og et tryk vælger håndvægte"
+   ],
+   [
+    "KLIP",
+    "Handling",
+    "Og så viser den dig, hvad du skal.",
+    "app-haandvaegte-animation.mp4: animationen til det valgte udstyr"
+   ],
+   [
+    "AV",
+    "Udbytte",
+    "Og mælken er gratis.",
+    "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "AV",
+    "Udbytte",
+    "Jeg skal bare bruge et par testpiloter, der vil smage på den i fire uger.",
+    "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "AV",
+    "CTA",
+    "Skriv JA TAK i en kommentar, så sender jeg dig resten i en besked.",
+    "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte. Tekst: Skriv JA TAK"
+   ]
+  ]
+ },
+ {
+  "id": "app06",
+  "dato": "2027-01-05",
+  "dag": "6-4-2 · app-opslag 6",
+  "titel": "6-4-2 · Ham i benpressen",
+  "videoformat": "A",
+  "soejle": "4. Systemet og ansvaret",
+  "tragt": "Activate",
+  "indholdstype": "Tilbud",
+  "hooktype": "Observation",
+  "vinkel": "Appen er ligeglad med ham, der sidder i maskinen: ét tryk, og du har en anden øvelse.",
+  "skaermtekst": "Benpressen er *optaget*",
+  "billedtekst": "Maskinen er optaget, og du står og venter.\n\nI min app 6-4-2 er der fire måder at lave hver øvelse på. Så er det lige meget, hvem der sidder i benpressen. Jeg skal bruge et par testpiloter, der vil prøve den gratis i fire uger.\n\nSkriv JA TAK i en kommentar, så sender jeg dig resten i en besked.\n\n#styrketræning #fitness #nybegynder\n\n🤖 Skabt med AI (avatar, stemme og video).",
+  "lyd": "Avatarens stemme. Ingen musik.",
+  "stemning": "Fræk og direkte, med et glimt i øjet.",
+  "beats": [
+   [
+    "AV",
+    "Hook",
+    "Benpressen er optaget. Og ham, der sidder i den, er i gang med at svare på mails.",
+    "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "KLIP",
+    "Genkendelse",
+    "Hvad gør du så? Går rundt om ham tre gange?",
+    "benpres-optaget.mp4: en mand sidder i benpressen med telefonen i hånden"
+   ],
+   [
+    "KLIP",
+    "Genkendelse",
+    "Lader som om du strækker ud?",
+    "benpres-optaget.mp4: samme klip fortsætter"
+   ],
+   [
+    "AV",
+    "Genkendelse",
+    "Jeg har selv stået der.",
+    "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "AV",
+    "Genkendelse",
+    "Jeg havde planlagt, hvad jeg skulle, og så var der optaget.",
+    "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "KLIP",
+    "Handling",
+    "Derfor har jeg lavet en app, der er fuldstændig ligeglad med ham.",
+    "app-seks-oevelser.mp4: appen ruller ned over øvelserne"
+   ],
+   [
+    "KLIP",
+    "Handling",
+    "Du trykker én gang, og så får du en anden øvelse.",
+    "app-skift-oevelse.mp4: et tryk skifter fra benpres til knæbøjning"
+   ],
+   [
+    "KLIP",
+    "Forståelse",
+    "En knæbøjning. Det er de samme ben, og der er ingen kø.",
+    "app-knaeboejning-animation.mp4: animationen af knæbøjning"
+   ],
+   [
+    "KLIP",
+    "Udbytte",
+    "Så kan han sidde der og svare på mails resten af aftenen.",
+    "benpres-optaget.mp4: manden sidder der stadig"
+   ],
+   [
+    "AV",
+    "Udbytte",
+    "Appen hedder 6-4-2,",
+    "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "AV",
+    "Udbytte",
+    "og jeg skal bruge et par testpiloter i fire uger. Det er gratis.",
+    "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "AV",
+    "CTA",
+    "Skriv JA TAK i en kommentar, så sender jeg dig resten i en besked.",
+    "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte. Tekst: Skriv JA TAK"
+   ]
+  ]
+ },
+ {
+  "id": "app07",
+  "dato": "2027-01-06",
+  "dag": "6-4-2 · app-opslag 7",
+  "titel": "6-4-2 · Fem gange om ugen",
+  "videoformat": "A",
+  "soejle": "4. Systemet og ansvaret",
+  "tragt": "Activate",
+  "indholdstype": "Tilbud",
+  "hooktype": "Spørgsmål",
+  "vinkel": "Teknik før vægt og to gange om ugen i stedet for fem.",
+  "skaermtekst": "Træne *fem* gange om ugen?",
+  "billedtekst": "Fra nul til fem træninger om ugen. Hvad kan gå galt?\n\nTo gange om ugen er nok til at komme i gang. Teknik før vægt. Jeg skal bruge et par testpiloter, der vil prøve min app 6-4-2 gratis i fire uger og sige det lige ud, hvis der er noget, der er noget lort.\n\nSkriv JA TAK i en kommentar, så sender jeg dig resten i en besked.\n\n#nytårsforsæt #styrketræning #nybegynder\n\n🤖 Skabt med AI (avatar, stemme og video).",
+  "lyd": "Avatarens stemme. Ingen musik.",
+  "stemning": "Fræk og direkte, med et glimt i øjet.",
+  "beats": [
+   [
+    "AV",
+    "Hook",
+    "Træne fem gange om ugen? Fra nul? Hvem har bildt dig det ind?",
+    "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "KLIP",
+    "Genkendelse",
+    "Mandag er du en helt.",
+    "loefter-for-tungt.mp4: en mand kæmper med en alt for tung vægt"
+   ],
+   [
+    "KLIP",
+    "Genkendelse",
+    "Onsdag kan du ikke gå ned ad trappen.",
+    "trappe-langsomt-ned.mp4: en mand går meget langsomt ned ad en trappe med hånden på gelænderet"
+   ],
+   [
+    "AV",
+    "Genkendelse",
+    "Og fredag har du pludselig utrolig travlt på jobbet.",
+    "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "KLIP",
+    "Handling",
+    "Prøv noget kedeligt i stedet. To gange om ugen.",
+    "app-to-dage.mp4: appens to træningsdage"
+   ],
+   [
+    "KLIP",
+    "Handling",
+    "Lær øvelsen først. Så kan du altid gøre det tungere.",
+    "app-skulderpres-animation.mp4: animationen af skulderpres i roligt tempo"
+   ],
+   [
+    "KLIP",
+    "Forståelse",
+    "Det er sådan, min app 6-4-2 er lavet.",
+    "app-teknik-foer-vaegt.mp4: teksten Teknik før vægt i appen"
+   ],
+   [
+    "KLIP",
+    "Forståelse",
+    "Den beder dig ikke om fem gange. Den beder om to.",
+    "app-to-dage.mp4: appens to træningsdage"
+   ],
+   [
+    "AV",
+    "Udbytte",
+    "Så kommer du også i centret i februar. Der er god plads til den tid.",
+    "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "AV",
+    "Udbytte",
+    "Jeg skal bruge et par testpiloter i fire uger. Det er gratis.",
+    "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "AV",
+    "CTA",
+    "Skriv JA TAK i en kommentar, så sender jeg dig resten i en besked.",
+    "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte. Tekst: Skriv JA TAK"
+   ]
+  ]
+ },
+ {
+  "id": "app08",
+  "dato": "2027-01-07",
+  "dag": "6-4-2 · app-opslag 8",
+  "titel": "6-4-2 · Sponsoren",
+  "videoformat": "A",
+  "soejle": "4. Systemet og ansvaret",
+  "tragt": "Activate",
+  "indholdstype": "Tilbud",
+  "hooktype": "Spørgsmål",
+  "vinkel": "Du betaler for de andres træning, fordi ingen af maskinerne siger, hvad du skal.",
+  "skaermtekst": "Har du været til *fitness?*",
+  "billedtekst": "Du betaler for fitness. De andre bruger det.\n\nMåske er det, fordi du ikke ved, hvad du skal, når du står derinde. Det ved min app 6-4-2. Jeg skal bruge et par testpiloter, der vil prøve den i fire uger. Appen er gratis. Kontingentet må du selv tage dig af.\n\nSkriv JA TAK i en kommentar, så sender jeg dig resten i en besked.\n\n#fitness #styrketræning #nybegynder\n\n🤖 Skabt med AI (avatar, stemme og video).",
+  "lyd": "Avatarens stemme. Ingen musik.",
+  "stemning": "Fræk og direkte, med et glimt i øjet.",
+  "beats": [
+   [
+    "AV",
+    "Hook",
+    "Har du været til fitness? Nej, vel. Men du betaler da stadig for det.",
+    "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "KLIP",
+    "Genkendelse",
+    "Det er pænt af dig at være sponsor for de andres træning.",
+    "traeningscenter-folk-paa-afstand.mp4: folk træner i et center, set på afstand"
+   ],
+   [
+    "AV",
+    "Genkendelse",
+    "Og nej, du er ikke doven.",
+    "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "AV",
+    "Genkendelse",
+    "Du ved bare ikke, hvad du skal, når du kommer derind.",
+    "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "KLIP",
+    "Forståelse",
+    "For der står en hel sal fuld af maskiner,",
+    "traeningscenter-sal-med-maskiner.mp4: en hel sal med maskiner uden mennesker"
+   ],
+   [
+    "KLIP",
+    "Forståelse",
+    "og ikke én af dem siger noget.",
+    "traeningscenter-sal-med-maskiner.mp4: samme klip fortsætter"
+   ],
+   [
+    "AV",
+    "Forståelse",
+    "Så du tager løbebåndet. Det kan man da finde ud af.",
+    "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "AV",
+    "Handling",
+    "Næste gang tager du telefonen frem.",
+    "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "KLIP",
+    "Handling",
+    "Jeg har lavet en app, der hedder 6-4-2.",
+    "app-forside.mp4: appens forside"
+   ],
+   [
+    "KLIP",
+    "Handling",
+    "Den viser dig øvelsen, og så laver du den.",
+    "app-brystpres-animation.mp4: animationen af brystpres i maskine"
+   ],
+   [
+    "KLIP",
+    "Handling",
+    "Du skriver, hvor mange du tog. Videre til den næste. Færdig.",
+    "app-udfoer-saet.mp4: 12 gentagelser skrives ind, og sættet er taget"
+   ],
+   [
+    "AV",
+    "Udbytte",
+    "Så får du da noget for det kontingent.",
+    "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "AV",
+    "Udbytte",
+    "Jeg skal bruge et par testpiloter til appen i fire uger, og den er gratis.",
+    "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "AV",
+    "CTA",
+    "Skriv JA TAK i en kommentar, så sender jeg dig resten i en besked.",
+    "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte. Tekst: Skriv JA TAK"
+   ]
+  ]
+ },
+ {
+  "id": "app09",
+  "dato": "2027-01-08",
+  "dag": "6-4-2 · app-opslag 9",
+  "titel": "6-4-2 · Tag dig nu sammen",
+  "videoformat": "A",
+  "soejle": "4. Systemet og ansvaret",
+  "tragt": "Activate",
+  "indholdstype": "Tilbud",
+  "hooktype": "Modsigelse",
+  "vinkel": "På jobbet har du systemer til det hele. Til træningen har du kun viljestyrke.",
+  "skaermtekst": "\"Tag dig nu *sammen\"* er et elendigt råd",
+  "billedtekst": "\"Tag dig nu sammen\" har aldrig fået nogen til at træne ret længe.\n\nDu bruger allerede systemer på jobbet. 6-4-2 er systemet til din træning. Jeg skal bruge et par testpiloter, der vil prøve den gratis i fire uger. Du skal bare selv komme af sted.\n\nSkriv JA TAK i en kommentar, så sender jeg dig resten i en besked.\n\n#styrketræning #nytårsforsæt #nybegynder\n\n🤖 Skabt med AI (avatar, stemme og video).",
+  "lyd": "Avatarens stemme. Ingen musik.",
+  "stemning": "Fræk og direkte, med et glimt i øjet.",
+  "beats": [
+   [
+    "AV",
+    "Hook",
+    "Du skal bare tage dig sammen. Det er nok det dårligste råd, jeg kender.",
+    "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "KLIP",
+    "Genkendelse",
+    "På jobbet behøver du da ikke tage dig sammen.",
+    "moedebord-kaffe-kontor.mp4: et mødebord med kaffe på kontoret"
+   ],
+   [
+    "KLIP",
+    "Genkendelse",
+    "Der har du jo systemer til det hele.",
+    "kontor-tjekliste-og-ugeplan.mp4: en tjekliste og en ugeplan på kontoret"
+   ],
+   [
+    "KLIP",
+    "Genkendelse",
+    "Men når du skal træne, skal det klares med viljestyrke.",
+    "regn-paa-rude-moerkt.mp4: regn på ruden, mørkt udenfor"
+   ],
+   [
+    "KLIP",
+    "Genkendelse",
+    "Klokken seks om aftenen. I januar. I regnvejr.",
+    "regn-paa-rude-moerkt.mp4: samme klip fortsætter"
+   ],
+   [
+    "AV",
+    "Genkendelse",
+    "Held og lykke med det.",
+    "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "KLIP",
+    "Forståelse",
+    "Jeg har lavet en app, der hedder 6-4-2.",
+    "app-forside.mp4: appens forside"
+   ],
+   [
+    "KLIP",
+    "Forståelse",
+    "Det er systemet til din træning.",
+    "app-seks-oevelser.mp4: appen ruller ned over de seks øvelser"
+   ],
+   [
+    "KLIP",
+    "Handling",
+    "Den husker, hvad du løftede sidst, og den holder øje med pausen.",
+    "app-sidste-gang-og-pause.mp4: Sidste gang løftede du, og pausetimeren går i gang"
+   ],
+   [
+    "KLIP",
+    "Handling",
+    "Og den viser dig, hvad du skal nu.",
+    "app-roning-animation.mp4: animationen af roning i maskine"
+   ],
+   [
+    "AV",
+    "Udbytte",
+    "Du skal stadig selv møde op. Det kan jeg desværre ikke lave en app til.",
+    "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "AV",
+    "Udbytte",
+    "Jeg skal bruge et par testpiloter i fire uger. Det er gratis.",
+    "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte."
+   ],
+   [
+    "AV",
+    "CTA",
+    "Skriv JA TAK i en kommentar, så sender jeg dig resten i en besked.",
+    "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte. Tekst: Skriv JA TAK"
+   ]
+  ]
+ }
+]
