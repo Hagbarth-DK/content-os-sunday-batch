@@ -1,0 +1,92 @@
+{
+ "skaermtekst": "Beslutningen er *taget*",
+ "beats": [
+  {
+   "type": "AV",
+   "text": "Beslutningen er taget. Nytårsforsættet er på plads. Du skal i gang med at styrketræne.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte"
+  },
+  {
+   "type": "SIT",
+   "text": "Hvor længe holdt det sidste nytårsforsæt? Tre uger? Eller blev det til fire?",
+   "klip": "assets/situationer/loebesko-skubbes-under-seng.mp4"
+  },
+  {
+   "type": "AV",
+   "text": "Her er appen, der redder din",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte",
+   "grafik": [
+    [
+     "",
+     "r...",
+     "din"
+    ]
+   ]
+  },
+  {
+   "type": "SIT",
+   "text": "Den hedder 6-4-2,",
+   "klip": "assets/situationer/app-forside.mp4"
+  },
+  {
+   "type": "SIT",
+   "text": "og den sikrer, at du kan fortsætte med det, du har sat dig for.",
+   "klip": "assets/situationer/app-tag-foerste-saet.mp4"
+  },
+  {
+   "type": "SIT",
+   "text": "Du træner kun to gange om ugen, så det er til at overkomme.",
+   "klip": "assets/situationer/app-to-dage.mp4"
+  },
+  {
+   "type": "SIT",
+   "text": "Teknik før vægt, så du passer på kroppen.",
+   "klip": "assets/situationer/app-benpres-animation.mp4"
+  },
+  {
+   "type": "SIT",
+   "text": "Og er maskinen optaget,",
+   "klip": "assets/situationer/benpres-optaget.mp4"
+  },
+  {
+   "type": "SIT",
+   "text": "siger appen bare, hvad du kan lave i stedet.",
+   "klip": "assets/situationer/app-skift-oevelse.mp4"
+  },
+  {
+   "type": "AV",
+   "text": "Jeg har selv lavet den, og nu leder jeg efter 8-10 testpiloter,",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte"
+  },
+  {
+   "type": "AV",
+   "text": "der vil prøve den gratis i fire uger og fortælle mig,",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte"
+  },
+  {
+   "type": "AV",
+   "text": "hvad der er godt, og hvad der er skidt.",
+   "billede": "[TÆT] Look: Twin V2 - Bibliotek lyseblå skjorte"
+  },
+  {
+   "type": "AV",
+   "text": "Er du med? Skriv JA TAK i en kommentar eller send mig en besked.",
+   "billede": "[MEDIUM] Look: Twin V2 - Bibliotek lyseblå skjorte"
+  }
+ ],
+ "accent": [
+  "taget",
+  "plads",
+  "styrketræne",
+  "sidste",
+  "uger",
+  "fire",
+  "sikrer",
+  "to",
+  "teknik",
+  "optaget",
+  "testpiloter",
+  "med",
+  "ja"
+ ]
+}

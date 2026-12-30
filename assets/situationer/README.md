@@ -96,3 +96,13 @@ Original 720x1280, 10 sek., skaleret til 1080x1920, uden lyd. Prompts står i B-
 - notesbog-tegner-hus.mp4 — hånd tegner et hus nedefra i en notesbog, kaffekop ved siden af (udsnit 1,5–6,7 sek.) — Du starter ikke med taget
 - frakke-taske-hjemme.mp4 — frakke hænger på knagen, en hånd sætter en brun arbejdstaske på gulvet, sofa i baggrunden (udsnit 4,9–9,8 sek.; før det ses et øre) — Kroppen først 7
 - notesbog-sengebord-aften.mp4 — hånd skriver i en lille notesbog på natbordet under en lampe (udsnit 0,4–5,6 sek.) — Kroppen først 8
+
+## 6-4-2-appen 30/12-2026 — 0 HeyGen-credits
+Gemini (Veo), original 720x1280, 10 sek., skaleret til 1080x1920, uden lyd:
+- loebesko-skubbes-under-seng.mp4 — en fod i uldsok skubber løbeskoene væk ved sengen (udsnit 1,8–7,0 sek.)
+- benpres-optaget.mp4 — mand sidder i benpressen med telefonen, set skråt bagfra (udsnit 0–5,2 sek.)
+- traeningscenter-slaeber-sig-hen.mp4 — mand med sportstaske går mod et oplyst center i regnvejr, set bagfra (udsnit 4,5–9,7 sek.)
+- traeningsplan-som-underlag.mp4 — kaffekop og wienerbrød bliver stillet oven på en træningsplan (udsnit 0,3–6,7 sek.)
+
+Optaget i 6-4-2-appen (healthiswealth.dk/traening, v0.99) som gæst, med mørk bund til underteksterne:
+- app-forside.mp4, app-tag-foerste-saet.mp4, app-to-dage.mp4, app-benpres-animation.mp4, app-skift-oevelse.mp4
