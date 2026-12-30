@@ -45,6 +45,14 @@ FOERSTE_KONTAKT = [r"bundniveau\w*", r"dårlige? dag\w*"]   # kun i forløbet, a
 PRIS_KURSUS = [r"\bkr\.?\b", r"4\.?995", r"bliv ceo"]
 DISCLOSURE = "🤖 Skabt med AI (avatar, stemme og video)."
 KEYWORD = "START"
+# Hagbarth 29/12-2026: app-opslagene (6-4-2) bruger keyword JA TAK; han svarer selv med en privat besked (ingen ManyChat).
+# Keyword kan angives i input som "keyword"; ellers JA TAK for titler, der starter med "6-4-2", og START for alt andet.
+KEYWORDS = ("START", "JA TAK")
+
+
+def keyword_for(p):
+    kw = p.get("keyword") or ("JA TAK" if str(p.get("titel", "")).strip().startswith("6-4-2") else KEYWORD)
+    return kw if kw in KEYWORDS else None
 CTA_ORD = r"\bkommenter\b|følg mig|link i bio|del (den|det|opslaget) med|\bgem (den|det|opslaget)\b"
 FORKORTELSER = r"(?<![\wæøå])(fx|f\.eks\.|bl\.a\.|evt\.|ca\.|osv\.|mht\.|dvs\.)"  # læses forkert op af stemmen
 
@@ -158,7 +166,9 @@ def tjek(p):
     res.append(("Metodeord i første kontakt (bundniveau/dårlige dage)", not hit, ", ".join(hit), "stop"))
     hit = [w for w in PRIS_KURSUS if re.search(w, alt)]
     res.append(("Pris/kursusnavn", not hit, ", ".join(hit), "stop"))
-    res.append(("Keyword START i tale og billedtekst", KEYWORD in manus and KEYWORD in billedtekst, "", "stop"))
+    kw = keyword_for(p)
+    res.append((f"Keyword {kw or p.get('keyword')} i tale og billedtekst", bool(kw) and kw in manus and kw in billedtekst,
+                "" if kw else "ukendt keyword (kun START eller JA TAK)", "stop"))
     ctas = len(re.findall(CTA_ORD, alt))
     res.append(("Én CTA (ingen stablede)", ctas <= 2, f"{ctas} CTA-ord (tale+billedtekst)", "stop"))
 
