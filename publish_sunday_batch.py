@@ -130,7 +130,19 @@ def validate(props):
     return missing
 
 
-def create_media_container(video_url, caption):
+def find_cover(video_url):
+    """Forside: et .jpg med samme navn som videoen i samme mappe. Findes det ikke, bruges videoens foerste billede."""
+    if not video_url.lower().endswith(".mp4"):
+        return None
+    cover_url = video_url[:-4] + ".jpg"
+    try:
+        with urllib.request.urlopen(urllib.request.Request(cover_url, method="HEAD"), timeout=20) as r:
+            return cover_url if r.status == 200 else None
+    except Exception:
+        return None
+
+
+def create_media_container(video_url, caption, cover_url=None):
     url = (
         f"https://graph.instagram.com/{GRAPH_VERSION}/{IG_BUSINESS_ACCOUNT_ID}/media"
         f"?media_type=REELS"
@@ -139,6 +151,8 @@ def create_media_container(video_url, caption):
         f"&is_ai_generated=true"
         f"&access_token={IG_ACCESS_TOKEN}"
     )
+    if cover_url:
+        url += f"&cover_url={urllib.parse.quote(cover_url, safe='')}"
     status, data = http("POST", url)
     if status != 200:
         raise RuntimeError(f"Kunne ikke oprette media-container ({status}): {data}")
@@ -218,8 +232,17 @@ def main():
         caption = get_prop_text(props, "Billedtekst")
 
         try:
-            container_id = create_media_container(video_url, caption)
-            wait_for_container(container_id)
+            cover_url = find_cover(video_url)
+            try:
+                container_id = create_media_container(video_url, caption, cover_url)
+                wait_for_container(container_id)
+            except Exception as e:
+                if not cover_url:
+                    raise
+                # Forsiden maa aldrig stoppe et opslag: proev igen uden.
+                print(f"Forside fejlede for {title}, proever uden: {e}")
+                container_id = create_media_container(video_url, caption)
+                wait_for_container(container_id)
             publish_container(container_id)
             mark_published(page_id)
             published.append(title)
